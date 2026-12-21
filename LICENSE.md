@@ -1,1 +1,1 @@
-# Copyright (c) 2026 Chestnuts Across Maine Project
+# Copyright (c) 2027 Chestnuts Across Maine Project
