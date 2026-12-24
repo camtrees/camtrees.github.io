@@ -54,7 +54,7 @@ Each entry is grouped by month. Within each month, changes are organized by area
 - Created tables, views, and functions to support Chestnut Chasers trees
 
 ### Website Content
-- Added CAM Tree Tag 2027 System PDF
+- Added 2027 CAM Tree Tag System PDF
 
 </details>
 
