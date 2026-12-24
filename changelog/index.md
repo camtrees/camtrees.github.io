@@ -55,6 +55,7 @@ Each entry is grouped by month. Within each month, changes are organized by area
 
 ### Website Content
 - Added 2027 CAM Tree Tag System PDF
+- Round the tree elevation to whole numbers in the CAM Trees Database Table
 
 </details>
 
