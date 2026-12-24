@@ -48,6 +48,19 @@ Each entry is grouped by month. Within each month, changes are organized by area
 ---
 
 <details markdown="1">
+<summary markdown="span"><strong>2026 December</strong></summary>
+
+### SQL
+- Created tables, views, and functions to support Chestnut Chasers trees
+
+### Website Content
+- Added CAM Tree Tag 2027 System PDF
+
+</details>
+
+---
+
+<details markdown="1">
 <summary markdown="span"><strong>2026 November</strong></summary>
 
 ### Python
