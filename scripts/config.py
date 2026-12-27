@@ -9,6 +9,7 @@
 ##            2026-07-22 Changes for using config.py file
 ##            2026-09-04 Move some globals to .env file
 ##            2026-09-05 Allow GitHub Actions to select the CAMTREES database
+##            2026-12-25 Add CHESTNUT CHASERS EpiCollect Project info
 ##########################################################################################
 
 import os
@@ -50,6 +51,7 @@ else:
 # ------------------------------------------------------------------------------------------
 # Extract secret database globals for the various EpiCollect projects
 # ------------------------------------------------------------------------------------------
+CHASE_CLIENT_SECRET = os.getenv("CHASE_CLIENT_SECRET")
 MAINT_CLIENT_SECRET = os.getenv("MAINT_CLIENT_SECRET")
 RAIN_CLIENT_SECRET  = os.getenv("RAIN_CLIENT_SECRET")
 TAG_CLIENT_SECRET   = os.getenv("TAG_CLIENT_SECRET")
@@ -59,6 +61,12 @@ TAG_CLIENT_SECRET   = os.getenv("TAG_CLIENT_SECRET")
 # Following groups define non-secret globals
 # ------------------------------------------------------------------------------------------
 
+# ------------------------------------------------------------------------------------------
+# EpiCollect CAM CHESTNUT CHASERS project "API" and "Apps" data from project dashboard
+# ------------------------------------------------------------------------------------------
+CHASE_CLIENT_ID     = '8778'
+CHASE_PROJECT_NAME  = 'CAM_Chestnut_Chasers'
+CHASE_PROJECT_SLUG  = 'cam-chestnut-chasers'
 # ------------------------------------------------------------------------------------------
 # EpiCollect CAM TREE MAINTENANCE project "API" and "Apps" data from project dashboard
 # ------------------------------------------------------------------------------------------
