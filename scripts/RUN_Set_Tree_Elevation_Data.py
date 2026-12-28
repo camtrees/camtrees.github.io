@@ -1,7 +1,7 @@
 ##########################################################################################
 ## Program  : RUN_Set_Tree_Elevation_Data.py
 ##
-## Purpose  : Update elevation_in_feet for trees with a NULL value.
+## Purpose  : Update missing elevation_in_feet in tree and cc_tree.
 ##
 ## Note     : Gets SRTM elevation data through the pyhigh Python package.
 ##
@@ -25,6 +25,7 @@ from dataclasses import dataclass
 import math
 
 import psycopg
+from psycopg import sql
 from pyhigh import get_elevation, get_elevation_batch
 
 # Load the writable database URL selected by config.py.
@@ -59,14 +60,29 @@ class TreeElevationCandidate:
     """A tree whose coordinates may be used to fill its missing elevation."""
 
     tree_id: int
-    site_id: int
+    site_id: int | None
     tag_id: str
     longitude: object
     latitude: object
+    table_name: str = "tree"
+
+    @property
+    def key(self):
+        # The two tables have independent primary-key sequences.
+        return self.table_name, self.tree_id
+
+    @property
+    def description(self):
+        identifier = (
+            f"Site ID: {self.site_id}, Tag ID: {self.tag_id}"
+            if self.table_name == "tree"
+            else f"CC Tree ID: {self.tag_id}"
+        )
+        return f"{self.table_name} database ID {self.tree_id} ({identifier})"
 
 
 def get_trees_with_missing_elevations(cursor):
-    """Return trees that have coordinates but do not yet have an elevation."""
+    """Return candidates from both tree tables, in predictable table/ID order."""
     cursor.execute(
         "SELECT id, site_id, tag_id, longitude, latitude "
         "FROM tree "
@@ -75,7 +91,18 @@ def get_trees_with_missing_elevations(cursor):
         "AND latitude IS NOT NULL "
         "ORDER BY id;"
     )
-    return [TreeElevationCandidate(*row) for row in cursor.fetchall()]
+    trees = [TreeElevationCandidate(*row) for row in cursor.fetchall()]
+    cursor.execute(
+        "SELECT id, NULL::integer, cc_tree_id, longitude, latitude "
+        "FROM cc_tree "
+        "WHERE elevation_in_feet IS NULL "
+        "AND longitude IS NOT NULL "
+        "AND latitude IS NOT NULL "
+        "ORDER BY id;"
+    )
+    trees.extend(TreeElevationCandidate(*row, table_name="cc_tree")
+                 for row in cursor.fetchall())
+    return trees
 
 
 def validated_coordinates(tree):
@@ -119,9 +146,8 @@ def lookup_elevations(trees):
         if coordinates is None:
             invalid_trees.append(tree)
             print(
-                "Invalid coordinates for database tree ID "
-                f"{tree.tree_id} (Site ID: {tree.site_id}, Tag ID: {tree.tag_id}, "
-                f"Longitude: {tree.longitude}, Latitude: {tree.latitude})."
+                f"Invalid coordinates for {tree.description}: "
+                f"Longitude: {tree.longitude}, Latitude: {tree.latitude}."
             )
             continue
         valid_trees.append((tree, coordinates))
@@ -143,11 +169,10 @@ def lookup_elevations(trees):
                 if elevation is None:
                     lookup_failures.append(tree)
                     print(
-                        "No valid elevation was returned for database tree ID "
-                        f"{tree.tree_id} (Tag ID: {tree.tag_id})."
+                        f"No valid elevation was returned for {tree.description}."
                     )
                 else:
-                    elevations[tree.tree_id] = elevation
+                    elevations[tree.key] = elevation
         except Exception as batch_error:
             # A single unavailable or corrupt SRTM tile can make a batch fail.
             # Retry one tree at a time so trees in other tiles can still update.
@@ -162,12 +187,11 @@ def lookup_elevations(trees):
                     )
                     if elevation is None:
                         raise ValueError("No valid elevation was returned.")
-                    elevations[tree.tree_id] = elevation
+                    elevations[tree.key] = elevation
                 except Exception as lookup_error:
                     lookup_failures.append(tree)
                     print(
-                        "Elevation lookup failed for database tree ID "
-                        f"{tree.tree_id} (Tag ID: {tree.tag_id}). "
+                        f"Elevation lookup failed for {tree.description}. "
                         f"Reason: {lookup_error}"
                     )
 
@@ -181,23 +205,24 @@ def update_tree_elevations(cursor, trees, elevations):
     database_failures = []
 
     for tree in trees:
-        elevation_meters = elevations.get(tree.tree_id)
+        elevation_meters = elevations.get(tree.key)
         if elevation_meters is None:
             continue
 
         elevation_feet = elevation_meters * METERS_TO_FEET
         try:
+            # Coordinates may have been corrected while the lookup was running.
             cursor.execute(
-                "UPDATE tree "
+                sql.SQL("UPDATE {} "
                 "SET elevation_in_feet = %s "
-                "WHERE id = %s AND elevation_in_feet IS NULL;",
-                (elevation_feet, tree.tree_id),
+                "WHERE id = %s AND elevation_in_feet IS NULL "
+                "AND longitude = %s AND latitude = %s;").format(sql.Identifier(tree.table_name)),
+                (elevation_feet, tree.tree_id, tree.longitude, tree.latitude),
             )
         except psycopg.Error as database_error:
             database_failures.append(tree)
             print(
-                "Database update failed for database tree ID "
-                f"{tree.tree_id} (Tag ID: {tree.tag_id}). "
+                f"Database update failed for {tree.description}. "
                 f"Reason: {database_error}"
             )
             continue
@@ -205,17 +230,15 @@ def update_tree_elevations(cursor, trees, elevations):
         if cursor.rowcount == 1:
             trees_updated += 1
             print(
-                f"Updated database tree ID: {tree.tree_id} "
-                f"(Site ID: {tree.site_id}, Tag ID: {tree.tag_id}, "
-                f"Longitude: {tree.longitude}, Latitude: {tree.latitude}) "
+                f"Updated {tree.description} "
+                f"(Longitude: {tree.longitude}, Latitude: {tree.latitude}) "
                 f"with Elevation: {elevation_feet} Feet"
             )
         else:
-            # Another process may have supplied the elevation after our SELECT.
+            # Another process may have supplied an elevation or corrected GPS.
             concurrently_skipped += 1
             print(
-                "Skipped database tree ID "
-                f"{tree.tree_id} because its elevation is no longer NULL."
+                f"Skipped {tree.description} because the row or GPS data changed."
             )
 
     return trees_updated, concurrently_skipped, database_failures
@@ -247,6 +270,9 @@ def run_elevation_maintenance():
                 f"\n## Found {len(trees)} trees with NULL elevation and GPS coordinates provided. ##"
                 "\n###########################################################################"
             )
+            for table_name in ("tree", "cc_tree"):
+                count = sum(tree.table_name == table_name for tree in trees)
+                print(f"  {table_name}: {count} candidate(s)")
 
             elevations, invalid_trees, lookup_failures = lookup_elevations(trees)
             updated, concurrent_skips, database_failures = update_tree_elevations(

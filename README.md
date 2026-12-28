@@ -19,7 +19,7 @@ is exported through the same pipeline.
 1. In the repository’s GitHub Actions secrets, create `CAMTREES_READ_URL` with
    the read-replica Neon PostgreSQL connection URL and `CAMTREES_WRITE_URL`
    with the writable Neon connection URL. Also create `MAINT_CLIENT_SECRET`,
-   `RAIN_CLIENT_SECRET`, and `TAG_CLIENT_SECRET` with the three EpiCollect API
+   `RAIN_CLIENT_SECRET`, `TAG_CLIENT_SECRET`, and `CHASE_CLIENT_SECRET` with the four EpiCollect API
    client secrets, plus `CAM_DECRYPTION_KEY` for protected exports. Do not add any of
    these values to site files or Jekyll configuration.
 2. Ensure the database views exist with the columns expected by the export
@@ -56,12 +56,13 @@ versions target the current Node.js 24 Actions runtime.
 
 Before exporting public data, the nightly workflow imports EpiCollect Tree TAG
 data, imports EpiCollect tree-maintenance data, imports EpiCollect rain-event data,
-and fills missing tree elevations, in that order. It explicitly selects the
-writable CAMTREES database for these four programs. EpiCollect tokens are
+imports EpiCollect Chestnut Chasers data, and fills missing tree elevations,
+in that order. It explicitly selects the writable CAMTREES database for these
+five programs. EpiCollect tokens are
 requested only when the runner has no valid cached token; their temporary cache
 is never committed or copied into the site.
 
-The three EpiCollect RUN programs remain separate entry points with independent
+The four EpiCollect RUN programs remain separate entry points with independent
 GitHub Actions steps and logs. They share `scripts/epicollect_import_runner.py`,
 which owns project configuration, date windows, token and download orchestration,
 common DataFrame preparation, and successful-run checkpoint updates. Each RUN

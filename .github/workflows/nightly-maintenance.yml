@@ -82,6 +82,16 @@ jobs:
           python -u scripts/RUN_Import_EpiCollect_Rain_Event_Data.py
           > "outputs/nightly/${{ steps.nightly.outputs.timestamp }}_rain-event.log" 2>&1
 
+      - name: Import EpiCollect Chestnut Chasers data
+        env:
+          CAMTREES_WRITE_URL: ${{ secrets.CAMTREES_WRITE_URL }}
+          CHASE_CLIENT_SECRET: ${{ secrets.CHASE_CLIENT_SECRET }}
+          USE_CAMTREES_DATABASE: 'true'
+          EPICOLLECT_TOKEN_DIR: ${{ runner.temp }}/epicollect-tokens
+        run: >-
+          python -u scripts/RUN_Import_EpiCollect_Chestnut_Chasers_Data.py
+          > "outputs/nightly/${{ steps.nightly.outputs.timestamp }}_chestnut-chasers.log" 2>&1
+
       - name: Set missing tree elevations
         env:
           CAMTREES_WRITE_URL: ${{ secrets.CAMTREES_WRITE_URL }}

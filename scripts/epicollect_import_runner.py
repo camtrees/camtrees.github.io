@@ -40,6 +40,17 @@ class EpicollectImportConfig:
     map_index: int
     string_columns: tuple[str, ...] = ()
     filter_by: str = "uploaded_at"
+    parameterized_sql: bool = False
+    log_dataframe: bool = True
+
+
+def normalize_text(value):
+    """Trim EpiCollect text and turn missing values into a genuine SQL NULL."""
+    if value is None or (pd.api.types.is_scalar(value) and pd.isna(value)):
+        return None
+    if not pd.api.types.is_scalar(value):
+        raise ValueError("Expected a scalar text value")
+    return str(value).strip() or None
 
 
 def print_run_header(config: EpicollectImportConfig, testing: bool) -> None:
@@ -96,12 +107,33 @@ def prepare_epicollect_dataframe(
     data: Sequence[dict],
     string_columns: Sequence[str],
     testing: bool,
+    parameterized_sql: bool = False,
+    log_dataframe: bool = True,
 ) -> pd.DataFrame:
     """Apply the preparation steps shared by all EpiCollect imports."""
     dataframe = pd.DataFrame(data)
 
-    print("\nThe DataFrame as received from EpiCollect...")
-    print(tabulate(dataframe, headers="keys", tablefmt="psql"))
+    if parameterized_sql:
+        # Keep original scalar/list values intact. Invalid or missing timestamps
+        # are sorted last and reported by the project's per-record validation.
+        if testing:
+            print("\nKenster is TESTING. Only Kenster records will be processed.")
+            dataframe = dataframe[dataframe.get("created_by", pd.Series(
+                index=dataframe.index, dtype=object
+            )) == "ken.rosenberry@gmail.com"]
+        if "created_at" in dataframe:
+            timestamps = pd.to_datetime(dataframe["created_at"], utc=True,
+                                        errors="coerce", format="mixed")
+            dataframe = dataframe.loc[timestamps.sort_values(kind="stable").index]
+        print(f"\nPrepared {len(dataframe)} EpiCollect record(s) for processing.")
+        if log_dataframe:
+            print("\nThe DataFrame NOW READY to be processed...")
+            print(tabulate(dataframe, headers="keys", tablefmt="psql"))
+        return dataframe
+
+    if log_dataframe:
+        print("\nThe DataFrame as received from EpiCollect...")
+        print(tabulate(dataframe, headers="keys", tablefmt="psql"))
 
     if testing:
         print("\nKenster is TESTING. The DataFrame with only Kenster data...")
@@ -109,10 +141,11 @@ def prepare_epicollect_dataframe(
             dataframe[dataframe["created_by"] != "ken.rosenberry@gmail.com"].index,
             inplace=True,
         )
-        print(tabulate(dataframe, headers="keys", tablefmt="psql"))
+        if log_dataframe:
+            print(tabulate(dataframe, headers="keys", tablefmt="psql"))
 
     # Sort before created_at is converted from a timestamp to an Eastern date.
-    dataframe.sort_values(by="created_at", ascending=True, inplace=True)
+    dataframe.sort_values(by="created_at", ascending=True, inplace=True, kind="stable")
     print("\nThe DataFrame sorted by the 'created_at' column...")
     print(tabulate(dataframe, headers="keys", tablefmt="psql"))
 
@@ -169,6 +202,8 @@ def run_epicollect_import(
                 data,
                 string_columns=config.string_columns,
                 testing=testing,
+                parameterized_sql=config.parameterized_sql,
+                log_dataframe=config.log_dataframe,
             )
             process_dataframe(dataframe)
 
