@@ -7,7 +7,7 @@ nav_order: 98
 <img src="../assets/images/website/changelog.png" alt="CAMTREE Volunteer consulting a day planner showing the ChangeLog" height="512" width="828">
 
 # {{ page.title }}
-_Version: November 15 edit # 1_
+_Version: December 28 edit # 1_
 
 <!-- This content will not appear in the rendered Markdown 
 <details markdown="1">
@@ -49,6 +49,10 @@ Each entry is grouped by month. Within each month, changes are organized by area
 
 <details markdown="1">
 <summary markdown="span"><strong>2026 December</strong></summary>
+
+### Python
+- Created program to import EpiCollect CAM Chestnut Chasers Project into SQL
+- Modified the Set Tree Elevation Data to also process Chestnut Chaser Trees
 
 ### SQL
 - Created tables, views, and functions to support Chestnut Chasers trees
