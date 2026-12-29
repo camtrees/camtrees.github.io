@@ -10,6 +10,11 @@ theme: just-the-docs
 # Our GitHub Pages repository
 url: https://camtrees.github.io
 
+# Internal SQL reference material and working outputs are not published by Jekyll.
+exclude:
+  - sql-reference/
+  - output/
+
 # Public endpoint that receives New Site requests. Paste the deployed Google
 # Apps Script web-app URL here after its permissions have been configured.
 # This URL identifies the endpoint; it is not a password or secret credential.

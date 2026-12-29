@@ -48,7 +48,7 @@ jobs:
         id: nightly
         shell: bash
         run: |
-          mkdir -p outputs/nightly "${{ runner.temp }}/epicollect-tokens"
+          mkdir -p output/nightly "${{ runner.temp }}/epicollect-tokens"
           # Use Maine/Eastern local time and label the filename EST or EDT.
           echo "timestamp=$(TZ=America/New_York date +'%Y-%m-%dT%H-%M-%S-%Z')" >> "$GITHUB_OUTPUT"
 
@@ -60,7 +60,7 @@ jobs:
           EPICOLLECT_TOKEN_DIR: ${{ runner.temp }}/epicollect-tokens
         run: >-
           python -u scripts/RUN_Import_EpiCollect_Tree_TAG_Data.py
-          > "outputs/nightly/${{ steps.nightly.outputs.timestamp }}_tree-tag.log" 2>&1
+          > "output/nightly/${{ steps.nightly.outputs.timestamp }}_tree-tag.log" 2>&1
 
       - name: Import EpiCollect tree-maintenance data
         env:
@@ -70,7 +70,7 @@ jobs:
           EPICOLLECT_TOKEN_DIR: ${{ runner.temp }}/epicollect-tokens
         run: >-
           python -u scripts/RUN_Import_EpiCollect_Tree_Maint_Data.py
-          > "outputs/nightly/${{ steps.nightly.outputs.timestamp }}_tree-maintenance.log" 2>&1
+          > "output/nightly/${{ steps.nightly.outputs.timestamp }}_tree-maintenance.log" 2>&1
 
       - name: Import EpiCollect rain-event data
         env:
@@ -80,7 +80,7 @@ jobs:
           EPICOLLECT_TOKEN_DIR: ${{ runner.temp }}/epicollect-tokens
         run: >-
           python -u scripts/RUN_Import_EpiCollect_Rain_Event_Data.py
-          > "outputs/nightly/${{ steps.nightly.outputs.timestamp }}_rain-event.log" 2>&1
+          > "output/nightly/${{ steps.nightly.outputs.timestamp }}_rain-event.log" 2>&1
 
       - name: Import EpiCollect Chestnut Chasers data
         env:
@@ -90,7 +90,7 @@ jobs:
           EPICOLLECT_TOKEN_DIR: ${{ runner.temp }}/epicollect-tokens
         run: >-
           python -u scripts/RUN_Import_EpiCollect_Chestnut_Chasers_Data.py
-          > "outputs/nightly/${{ steps.nightly.outputs.timestamp }}_chestnut-chasers.log" 2>&1
+          > "output/nightly/${{ steps.nightly.outputs.timestamp }}_chestnut-chasers.log" 2>&1
 
       - name: Set missing tree elevations
         env:
@@ -98,7 +98,7 @@ jobs:
           USE_CAMTREES_DATABASE: 'true'
         run: >-
           python -u scripts/RUN_Set_Tree_Elevation_Data.py
-          > "outputs/nightly/${{ steps.nightly.outputs.timestamp }}_tree-elevation.log" 2>&1
+          > "output/nightly/${{ steps.nightly.outputs.timestamp }}_tree-elevation.log" 2>&1
 
       # Preserve available logs even when a maintenance step fails. Logs are not
       # committed because they may contain private EpiCollect record details.
@@ -107,7 +107,7 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: nightly-maintenance-${{ steps.nightly.outputs.timestamp }}
-          path: outputs/nightly/*.log
+          path: output/nightly/*.log
           if-no-files-found: warn
           retention-days: 30
 

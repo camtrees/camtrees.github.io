@@ -1,0 +1,59 @@
+FIELD	TYPE	INSERT INTO SQL TABLE	MAP TO SQL FIELD	SQL DATA TYPE	IS FOREIGN KEY?	UPDATE ALLOWED?	COMMENT		
+ec5_uuid	TEXT	"cc_tree, cc_tree_health_assessment, cc_tree_photo"	epicollect_uuid	TEXT	NO	NO			
+created_at	DATETIME in ZULU format	"cc_tree, cc_tree_health_assessment, cc_tree_photo"	epicollect_created_at	DATE	NO	NO	Want just the date part in format yyyy/mm/dd converted to US Eastern Time (or Eastern Daylight Saving Time if appropriate)		
+uploaded_at	DATETIME in ZULU format	"cc_tree, cc_tree_health_assessment, cc_tree_photo"	epicollect_uploaded_at	DATE	NO	NO	Want just the date part in format yyyy/mm/dd converted to US Eastern Time (or Eastern Daylight Saving Time if appropriate)		
+created_by	TEXT	"cc_tree, cc_tree_health_assessment, cc_tree_photo"	volunteer_id	INTEGER	"YES, FOREIGN KEY"	NO			
+title	IGNORE								
+LIVE_or_TEST	Skip TEST records	Skip TEST records					Skip TEST records		
+date_observed	DATE in YYYY/MM/DD format	"cc_tree, cc_tree_health_assessment, cc_tree_photo"	date	DATE in YYYY/MM/DD format	NO	NO			
+owner_last_name	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+owner_first_name	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+owner_phone_number	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+owner_email	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+alt_con_last_name	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+alt_con_first_name	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+alt_con_phone_number	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+alt_con_email	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+viewing_restriction	TEXT	cc_tree	viewing_restriction_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+cc_tree_id	TEXT	cc_tree	same	TEXT	NO	NO			
+tacf_tree_id	TEXT	cc_tree	same	TEXT	NO	ONLY IF EXISTING VALUE IS NULL			
+treesnap_tree_id	TEXT	cc_tree	same	TEXT	NO	ONLY IF EXISTING VALUE IS NULL			
+tree_street_address	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+tree_town	TEXT	cc_tree	tree_town_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+tree_state	TEXT	used for town lookup only	used for town lookup only						
+gps_location.latitude	DICTIONARY KEY (FLOAT)	cc_tree	latitude	FLOAT8	NO	ONLY IF GPS COORDINATES ARE MISSING OR gps_locked IS FALSE	Extract latitude from gps_location. Accept longitude and latitude together. Set gps_locked = TRUE when accepted; clear elevation_in_feet if coordinates change.		
+gps_location.longitude	DICTIONARY KEY (FLOAT)	cc_tree	longitude	FLOAT8	NO	ONLY IF GPS COORDINATES ARE MISSING OR gps_locked IS FALSE	Extract longitude from gps_location. Accept longitude and latitude together. Set gps_locked = TRUE when accepted; clear elevation_in_feet if coordinates change.		
+gps_location.accuracy	DICTIONARY KEY (INTEGER)	cc_tree	accuracy_gps_location	INTEGER	NO	ONLY WHEN THE GPS COORDINATE PAIR IS ACCEPTED	Extract accuracy from gps_location; use the accuracy of the accepted reading (NULL if not supplied).		
+gps_location.UTM_Northing	IGNORE						Dictionary key is not imported.		
+gps_location.UTM_Easting	IGNORE						Dictionary key is not imported.		
+gps_location.UTM_Zone	IGNORE						Dictionary key is not imported.		
+how_to_find_tree	TEXT	cc_tree	same	TEXT	NO	YES if new value is NOT NULL			
+access_path	TEXT	cc_tree	access_path_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+access_level	TEXT	cc_tree	access_level_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+form	TEXT	cc_tree	form_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+health	TEXT	cc_tree_health_assessment	health_id	INTEGER	"YES, FOREIGN KEY"	NOT APPLICABLE for cc_tree_health_assessment table			
+significant_damage	MULTI-SELECT TEXT	cc_tree_damage	damage_id	INTEGER	"YES, FOREIGN KEY"	NOT APPLICABLE for cc_tree_damage table			
+peeling_bark	BOOLEAN No/Yes	cc_tree_health_assessment	same	BOOLEAN	NO	NOT APPLICABLE for cc_tree_health_assessment table			
+sprouting_evident	MULTI-SELECT TEXT	cc_tree_sprouting	sprouting_id	INTEGER	"YES, FOREIGN KEY"	NOT APPLICABLE for cc_tree_sprouting table			
+blight_visible	MULTI-SELECT TEXT	cc_tree_blight	blight_id	INTEGER	"YES, FOREIGN KEY"	NOT APPLICABLE for cc_tree_blight table			
+live_crown_ratio	INTEGER	cc_tree_health_assessment	same	INTEGER	NO	NOT APPLICABLE for cc_tree_health_assessment table			
+diameter	INTEGER	cc_tree_health_assessment	diameter_in_inches	INTEGER	NO	NOT APPLICABLE for cc_tree_health_assessment table			
+circumference	INTEGER	cc_tree_health_assessment	see comment				calculate diameter_in_inches from circumference		
+height	INTEGER	cc_tree_health_assessment	height_in_inches	INTEGER	NO	NOT APPLICABLE for cc_tree_health_assessment table			
+nuts_present	TEXT	cc_tree_health_assessment	nuts_present_id	INTEGER	"YES, FOREIGN KEY"	NOT APPLICABLE for cc_tree_health_assessment table			
+last_years_nuts	BOOLEAN No/Yes	cc_tree_health_assessment	same	BOOLEAN	NO	NOT APPLICABLE for cc_tree_health_assessment table			
+catkins	BOOLEAN No/Yes	cc_tree_health_assessment	same	BOOLEAN	NO	NOT APPLICABLE for cc_tree_health_assessment table			
+blossoms	BOOLEAN No/Yes	cc_tree_health_assessment	same	BOOLEAN	NO	NOT APPLICABLE for cc_tree_health_assessment table			
+large_truck_access	BOOLEAN No/Yes	cc_tree	same	BOOLEAN	NO	YES if new value is NOT NULL			
+pollination_method	TEXT	cc_tree	pollination_method_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+harvest_method	TEXT	cc_tree	harvest_method_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+leaf_collected	BOOLEAN No/Yes	cc_tree	same	BOOLEAN	NO	Update if existing value is NULL or FALSE and incoming value is non-NULL			
+leaf_punch_collected	BOOLEAN No/Yes	cc_tree	same	BOOLEAN	NO	Update if existing value is NULL or FALSE and incoming value is non-NULL			
+sun_availability	TEXT	cc_tree	sun_availability_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+tree_density	TEXT	cc_tree	tree_density_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+num_trees_nearby	INTEGER	cc_tree	same	INTEGER	NO	YES if new value is NOT NULL			
+planted_or_wild	TEXT	cc_tree	planted_or_wild_id	INTEGER	"YES, FOREIGN KEY"	YES if new value is NOT NULL			
+planted_trees_nearby	BOOLEAN No/Yes	cc_tree	same	BOOLEAN	NO	YES if new value is NOT NULL			
+photo_1	TEXT	cc_tree_photo	filename	TEXT	NO	NOT APPLICABLE for cc_tree_photo table			
+photo_2	TEXT	cc_tree_photo	filename	TEXT	NO	NOT APPLICABLE for cc_tree_photo table			
+final_comments	TEXT	"cc_tree, cc_tree_health_assessment, cc_tree_photo"	note	TEXT	NO	NO			
