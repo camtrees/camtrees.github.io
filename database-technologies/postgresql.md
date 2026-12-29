@@ -56,13 +56,17 @@ of $5 to $10 per month.
 The color of the SQL tables' headers in the ER Diagram indicates the type and purpose of the tables.
 
 <details markdown="1">
-<summary markdown="span"><strong>Green Tables — The four main tables containing tree related data</strong></summary>
+<summary markdown="span"><strong>Green Tables — The main tables containing tree related data</strong></summary>
 
 - **tree** — All the CAM planted trees under observation
 - **tree_photo** — Photos of the trees. The actual photos are stored in EpiCollect. We compute the URL necessary to view the tree. NOTE: You MUST BE LOGGED INTO EpiCOllect to view the photos.
 - **tree_care_action** — Care actions performed on trees
 - **tree_health_assessment** — Tree measurements and observations to assess the health of the tree
 - **tree_tag** — CAM Tree TAGs and their associated mother and father trees
+- **cc_tree** – Chestnut Trees (other than those planted by CAM) under observation
+- **cc_tree_health_assessment** – Chestnut Chaser tree measurements and observations
+- **cc_tree_photo** — Chestnut Chaser tree Photos. The actual photos are stored in EpiCollect. We compute the URL necessary to view the tree. NOTE: You MUST BE LOGGED INTO EpiCOllect to view the photos.
+
 
 </details>
 
@@ -86,6 +90,9 @@ These tables are also Lookup Tables
 - **site_hub** — Sites contained in each hub
 - **volunteer_interest** — Volunteer's interests. Like watering trees or being available for special events.
 - **volunteer_phone** — Phone numbers at which volunteers can be reached
+- **cc_tree_blight** – Chestnut Chasers Join Table listing types of blight affecting trees during a health_assessment
+- **cc_tree_damage** – Chestnut Chasers Join Table listing types of damage affecting trees during a health_assessment
+- **cc_tree_sprouting** – Chestnut Chasers Join Table listing types of sprouting affecting trees during a health_assessment
 
 </details>
 
@@ -119,6 +126,21 @@ These tables are also Lookup Tables
 - **epicollect_import_date** — Epicollect Import Dates from running Python programs
 - **spatial_ref_sys** — A PostGIS table used for plotting trees on a map
 - **z_test_url** — Test table for Kenster to experiment with URL's and their clickability
+- **cc_tree_access_level_type** – Chestnut Chaser Ease of access for trees
+- **cc_tree_access_path_type** – Chestnut Chaser Tree Access path to a tree
+- **cc_tree_blight_type** – Chestnut Chaser Tree  Visible blight
+- **cc_tree_classification_type** – Chestnut Chaser Tree classification
+- **cc_tree_damage_type** – Chestnut Chaser Tree Visible damage to tree
+- **cc_tree_density_type** – Chestnut Chaser Tree Tree density
+- **cc_tree_form_type** – Chestnut Chaser Tree shape
+- **cc_tree_harvest_method_type** – Chestnut Chaser Tree Access method to harvest tree
+- **cc_tree_health_type** – Chestnut Chaser Tree Tree health
+- **cc_tree_nuts_present_type** – Chestnut Chaser Tree Nut quantity produced by the treeLookup Table
+- **cc_tree_planted_or_wild_type** – Chestnut Chaser Tree Is tree PLANTED or WILD
+- **cc_tree_pollination_method_type** – Chestnut Chaser Tree Access method to pollinate tree
+- **cc_tree_sprouting_type** – Chestnut Chaser Tree Visible tree sprouting
+- **cc_tree_sun_availability_type** – Chestnut Chaser Tree sun availability
+- **cc_tree_viewing_restriction_type** – Chestnut Chaser Tree Viewing RestrictionLookup Table
 
 </details>
 
@@ -157,6 +179,9 @@ These tables are also Lookup Tables
 - **cam_volunteer_interests** - Volunteer's interests. Like watering trees or being available for special events.
 - **cam_volunteer_phone_numbers** - Phone numbers at which volunteers can be reached
 - **cam_volunteers** - Volunteers. All persons referenced in any table must appear in this table.
+- **cam_cc_tree** – Chestnut Trees (other than those planted by CAM) under observation
+- **cam_cc_tree_health_assessment** – Chestnut Chaser Tree measurements and observations
+- **cam_cc_tree_photos_** – Chestnut Chaser Tree Photos. The actual photos are stored in EpiCollect. We compute the URL necessary to view the tree. NOTE: You MUST BE LOGGED INTO EpiCOllect to view the photos.
 
 </details>
 
@@ -272,6 +297,13 @@ These tables are also Lookup Tables
 - **camtrees_add_tree_photo** - Add a new tree photo
 - **camtrees_add_tree** - Add a new tree
 - **camtrees_add_tree_tag_** - Add a new tree TAG
+- **camtrees_add_cc_tree** - Add a new chestnut Chaser tree
+- **camtrees_add_cc_tree_health_assessment** - Add a new Chestnut Chaser health assessment
+- **camtrees_add_cc_tree_photo** - Add a new Chestnut Chaser tree photo
+- **camtrees_add_cc_tree_blight** - Add a new Chestnut Chaser tree blight observation to the join table
+- **camtrees_add_cc_tree_damage** -  Add a new Chestnut Chaser tree damage observation to the join table
+- **camtrees_add_cc_tree_sprouting** - Add a new Chestnut Chaser tree sprouting observation to the join table
+
 
 </details>
 
@@ -307,6 +339,9 @@ These tables are also Lookup Tables
 - **camtrees_tree_exists** - Determine if a tree already exists in the 'tree' table
 - **camtrees_tree_gps_locked** - Get tree's gps_locked value
 - **camtrees_tree_tag_exists** - Determine if a tree TAG already exists in the 'tree_tag' table
+- **camtrees_cc_tree_exists** - Does an EpiCollect record match an existing Chestnut Chaser tree
+- **camtrees_get_nearby_cc_trees** - Get Chestnut  Chaser trees that are close to the EpiCollect tree
+
 
 </details>
 
@@ -317,5 +352,7 @@ These tables are also Lookup Tables
 - **camtrees_update_access_method** - Update a tree's access_method
 - **camtrees_update_tree_form** - Update a tree's form
 - **camtrees_update_tree_gps** - Update a tree's GPS data. Append new access_note data to existing access_note
+- **camtrees_update_cc_tree** - Update date in the Chestnut Chaser main tree table (cc_tree)
+
 
 </details>

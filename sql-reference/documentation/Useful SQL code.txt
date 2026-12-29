@@ -1,0 +1,32 @@
+------------------------------------------------------------------------------------------
+-- Useful SQL code to retrieve SQL Definitions given we no longer maintain SQL
+-- source files outside the PostgreSQL database.
+------------------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------------------
+-- Example code to retrieve a function (camtrees_cc_tree_exists in this example)
+------------------------------------------------------------------------------------------
+SELECT pg_get_functiondef(p.oid)
+FROM pg_proc p
+JOIN pg_namespace n ON n.oid = p.pronamespace
+WHERE n.nspname = 'public'
+  AND p.proname = 'camtrees_cc_tree_exists';
+  
+------------------------------------------------------------------------------------------
+-- Example code retrieve all triggers for a particular table (cc_tree in this example)
+------------------------------------------------------------------------------------------
+SELECT
+    REPLACE(
+        REPLACE(
+            REPLACE(
+                pg_get_triggerdef(t.oid, true),
+                ' ON ', E'\n    ON '
+            ),
+            ' FOR EACH ', E'\n    FOR EACH '
+        ),
+        ' EXECUTE ', E'\n    EXECUTE '
+    ) || ';' AS definition
+FROM pg_trigger t
+WHERE t.tgrelid = 'public.cc_tree'::regclass
+  AND NOT t.tgisinternal
+ORDER BY t.tgname;
