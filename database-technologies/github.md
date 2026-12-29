@@ -28,7 +28,7 @@ Projects are organized into **repositories**. A repository is a centralized loca
 files are stored, changes are tracked, and previous versions can be reviewed or restored
 when needed.
 
-The CAMTREES GitHub account currently contains three repositories:
+The CAMTREES GitHub account currently contains two repositories:
 
 ---
 
@@ -55,7 +55,7 @@ and mobile devices.
 This repository also houses various GitHub Actions:
 - Three actions to generate the CAMTREES Database website.
 - An action called 'Nightly CAM maintenance and public export' which imports EpiCollect
-data into our PostgreSQL database tables, and exports the SQL  public data into json
+data into our PostgreSQL database tables, and exports the SQL public data into json
 files used to display the Database Tables on this website.
 
 
@@ -74,32 +74,6 @@ database hosted by
 <a href="https://neon.com" target="_blank">Neon</a>.
 The name "Create Neon Twin" refers to the creation of this duplicate database copy.
 
-
----
-
-## Repository #3: `camtrees/codebase`
-
-This repository contains the source code used to create and maintain the CAMTREES Database.
-
-It includes:
-
-- SQL code used to create and modify database tables.
-- SQL views, functions, and triggers.
-- Python programs used to import EpiCollect data into PostgreSQL.
-
-To ensure the database remains accurate and reproducible, database administrators should
-update the SQL source files first and then execute the updated code against the CAMTREES
-Database using an SQL management tool.
-
-The Python import programs require access credentials for both EpiCollect and the CAMTREES
-Database hosted by Neon. These credentials are stored separately from the source code in a
-private `.env` file.
-
-Once these Python programs are converted into GitHub Actions, the required credentials
-will be stored securely as encrypted GitHub Secrets.
-
-Until that transition occurs, the `.env` file remains private and is accessible only to
-authorized CAM staff members who also manage the project's shared cloud accounts.
 
 ---
 
