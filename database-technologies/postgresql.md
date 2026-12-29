@@ -356,3 +356,12 @@ These tables are also Lookup Tables
 
 
 </details>
+
+<details markdown="1">
+<summary markdown="span"><strong>'Interrogate' Functions - Called from Python to test certain conditions</strong></summary>
+
+- **camtrees_get_function_definition** - Retrieve a function definition for a given function name
+- **camtrees_get_trigger_definitions** - Retrieve all trigger definitions for a given table name
+
+
+</details>
