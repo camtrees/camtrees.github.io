@@ -20,11 +20,11 @@
 ##            2026-05-07 <hkr> Change EpiCollect 'Notes' field to 'Note'
 ##            2026-05-16 <hkr> Changes required to process WildTACF trees
 ##            2026-06-06 <hkr> Allow for EpiCollect MAP_INDEX
-##            2026-07-11 Use .env file to load EpiCollect access tokens
-##            2026-07-22 Changes for using config.py file
-##            2026-10-19 New LIVE or TEST EpiCollect question
-##            2026-10-19 Remove WILD TACF and WILD CAM pathways
-##            2026-11-14 Use the shared EpiCollect import runner
+##            2026-07-11 <hkr> Use .env file to load EpiCollect access tokens
+##            2026-07-22 <hkr> Changes for using config.py file
+##            2026-10-19 <hkr> New LIVE or TEST EpiCollect question
+##            2026-10-19 <hkr> Remove WILD TACF and WILD CAM pathways
+##            2026-11-14 <hkr> Use the shared EpiCollect import runner
 ###############################################################################
 
 # load globals from config.py file

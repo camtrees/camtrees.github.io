@@ -721,36 +721,6 @@
       "longitude": -70.56432
     },
     {
-      "site": "Wild tree UNKNOWN to TACF",
-      "town": null,
-      "hub": null,
-      "org_code": "WildCAM",
-      "organization": "Chestnuts Across Maine",
-      "site_url": "https://tacf.org/find-wild-american-chestnuts/",
-      "site_location": "",
-      "location_note": null,
-      "contact": "Eva Butler",
-      "primary_caretaker": null,
-      "secondary_caretaker": null,
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "site": "Wild tree KNOWN to TACF",
-      "town": null,
-      "hub": null,
-      "org_code": "WildTACF",
-      "organization": "The American Chestnut Foundation",
-      "site_url": "https://tacf.org/find-wild-american-chestnuts/",
-      "site_location": "",
-      "location_note": null,
-      "contact": "Deni Ranguelova",
-      "primary_caretaker": null,
-      "secondary_caretaker": null,
-      "latitude": null,
-      "longitude": null
-    },
-    {
       "site": "Wolfe's Neck Center for Ag & Env",
       "town": "Freeport",
       "hub": "Freeport",

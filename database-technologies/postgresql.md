@@ -320,7 +320,7 @@ These tables are also Lookup Tables
 <details markdown="1">
 <summary markdown="span"><strong>'Distance' Functions - Used by views to calculate tree distances</strong></summary>
 
-- **camtrees_get_distance_to_closest_wildcam_tree** - Get the distance (in meters) to the closest WildCAM tree
+- **camtrees_get_nearby_cc_trees** - Get Chestnut  Chaser trees that are close to the EpiCollect tree
 
 </details>
 
@@ -340,7 +340,6 @@ These tables are also Lookup Tables
 - **camtrees_tree_gps_locked** - Get tree's gps_locked value
 - **camtrees_tree_tag_exists** - Determine if a tree TAG already exists in the 'tree_tag' table
 - **camtrees_cc_tree_exists** - Does an EpiCollect record match an existing Chestnut Chaser tree
-- **camtrees_get_nearby_cc_trees** - Get Chestnut  Chaser trees that are close to the EpiCollect tree
 
 
 </details>

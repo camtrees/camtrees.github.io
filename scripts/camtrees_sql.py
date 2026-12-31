@@ -18,6 +18,7 @@
 ##          : 2026-09-05 <hkr> Fix Added Row output in sql_camtrees_add_tree_initial_health
 ##          : 2026-11-12 <hkr> Add 'sql_camtrees_add_tree_tag'
 ##          : 2026-11-13 <hkr> Changes to support CAM TREE TAG EpiCollect Project
+##          : 2026-12-31 <hkr> Remove references to WILD trees
 ###############################################################################
 
 # Python libraries
@@ -248,12 +249,6 @@ def sql_camtrees_add_tree(row, record_type, site, tree_number):
         access_path  = row.Access_Path_PLANT
         access_level = row.Access_Level_PLANT
         access_note  = row.Access_Note_PLANT
-    elif record_type == 'WildCAM' or record_type == 'WildTACF':
-        longitude = prepare_string_for_sql(str(row.Tree_Location_WILD["longitude"]))
-        latitude  = prepare_string_for_sql(str(row.Tree_Location_WILD["latitude"]))
-        access_path  = row.Access_Path_WILD
-        access_level = row.Access_Level_WILD
-        access_note  = row.Access_Note_WILD
     else:
         print(f"\t ***** ERROR *****: Invalid Record Type: record_type = {record_type}.")
         return
@@ -364,21 +359,6 @@ def sql_camtrees_add_tree_tag(row, tree_manager_initials):
     print(f"\t +++++ Added tag id#:{id[0][0]} tag_id:{tree_tag_id} to the 'tree_tag' table.")
 
     return  ## END FUNCTION: sql_camtrees_add_tree_tag
-
-
-def sql_camtrees_get_distance_to_closest_wildcam_tree(longitude, latitude):
-    """
-    Does the tree already exist in the SQL 'tree' table?
-    """
-    sql_command = f"""
-        SELECT * from camtrees_get_distance_to_closest_wildcam_tree(
-            p_longitude => '{longitude}' ,
-            p_latitude  => '{latitude}'
-            );
-        """
-    result = execute_query(sql_command)[0] # result will be a tuple with (distance_in_feet, closest_tree_id, longitude, latitude)
-
-    return result ## END FUNCTION: sql_camtrees_get_distance_to_closest_wildcam_tree
 
 
 def sql_get_epicollect_last_import_date(epicollect_project):

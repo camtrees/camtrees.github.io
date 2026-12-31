@@ -5,21 +5,14 @@
       "Tag ID": "001",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=36104181-8ac3-4d24-a629-7594e53d9da7_1781722653.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=36104181-8ac3-4d24-a629-7594e53d9da7_1781722639.jpg"
     },
     {
       "Site": "Arundel Municipal Building",
       "Tag ID": "001",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=36104181-8ac3-4d24-a629-7594e53d9da7_1781722639.jpg"
-    },
-    {
-      "Site": "Arundel Municipal Building",
-      "Tag ID": "002",
-      "Date": "2026-06-14",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=528edf9e-c638-4a1e-9070-cb35489eeef5_1781722722.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=36104181-8ac3-4d24-a629-7594e53d9da7_1781722653.jpg"
     },
     {
       "Site": "Arundel Municipal Building",
@@ -30,10 +23,10 @@
     },
     {
       "Site": "Arundel Municipal Building",
-      "Tag ID": "003",
+      "Tag ID": "002",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=967f19bd-a7ff-4974-a390-1ee0e1df4c84_1781722847.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=528edf9e-c638-4a1e-9070-cb35489eeef5_1781722722.jpg"
     },
     {
       "Site": "Arundel Municipal Building",
@@ -44,10 +37,10 @@
     },
     {
       "Site": "Arundel Municipal Building",
-      "Tag ID": "004",
+      "Tag ID": "003",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=23247848-b792-4e34-8fd3-4d40692bc9fd_1781722971.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=967f19bd-a7ff-4974-a390-1ee0e1df4c84_1781722847.jpg"
     },
     {
       "Site": "Arundel Municipal Building",
@@ -55,6 +48,13 @@
       "Date": "2026-06-14",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=23247848-b792-4e34-8fd3-4d40692bc9fd_1781722949.jpg"
+    },
+    {
+      "Site": "Arundel Municipal Building",
+      "Tag ID": "004",
+      "Date": "2026-06-14",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=23247848-b792-4e34-8fd3-4d40692bc9fd_1781722971.jpg"
     },
     {
       "Site": "BaldPate",
@@ -81,15 +81,15 @@
       "Site": "BaldPate",
       "Tag ID": "032",
       "Date": "2026-06-26",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2ed0109a-249b-4604-b090-4c3fc3588703_1782481434.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2ed0109a-249b-4604-b090-4c3fc3588703_1782481444.jpg"
     },
     {
       "Site": "BaldPate",
       "Tag ID": "032",
       "Date": "2026-06-26",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2ed0109a-249b-4604-b090-4c3fc3588703_1782481444.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2ed0109a-249b-4604-b090-4c3fc3588703_1782481434.jpg"
     },
     {
       "Site": "BaldPate",
@@ -102,15 +102,15 @@
       "Site": "BaldPate",
       "Tag ID": "034",
       "Date": "2026-06-26",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=024c0dd9-0284-4ac6-a243-2e2bd5b21610_1782479761.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=024c0dd9-0284-4ac6-a243-2e2bd5b21610_1782479770.jpg"
     },
     {
       "Site": "BaldPate",
       "Tag ID": "034",
       "Date": "2026-06-26",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=024c0dd9-0284-4ac6-a243-2e2bd5b21610_1782479770.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=024c0dd9-0284-4ac6-a243-2e2bd5b21610_1782479761.jpg"
     },
     {
       "Site": "BaldPate",
@@ -179,22 +179,15 @@
       "Site": "Bangor High School",
       "Tag ID": "002",
       "Date": "2026-06-10",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5f5525f2-f861-486b-8e8a-8a496c362c12_1781120401.jpg"
-    },
-    {
-      "Site": "Bangor High School",
-      "Tag ID": "002",
-      "Date": "2026-06-10",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5f5525f2-f861-486b-8e8a-8a496c362c12_1781120385.jpg"
     },
     {
       "Site": "Bangor High School",
-      "Tag ID": "003",
+      "Tag ID": "002",
       "Date": "2026-06-10",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=21a45a6f-4682-4b10-be45-b0374ed6cb8d_1781120667.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5f5525f2-f861-486b-8e8a-8a496c362c12_1781120401.jpg"
     },
     {
       "Site": "Bangor High School",
@@ -202,6 +195,13 @@
       "Date": "2026-06-10",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=21a45a6f-4682-4b10-be45-b0374ed6cb8d_1781120652.jpg"
+    },
+    {
+      "Site": "Bangor High School",
+      "Tag ID": "003",
+      "Date": "2026-06-10",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=21a45a6f-4682-4b10-be45-b0374ed6cb8d_1781120667.jpg"
     },
     {
       "Site": "Bangor High School",
@@ -249,15 +249,15 @@
       "Site": "BBA Chestnut Orchard",
       "Tag ID": "003",
       "Date": "2025-11-19",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=cb7785ed-2b36-46af-9258-d248e8184972_1763583145.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=cb7785ed-2b36-46af-9258-d248e8184972_1763583157.jpg"
     },
     {
       "Site": "BBA Chestnut Orchard",
       "Tag ID": "003",
       "Date": "2025-11-19",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=cb7785ed-2b36-46af-9258-d248e8184972_1763583157.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=cb7785ed-2b36-46af-9258-d248e8184972_1763583145.jpg"
     },
     {
       "Site": "Biddeford Community Garden at Rotary Park",
@@ -403,15 +403,15 @@
       "Site": "Camp Pondicherry",
       "Tag ID": "002",
       "Date": "2026-05-27",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8d04fe8d-9279-4a3a-bbf0-5ee7b385b848_1779890842.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8d04fe8d-9279-4a3a-bbf0-5ee7b385b848_1779890833.jpg"
     },
     {
       "Site": "Camp Pondicherry",
       "Tag ID": "002",
       "Date": "2026-05-27",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8d04fe8d-9279-4a3a-bbf0-5ee7b385b848_1779890833.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8d04fe8d-9279-4a3a-bbf0-5ee7b385b848_1779890842.jpg"
     },
     {
       "Site": "Camp Pondicherry",
@@ -515,15 +515,15 @@
       "Site": "Campus",
       "Tag ID": "003",
       "Date": "2026-06-05",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=da7f53bc-c274-41fe-adbd-4bff346af2e9_1780679705.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=da7f53bc-c274-41fe-adbd-4bff346af2e9_1780679689.jpg"
     },
     {
       "Site": "Campus",
       "Tag ID": "003",
       "Date": "2026-06-05",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=da7f53bc-c274-41fe-adbd-4bff346af2e9_1780679689.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=da7f53bc-c274-41fe-adbd-4bff346af2e9_1780679705.jpg"
     },
     {
       "Site": "Campus",
@@ -536,15 +536,15 @@
       "Site": "Campus",
       "Tag ID": "004",
       "Date": "2026-06-05",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e3d24cab-427f-4141-a6b6-a571dfbf3760_1780680119.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e3d24cab-427f-4141-a6b6-a571dfbf3760_1780680101.jpg"
     },
     {
       "Site": "Campus",
       "Tag ID": "004",
       "Date": "2026-06-05",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e3d24cab-427f-4141-a6b6-a571dfbf3760_1780680101.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e3d24cab-427f-4141-a6b6-a571dfbf3760_1780680119.jpg"
     },
     {
       "Site": "Campus",
@@ -740,14 +740,14 @@
       "Tag ID": "007",
       "Date": "2026-09-10",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=04de5172-be15-4a44-89da-3f201005917e_1789050279.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=04de5172-be15-4a44-89da-3f201005917e_1789050291.jpg"
     },
     {
       "Site": "Chestnut Street Park",
       "Tag ID": "007",
       "Date": "2026-09-10",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=04de5172-be15-4a44-89da-3f201005917e_1789050291.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=04de5172-be15-4a44-89da-3f201005917e_1789050279.jpg"
     },
     {
       "Site": "Chestnut Street Park",
@@ -802,15 +802,15 @@
       "Site": "Corinna Village Green",
       "Tag ID": "001",
       "Date": "2026-06-17",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c3ece4ba-28af-401d-bea9-48f72460abf4_1781718266.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c3ece4ba-28af-401d-bea9-48f72460abf4_1781718251.jpg"
     },
     {
       "Site": "Corinna Village Green",
       "Tag ID": "001",
       "Date": "2026-06-17",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c3ece4ba-28af-401d-bea9-48f72460abf4_1781718251.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c3ece4ba-28af-401d-bea9-48f72460abf4_1781718266.jpg"
     },
     {
       "Site": "Corinna Village Green",
@@ -844,22 +844,15 @@
       "Site": "Corinna Village Green",
       "Tag ID": "004",
       "Date": "2026-06-17",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7c92c7c1-b5b1-414a-94bf-8111d8caaf45_1781718437.jpg"
-    },
-    {
-      "Site": "Corinna Village Green",
-      "Tag ID": "004",
-      "Date": "2026-06-17",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7c92c7c1-b5b1-414a-94bf-8111d8caaf45_1781718359.jpg"
     },
     {
       "Site": "Corinna Village Green",
-      "Tag ID": "005",
+      "Tag ID": "004",
       "Date": "2026-06-17",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7ae3f5b6-52f6-4649-a791-d1791445d7b0_1781717959.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7c92c7c1-b5b1-414a-94bf-8111d8caaf45_1781718437.jpg"
     },
     {
       "Site": "Corinna Village Green",
@@ -870,10 +863,10 @@
     },
     {
       "Site": "Corinna Village Green",
-      "Tag ID": "006",
+      "Tag ID": "005",
       "Date": "2026-06-17",
       "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=55659753-5a7a-43c0-9ac5-ccb35333f8fb_1781717759.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7ae3f5b6-52f6-4649-a791-d1791445d7b0_1781717959.jpg"
     },
     {
       "Site": "Corinna Village Green",
@@ -881,6 +874,13 @@
       "Date": "2026-06-17",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=55659753-5a7a-43c0-9ac5-ccb35333f8fb_1781717826.jpg"
+    },
+    {
+      "Site": "Corinna Village Green",
+      "Tag ID": "006",
+      "Date": "2026-06-17",
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=55659753-5a7a-43c0-9ac5-ccb35333f8fb_1781717759.jpg"
     },
     {
       "Site": "Cousins River Fields & Marsh Preserve",
@@ -935,22 +935,15 @@
       "Site": "Cousins River Fields & Marsh Preserve",
       "Tag ID": "007",
       "Date": "2026-05-27",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f8293fa2-a0e0-4e9a-98d7-16d23ecd409b_1779912869.jpg"
-    },
-    {
-      "Site": "Cousins River Fields & Marsh Preserve",
-      "Tag ID": "007",
-      "Date": "2026-05-27",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f8293fa2-a0e0-4e9a-98d7-16d23ecd409b_1779912888.jpg"
     },
     {
       "Site": "Cousins River Fields & Marsh Preserve",
-      "Tag ID": "008",
+      "Tag ID": "007",
       "Date": "2026-05-27",
       "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=fcd8716f-8281-4d83-a238-17bb1bbf01b8_1779913032.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f8293fa2-a0e0-4e9a-98d7-16d23ecd409b_1779912869.jpg"
     },
     {
       "Site": "Cousins River Fields & Marsh Preserve",
@@ -961,10 +954,10 @@
     },
     {
       "Site": "Cousins River Fields & Marsh Preserve",
-      "Tag ID": "009",
+      "Tag ID": "008",
       "Date": "2026-05-27",
       "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ad6f4677-7857-4e47-a114-b878345ba91a_1779913235.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=fcd8716f-8281-4d83-a238-17bb1bbf01b8_1779913032.jpg"
     },
     {
       "Site": "Cousins River Fields & Marsh Preserve",
@@ -972,6 +965,13 @@
       "Date": "2026-05-27",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ad6f4677-7857-4e47-a114-b878345ba91a_1779913248.jpg"
+    },
+    {
+      "Site": "Cousins River Fields & Marsh Preserve",
+      "Tag ID": "009",
+      "Date": "2026-05-27",
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ad6f4677-7857-4e47-a114-b878345ba91a_1779913235.jpg"
     },
     {
       "Site": "Cousins River Fields & Marsh Preserve",
@@ -991,22 +991,15 @@
       "Site": "Cousins River Fields & Marsh Preserve",
       "Tag ID": "011",
       "Date": "2026-07-17",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7c6aa571-fc6b-40d5-91de-245a806539b9_1784307057.jpg"
-    },
-    {
-      "Site": "Cousins River Fields & Marsh Preserve",
-      "Tag ID": "011",
-      "Date": "2026-07-17",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7c6aa571-fc6b-40d5-91de-245a806539b9_1784312027.jpg"
     },
     {
       "Site": "Cousins River Fields & Marsh Preserve",
-      "Tag ID": "012",
+      "Tag ID": "011",
       "Date": "2026-07-17",
       "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7667c512-7896-4e62-a87e-223e1d28d1ed_1784312323.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7c6aa571-fc6b-40d5-91de-245a806539b9_1784307057.jpg"
     },
     {
       "Site": "Cousins River Fields & Marsh Preserve",
@@ -1014,6 +1007,13 @@
       "Date": "2026-07-17",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7667c512-7896-4e62-a87e-223e1d28d1ed_1784312350.jpg"
+    },
+    {
+      "Site": "Cousins River Fields & Marsh Preserve",
+      "Tag ID": "012",
+      "Date": "2026-07-17",
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7667c512-7896-4e62-a87e-223e1d28d1ed_1784312323.jpg"
     },
     {
       "Site": "Cousins River Fields & Marsh Preserve",
@@ -1306,15 +1306,15 @@
       "Site": "Dead River Trailhead Log Landing",
       "Tag ID": "001",
       "Date": "2026-06-25",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d907661c-6788-4aa3-8204-22d6c0d420d4_1782407157.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d907661c-6788-4aa3-8204-22d6c0d420d4_1782407140.jpg"
     },
     {
       "Site": "Dead River Trailhead Log Landing",
       "Tag ID": "001",
       "Date": "2026-06-25",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d907661c-6788-4aa3-8204-22d6c0d420d4_1782407140.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d907661c-6788-4aa3-8204-22d6c0d420d4_1782407157.jpg"
     },
     {
       "Site": "Dead River Trailhead Log Landing",
@@ -1376,15 +1376,15 @@
       "Site": "Dead River Trailhead Log Landing",
       "Tag ID": "006",
       "Date": "2026-06-25",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e5d90292-6943-4928-b61d-62cbbef0cf85_1782408407.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e5d90292-6943-4928-b61d-62cbbef0cf85_1782408393.jpg"
     },
     {
       "Site": "Dead River Trailhead Log Landing",
       "Tag ID": "006",
       "Date": "2026-06-25",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e5d90292-6943-4928-b61d-62cbbef0cf85_1782408393.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e5d90292-6943-4928-b61d-62cbbef0cf85_1782408407.jpg"
     },
     {
       "Site": "Dead River Trailhead Log Landing",
@@ -1418,22 +1418,15 @@
       "Site": "Erickson Fields Preserve",
       "Tag ID": "001",
       "Date": "2026-06-12",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f25760ac-3481-44c3-8bdc-766a4d40e418_1781281753.jpg"
-    },
-    {
-      "Site": "Erickson Fields Preserve",
-      "Tag ID": "001",
-      "Date": "2026-06-12",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f25760ac-3481-44c3-8bdc-766a4d40e418_1781281855.jpg"
     },
     {
       "Site": "Erickson Fields Preserve",
-      "Tag ID": "002",
+      "Tag ID": "001",
       "Date": "2026-06-12",
       "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9dd2b98c-fd3e-40fb-b1a5-7fa6443c3b97_1781281109.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f25760ac-3481-44c3-8bdc-766a4d40e418_1781281753.jpg"
     },
     {
       "Site": "Erickson Fields Preserve",
@@ -1444,10 +1437,10 @@
     },
     {
       "Site": "Erickson Fields Preserve",
-      "Tag ID": "003",
+      "Tag ID": "002",
       "Date": "2026-06-12",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9c6fb790-dd5e-477b-8fc2-0a287629113d_1781282568.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9dd2b98c-fd3e-40fb-b1a5-7fa6443c3b97_1781281109.jpg"
     },
     {
       "Site": "Erickson Fields Preserve",
@@ -1455,6 +1448,13 @@
       "Date": "2026-06-12",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9c6fb790-dd5e-477b-8fc2-0a287629113d_1781282546.jpg"
+    },
+    {
+      "Site": "Erickson Fields Preserve",
+      "Tag ID": "003",
+      "Date": "2026-06-12",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9c6fb790-dd5e-477b-8fc2-0a287629113d_1781282568.jpg"
     },
     {
       "Site": "Erickson Fields Preserve",
@@ -1495,22 +1495,15 @@
       "Site": "Field NE of Main Building",
       "Tag ID": "006",
       "Date": "2026-05-30",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d74df9c3-121f-4ccc-b947-2e6020b82606_1780169989.jpg"
-    },
-    {
-      "Site": "Field NE of Main Building",
-      "Tag ID": "006",
-      "Date": "2026-05-30",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d74df9c3-121f-4ccc-b947-2e6020b82606_1780169973.jpg"
     },
     {
       "Site": "Field NE of Main Building",
-      "Tag ID": "007",
+      "Tag ID": "006",
       "Date": "2026-05-30",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=16590b93-0543-410e-9c52-d33e48f26e97_1780170129.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d74df9c3-121f-4ccc-b947-2e6020b82606_1780169989.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1518,6 +1511,13 @@
       "Date": "2026-05-30",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=16590b93-0543-410e-9c52-d33e48f26e97_1780170148.jpg"
+    },
+    {
+      "Site": "Field NE of Main Building",
+      "Tag ID": "007",
+      "Date": "2026-05-30",
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=16590b93-0543-410e-9c52-d33e48f26e97_1780170129.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1565,22 +1565,15 @@
       "Site": "Field NE of Main Building",
       "Tag ID": "017",
       "Date": "2026-05-30",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=14e3d401-050f-447d-b161-397925adab23_1780170613.jpg"
-    },
-    {
-      "Site": "Field NE of Main Building",
-      "Tag ID": "017",
-      "Date": "2026-05-30",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=14e3d401-050f-447d-b161-397925adab23_1780170627.jpg"
     },
     {
       "Site": "Field NE of Main Building",
-      "Tag ID": "018",
+      "Tag ID": "017",
       "Date": "2026-05-30",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=514590fa-bf56-4ee7-acdf-f6d70701acec_1780170728.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=14e3d401-050f-447d-b161-397925adab23_1780170613.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1588,6 +1581,13 @@
       "Date": "2026-05-30",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=514590fa-bf56-4ee7-acdf-f6d70701acec_1780170714.jpg"
+    },
+    {
+      "Site": "Field NE of Main Building",
+      "Tag ID": "018",
+      "Date": "2026-05-30",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=514590fa-bf56-4ee7-acdf-f6d70701acec_1780170728.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1621,22 +1621,15 @@
       "Site": "Field NE of Main Building",
       "Tag ID": "021",
       "Date": "2026-05-30",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e9a11ae5-d798-445d-b5e6-62af56885548_1780171728.jpg"
-    },
-    {
-      "Site": "Field NE of Main Building",
-      "Tag ID": "021",
-      "Date": "2026-05-30",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e9a11ae5-d798-445d-b5e6-62af56885548_1780171714.jpg"
     },
     {
       "Site": "Field NE of Main Building",
-      "Tag ID": "022",
+      "Tag ID": "021",
       "Date": "2026-05-30",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f03a223d-4a23-4dda-864c-5159dc8c95bb_1780171838.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e9a11ae5-d798-445d-b5e6-62af56885548_1780171728.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1644,6 +1637,13 @@
       "Date": "2026-05-30",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f03a223d-4a23-4dda-864c-5159dc8c95bb_1780171826.jpg"
+    },
+    {
+      "Site": "Field NE of Main Building",
+      "Tag ID": "022",
+      "Date": "2026-05-30",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f03a223d-4a23-4dda-864c-5159dc8c95bb_1780171838.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1719,15 +1719,15 @@
       "Site": "Field NE of Main Building",
       "Tag ID": "029",
       "Date": "2026-05-30",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=3d93303f-3c87-4094-8de5-8d9c100a9775_1780172628.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=3d93303f-3c87-4094-8de5-8d9c100a9775_1780172640.jpg"
     },
     {
       "Site": "Field NE of Main Building",
       "Tag ID": "029",
       "Date": "2026-05-30",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=3d93303f-3c87-4094-8de5-8d9c100a9775_1780172640.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=3d93303f-3c87-4094-8de5-8d9c100a9775_1780172628.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1747,15 +1747,15 @@
       "Site": "Field NE of Main Building",
       "Tag ID": "031",
       "Date": "2026-05-30",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0276a527-80db-40ae-84ad-3f95aa4b785b_1780169075.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0276a527-80db-40ae-84ad-3f95aa4b785b_1780169059.jpg"
     },
     {
       "Site": "Field NE of Main Building",
       "Tag ID": "031",
       "Date": "2026-05-30",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0276a527-80db-40ae-84ad-3f95aa4b785b_1780169059.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0276a527-80db-40ae-84ad-3f95aa4b785b_1780169075.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1775,22 +1775,15 @@
       "Site": "Field NE of Main Building",
       "Tag ID": "033",
       "Date": "2026-06-05",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5afdf5b4-60b9-4ac4-816a-5107140ecc2a_1780680922.jpg"
-    },
-    {
-      "Site": "Field NE of Main Building",
-      "Tag ID": "033",
-      "Date": "2026-06-05",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5afdf5b4-60b9-4ac4-816a-5107140ecc2a_1780680904.jpg"
     },
     {
       "Site": "Field NE of Main Building",
-      "Tag ID": "034",
+      "Tag ID": "033",
       "Date": "2026-06-05",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=91dcd10e-8504-4a79-b6b2-7c8bc87eeca4_1780681687.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5afdf5b4-60b9-4ac4-816a-5107140ecc2a_1780680922.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1801,10 +1794,10 @@
     },
     {
       "Site": "Field NE of Main Building",
-      "Tag ID": "035",
+      "Tag ID": "034",
       "Date": "2026-06-05",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b2ced266-c3f9-489f-9cc6-f5e27eb78ec0_1780682101.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=91dcd10e-8504-4a79-b6b2-7c8bc87eeca4_1780681687.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1812,6 +1805,13 @@
       "Date": "2026-06-05",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b2ced266-c3f9-489f-9cc6-f5e27eb78ec0_1780682081.jpg"
+    },
+    {
+      "Site": "Field NE of Main Building",
+      "Tag ID": "035",
+      "Date": "2026-06-05",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b2ced266-c3f9-489f-9cc6-f5e27eb78ec0_1780682101.jpg"
     },
     {
       "Site": "Field NE of Main Building",
@@ -1873,15 +1873,15 @@
       "Site": "Fort Point State Park",
       "Tag ID": "004",
       "Date": "2026-06-07",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0ef9f3de-747f-451f-9cea-d2c1e80871a0_1780860388.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0ef9f3de-747f-451f-9cea-d2c1e80871a0_1780860363.jpg"
     },
     {
       "Site": "Fort Point State Park",
       "Tag ID": "004",
       "Date": "2026-06-07",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0ef9f3de-747f-451f-9cea-d2c1e80871a0_1780860363.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0ef9f3de-747f-451f-9cea-d2c1e80871a0_1780860388.jpg"
     },
     {
       "Site": "Fort Point State Park",
@@ -1901,15 +1901,15 @@
       "Site": "Fort Point State Park",
       "Tag ID": "006",
       "Date": "2026-06-07",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5c51c8bf-3619-4b42-b15c-4bdd6001bc78_1780860787.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5c51c8bf-3619-4b42-b15c-4bdd6001bc78_1780860806.jpg"
     },
     {
       "Site": "Fort Point State Park",
       "Tag ID": "006",
       "Date": "2026-06-07",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5c51c8bf-3619-4b42-b15c-4bdd6001bc78_1780860806.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=5c51c8bf-3619-4b42-b15c-4bdd6001bc78_1780860787.jpg"
     },
     {
       "Site": "Fort Point State Park",
@@ -1929,15 +1929,15 @@
       "Site": "Fort Point State Park",
       "Tag ID": "008",
       "Date": "2026-06-07",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a5063c75-9c52-4da8-835c-121f559972c0_1780861528.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a5063c75-9c52-4da8-835c-121f559972c0_1780861515.jpg"
     },
     {
       "Site": "Fort Point State Park",
       "Tag ID": "008",
       "Date": "2026-06-07",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a5063c75-9c52-4da8-835c-121f559972c0_1780861515.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a5063c75-9c52-4da8-835c-121f559972c0_1780861528.jpg"
     },
     {
       "Site": "Fort Point State Park",
@@ -2161,14 +2161,14 @@
       "Tag ID": "023",
       "Date": "2026-07-07",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=43aeff33-c100-4947-aeca-47598e3b8529_1783444962.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=43aeff33-c100-4947-aeca-47598e3b8529_1783444982.jpg"
     },
     {
       "Site": "Hackers Hill",
       "Tag ID": "023",
       "Date": "2026-07-07",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=43aeff33-c100-4947-aeca-47598e3b8529_1783444982.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=43aeff33-c100-4947-aeca-47598e3b8529_1783444962.jpg"
     },
     {
       "Site": "Hackers Hill",
@@ -2182,14 +2182,14 @@
       "Tag ID": "023",
       "Date": "2026-08-30",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7a240ab1-56ad-4e45-9135-3787d1167932_1788101032.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7a240ab1-56ad-4e45-9135-3787d1167932_1788101045.jpg"
     },
     {
       "Site": "Hackers Hill",
       "Tag ID": "023",
       "Date": "2026-08-30",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7a240ab1-56ad-4e45-9135-3787d1167932_1788101045.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7a240ab1-56ad-4e45-9135-3787d1167932_1788101032.jpg"
     },
     {
       "Site": "Hackers Hill",
@@ -2203,14 +2203,14 @@
       "Tag ID": "025",
       "Date": "2026-07-07",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=24306350-771a-44eb-954c-f202c5d1e69b_1783444493.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=24306350-771a-44eb-954c-f202c5d1e69b_1783444438.jpg"
     },
     {
       "Site": "Hackers Hill",
       "Tag ID": "025",
       "Date": "2026-07-07",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=24306350-771a-44eb-954c-f202c5d1e69b_1783444438.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=24306350-771a-44eb-954c-f202c5d1e69b_1783444493.jpg"
     },
     {
       "Site": "Hackers Hill",
@@ -2231,14 +2231,14 @@
       "Tag ID": "001",
       "Date": "2025-09-07",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2917289e-7598-49d4-8026-4d1da6e30492_1757285174.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2917289e-7598-49d4-8026-4d1da6e30492_1757285210.jpg"
     },
     {
       "Site": "Hebron Station School",
       "Tag ID": "001",
       "Date": "2025-09-07",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2917289e-7598-49d4-8026-4d1da6e30492_1757285210.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2917289e-7598-49d4-8026-4d1da6e30492_1757285174.jpg"
     },
     {
       "Site": "Hebron Station School",
@@ -2266,14 +2266,14 @@
       "Tag ID": "002",
       "Date": "2025-09-07",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1180cd85-2447-4f49-9a9c-2d8eead5e5eb_1757286173.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1180cd85-2447-4f49-9a9c-2d8eead5e5eb_1757286227.jpg"
     },
     {
       "Site": "Hebron Station School",
       "Tag ID": "002",
       "Date": "2025-09-07",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1180cd85-2447-4f49-9a9c-2d8eead5e5eb_1757286227.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1180cd85-2447-4f49-9a9c-2d8eead5e5eb_1757286173.jpg"
     },
     {
       "Site": "Hebron Station School",
@@ -2321,22 +2321,15 @@
       "Site": "Hurricane Valley Farm",
       "Tag ID": "001",
       "Date": "2026-06-03",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b3114ac5-c15c-452b-9d55-48a7fd5046a1_1780511061.jpg"
-    },
-    {
-      "Site": "Hurricane Valley Farm",
-      "Tag ID": "001",
-      "Date": "2026-06-03",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b3114ac5-c15c-452b-9d55-48a7fd5046a1_1780511018.jpg"
     },
     {
       "Site": "Hurricane Valley Farm",
-      "Tag ID": "002",
+      "Tag ID": "001",
       "Date": "2026-06-03",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d4330e89-f15e-4ea3-88fa-36bd49daa71d_1780511258.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b3114ac5-c15c-452b-9d55-48a7fd5046a1_1780511061.jpg"
     },
     {
       "Site": "Hurricane Valley Farm",
@@ -2344,6 +2337,13 @@
       "Date": "2026-06-03",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d4330e89-f15e-4ea3-88fa-36bd49daa71d_1780511241.jpg"
+    },
+    {
+      "Site": "Hurricane Valley Farm",
+      "Tag ID": "002",
+      "Date": "2026-06-03",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d4330e89-f15e-4ea3-88fa-36bd49daa71d_1780511258.jpg"
     },
     {
       "Site": "Hurricane Valley Farm",
@@ -2426,15 +2426,15 @@
       "Site": "Maine Youth Fish and Game Club",
       "Tag ID": "001",
       "Date": "2026-06-09",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=97044cec-b459-4197-b1a0-0d420cdc141e_1781037501.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=97044cec-b459-4197-b1a0-0d420cdc141e_1781037485.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
       "Tag ID": "001",
       "Date": "2026-06-09",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=97044cec-b459-4197-b1a0-0d420cdc141e_1781037485.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=97044cec-b459-4197-b1a0-0d420cdc141e_1781037501.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
@@ -2454,15 +2454,15 @@
       "Site": "Maine Youth Fish and Game Club",
       "Tag ID": "003",
       "Date": "2026-06-09",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bbac5ef7-e749-445b-8724-ec4a11b5ee90_1781037914.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bbac5ef7-e749-445b-8724-ec4a11b5ee90_1781037930.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
       "Tag ID": "003",
       "Date": "2026-06-09",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bbac5ef7-e749-445b-8724-ec4a11b5ee90_1781037930.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bbac5ef7-e749-445b-8724-ec4a11b5ee90_1781037914.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
@@ -2482,15 +2482,15 @@
       "Site": "Maine Youth Fish and Game Club",
       "Tag ID": "005",
       "Date": "2026-06-09",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2d5e2acc-a34c-4ffb-bab8-54558448cd75_1781038378.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2d5e2acc-a34c-4ffb-bab8-54558448cd75_1781038390.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
       "Tag ID": "005",
       "Date": "2026-06-09",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2d5e2acc-a34c-4ffb-bab8-54558448cd75_1781038390.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2d5e2acc-a34c-4ffb-bab8-54558448cd75_1781038378.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
@@ -2510,22 +2510,15 @@
       "Site": "Maine Youth Fish and Game Club",
       "Tag ID": "007",
       "Date": "2026-06-09",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=56d0060e-ad7d-42ba-871f-cc422c92870e_1781039702.jpg"
-    },
-    {
-      "Site": "Maine Youth Fish and Game Club",
-      "Tag ID": "007",
-      "Date": "2026-06-09",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=56d0060e-ad7d-42ba-871f-cc422c92870e_1781039685.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
-      "Tag ID": "008",
+      "Tag ID": "007",
       "Date": "2026-06-09",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=449920ee-d9eb-4a1f-8d5f-3b9c2ba80a03_1781039971.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=56d0060e-ad7d-42ba-871f-cc422c92870e_1781039702.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
@@ -2536,10 +2529,10 @@
     },
     {
       "Site": "Maine Youth Fish and Game Club",
-      "Tag ID": "009",
+      "Tag ID": "008",
       "Date": "2026-06-09",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=50cce931-e545-48ce-8c37-3cf70e1d73ab_1781039324.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=449920ee-d9eb-4a1f-8d5f-3b9c2ba80a03_1781039971.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
@@ -2550,10 +2543,10 @@
     },
     {
       "Site": "Maine Youth Fish and Game Club",
-      "Tag ID": "010",
+      "Tag ID": "009",
       "Date": "2026-06-09",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c9e59793-8ef4-4739-ab35-0028e7438646_1781040603.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=50cce931-e545-48ce-8c37-3cf70e1d73ab_1781039324.jpg"
     },
     {
       "Site": "Maine Youth Fish and Game Club",
@@ -2563,11 +2556,11 @@
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c9e59793-8ef4-4739-ab35-0028e7438646_1781040580.jpg"
     },
     {
-      "Site": "Mary Snow School",
-      "Tag ID": "001",
-      "Date": "2026-06-10",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e7caddff-d7e0-4190-b8c2-2361fdfa3211_1781123307.jpg"
+      "Site": "Maine Youth Fish and Game Club",
+      "Tag ID": "010",
+      "Date": "2026-06-09",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c9e59793-8ef4-4739-ab35-0028e7438646_1781040603.jpg"
     },
     {
       "Site": "Mary Snow School",
@@ -2578,10 +2571,10 @@
     },
     {
       "Site": "Mary Snow School",
-      "Tag ID": "002",
+      "Tag ID": "001",
       "Date": "2026-06-10",
       "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=22036858-aa02-4c0f-98a9-c5e923b6bf84_1781122963.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e7caddff-d7e0-4190-b8c2-2361fdfa3211_1781123307.jpg"
     },
     {
       "Site": "Mary Snow School",
@@ -2589,6 +2582,13 @@
       "Date": "2026-06-10",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=22036858-aa02-4c0f-98a9-c5e923b6bf84_1781122978.jpg"
+    },
+    {
+      "Site": "Mary Snow School",
+      "Tag ID": "002",
+      "Date": "2026-06-10",
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=22036858-aa02-4c0f-98a9-c5e923b6bf84_1781122963.jpg"
     },
     {
       "Site": "Mary Snow School",
@@ -2630,14 +2630,14 @@
       "Tag ID": "007",
       "Date": "2026-06-23",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=850fa20f-774a-49d5-a856-a5222e0af012_1782223181.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=850fa20f-774a-49d5-a856-a5222e0af012_1782223201.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "007",
       "Date": "2026-06-23",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=850fa20f-774a-49d5-a856-a5222e0af012_1782223201.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=850fa20f-774a-49d5-a856-a5222e0af012_1782223181.jpg"
     },
     {
       "Site": "Mayberry Hill",
@@ -2657,15 +2657,15 @@
       "Site": "Mayberry Hill",
       "Tag ID": "008",
       "Date": "2025-08-23",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=68318f99-f058-4f61-a3e8-2268106633c8_1755971783.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=68318f99-f058-4f61-a3e8-2268106633c8_1755971801.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "008",
       "Date": "2025-08-23",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=68318f99-f058-4f61-a3e8-2268106633c8_1755971801.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=68318f99-f058-4f61-a3e8-2268106633c8_1755971783.jpg"
     },
     {
       "Site": "Mayberry Hill",
@@ -2741,15 +2741,15 @@
       "Site": "Mayberry Hill",
       "Tag ID": "010",
       "Date": "2025-08-23",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f4f8a76f-a8a9-442c-9953-4ae61d583cfa_1755973226.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f4f8a76f-a8a9-442c-9953-4ae61d583cfa_1755973248.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "010",
       "Date": "2025-08-23",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f4f8a76f-a8a9-442c-9953-4ae61d583cfa_1755973248.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=f4f8a76f-a8a9-442c-9953-4ae61d583cfa_1755973226.jpg"
     },
     {
       "Site": "Mayberry Hill",
@@ -2804,15 +2804,15 @@
       "Site": "Mayberry Hill",
       "Tag ID": "013",
       "Date": "2025-08-23",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=51919098-03d8-468e-82bb-8315ca71e258_1755972271.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=51919098-03d8-468e-82bb-8315ca71e258_1755972256.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "013",
       "Date": "2025-08-23",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=51919098-03d8-468e-82bb-8315ca71e258_1755972256.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=51919098-03d8-468e-82bb-8315ca71e258_1755972271.jpg"
     },
     {
       "Site": "Mayberry Hill",
@@ -2874,15 +2874,15 @@
       "Site": "Mayberry Hill",
       "Tag ID": "015",
       "Date": "2025-08-23",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=6c31b559-9f63-48e4-b7b8-257f72c9d9e5_1755973121.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=6c31b559-9f63-48e4-b7b8-257f72c9d9e5_1755972975.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "015",
       "Date": "2025-08-23",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=6c31b559-9f63-48e4-b7b8-257f72c9d9e5_1755972975.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=6c31b559-9f63-48e4-b7b8-257f72c9d9e5_1755973121.jpg"
     },
     {
       "Site": "Mayberry Hill",
@@ -2910,14 +2910,14 @@
       "Tag ID": "015",
       "Date": "2026-09-08",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=067c405e-ba17-4bae-a08e-751dcbf14b57_1788898886.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=067c405e-ba17-4bae-a08e-751dcbf14b57_1788898913.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "015",
       "Date": "2026-09-08",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=067c405e-ba17-4bae-a08e-751dcbf14b57_1788898913.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=067c405e-ba17-4bae-a08e-751dcbf14b57_1788898886.jpg"
     },
     {
       "Site": "Mayberry Hill",
@@ -2938,14 +2938,14 @@
       "Tag ID": "017",
       "Date": "2026-06-23",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=3b719787-ea67-4c20-b526-20a961042628_1782224491.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=3b719787-ea67-4c20-b526-20a961042628_1782224536.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "017",
       "Date": "2026-06-23",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=3b719787-ea67-4c20-b526-20a961042628_1782224536.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=3b719787-ea67-4c20-b526-20a961042628_1782224491.jpg"
     },
     {
       "Site": "Mayberry Hill",
@@ -2958,15 +2958,15 @@
       "Site": "Mayberry Hill",
       "Tag ID": "018",
       "Date": "2025-08-23",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=664d1d03-4d0e-4def-9d6d-6454cedaee3e_1755971328.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=664d1d03-4d0e-4def-9d6d-6454cedaee3e_1755971342.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "018",
       "Date": "2025-08-23",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=664d1d03-4d0e-4def-9d6d-6454cedaee3e_1755971342.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=664d1d03-4d0e-4def-9d6d-6454cedaee3e_1755971328.jpg"
     },
     {
       "Site": "Mayberry Hill",
@@ -3015,14 +3015,14 @@
       "Tag ID": "019",
       "Date": "2026-06-23",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c45ca1e4-9a16-4284-87c4-acdb4608d1f2_1782225309.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c45ca1e4-9a16-4284-87c4-acdb4608d1f2_1782225373.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "019",
       "Date": "2026-06-23",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c45ca1e4-9a16-4284-87c4-acdb4608d1f2_1782225373.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c45ca1e4-9a16-4284-87c4-acdb4608d1f2_1782225309.jpg"
     },
     {
       "Site": "Mayberry Hill",
@@ -3113,14 +3113,14 @@
       "Tag ID": "028",
       "Date": "2026-09-08",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=640b75e3-331a-4092-8d4a-06f22a962048_1788897620.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=640b75e3-331a-4092-8d4a-06f22a962048_1788897607.jpg"
     },
     {
       "Site": "Mayberry Hill",
       "Tag ID": "028",
       "Date": "2026-09-08",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=640b75e3-331a-4092-8d4a-06f22a962048_1788897607.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=640b75e3-331a-4092-8d4a-06f22a962048_1788897620.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3182,22 +3182,15 @@
       "Site": "Murray Point Road",
       "Tag ID": "006",
       "Date": "2026-05-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=949ff5da-f9b6-4911-a586-62f8295697bd_1779474780.jpg"
-    },
-    {
-      "Site": "Murray Point Road",
-      "Tag ID": "006",
-      "Date": "2026-05-22",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=949ff5da-f9b6-4911-a586-62f8295697bd_1779474737.jpg"
     },
     {
       "Site": "Murray Point Road",
-      "Tag ID": "007",
+      "Tag ID": "006",
       "Date": "2026-05-22",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=4ce0e403-76a9-417e-9a6c-b910dc90e6e9_1779463689.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=949ff5da-f9b6-4911-a586-62f8295697bd_1779474780.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3205,6 +3198,13 @@
       "Date": "2026-05-22",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=4ce0e403-76a9-417e-9a6c-b910dc90e6e9_1779463713.jpg"
+    },
+    {
+      "Site": "Murray Point Road",
+      "Tag ID": "007",
+      "Date": "2026-05-22",
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=4ce0e403-76a9-417e-9a6c-b910dc90e6e9_1779463689.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3224,15 +3224,15 @@
       "Site": "Murray Point Road",
       "Tag ID": "009",
       "Date": "2026-05-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=fa7557cc-2a28-4ead-9261-f0a7bf0851ac_1779466152.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=fa7557cc-2a28-4ead-9261-f0a7bf0851ac_1779466081.jpg"
     },
     {
       "Site": "Murray Point Road",
       "Tag ID": "009",
       "Date": "2026-05-22",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=fa7557cc-2a28-4ead-9261-f0a7bf0851ac_1779466081.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=fa7557cc-2a28-4ead-9261-f0a7bf0851ac_1779466152.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3266,22 +3266,15 @@
       "Site": "Murray Point Road",
       "Tag ID": "012",
       "Date": "2026-05-22",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=29121901-a2bc-4b1c-9dc0-1a5fc7eaf32d_1779471877.jpg"
-    },
-    {
-      "Site": "Murray Point Road",
-      "Tag ID": "012",
-      "Date": "2026-05-22",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=29121901-a2bc-4b1c-9dc0-1a5fc7eaf32d_1779471912.jpg"
     },
     {
       "Site": "Murray Point Road",
-      "Tag ID": "013",
+      "Tag ID": "012",
       "Date": "2026-05-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=00abd8e2-1fde-4d5d-9a92-7209c31f69fd_1779475147.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=29121901-a2bc-4b1c-9dc0-1a5fc7eaf32d_1779471877.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3292,10 +3285,10 @@
     },
     {
       "Site": "Murray Point Road",
-      "Tag ID": "014",
+      "Tag ID": "013",
       "Date": "2026-05-22",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=fc693699-b96f-47b3-9519-76e7fbec5ff9_1779474876.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=00abd8e2-1fde-4d5d-9a92-7209c31f69fd_1779475147.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3306,10 +3299,10 @@
     },
     {
       "Site": "Murray Point Road",
-      "Tag ID": "015",
+      "Tag ID": "014",
       "Date": "2026-05-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ea8edf93-dcfb-435c-879e-e42f682bd0e9_1779474634.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=fc693699-b96f-47b3-9519-76e7fbec5ff9_1779474876.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3317,6 +3310,13 @@
       "Date": "2026-05-22",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ea8edf93-dcfb-435c-879e-e42f682bd0e9_1779474604.jpg"
+    },
+    {
+      "Site": "Murray Point Road",
+      "Tag ID": "015",
+      "Date": "2026-05-22",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ea8edf93-dcfb-435c-879e-e42f682bd0e9_1779474634.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3350,22 +3350,15 @@
       "Site": "Murray Point Road",
       "Tag ID": "018",
       "Date": "2026-05-22",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b0f8244e-ec11-4eb3-a3bd-93599fdb93db_1779472979.jpg"
-    },
-    {
-      "Site": "Murray Point Road",
-      "Tag ID": "018",
-      "Date": "2026-05-22",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b0f8244e-ec11-4eb3-a3bd-93599fdb93db_1779473040.jpg"
     },
     {
       "Site": "Murray Point Road",
-      "Tag ID": "019",
+      "Tag ID": "018",
       "Date": "2026-05-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bceafc86-3001-4b56-8d1e-246019131fb3_1779472169.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b0f8244e-ec11-4eb3-a3bd-93599fdb93db_1779472979.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3373,6 +3366,13 @@
       "Date": "2026-05-22",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bceafc86-3001-4b56-8d1e-246019131fb3_1779472126.jpg"
+    },
+    {
+      "Site": "Murray Point Road",
+      "Tag ID": "019",
+      "Date": "2026-05-22",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bceafc86-3001-4b56-8d1e-246019131fb3_1779472169.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3392,15 +3392,15 @@
       "Site": "Murray Point Road",
       "Tag ID": "021",
       "Date": "2026-05-22",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ce3da67b-34db-48cd-ba4f-65cfb1cfe73f_1779465544.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ce3da67b-34db-48cd-ba4f-65cfb1cfe73f_1779465570.jpg"
     },
     {
       "Site": "Murray Point Road",
       "Tag ID": "021",
       "Date": "2026-05-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ce3da67b-34db-48cd-ba4f-65cfb1cfe73f_1779465570.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=ce3da67b-34db-48cd-ba4f-65cfb1cfe73f_1779465544.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3448,22 +3448,15 @@
       "Site": "Murray Point Road",
       "Tag ID": "027",
       "Date": "2026-05-22",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a5b86ae8-423d-42dd-bf40-3b30a23d1119_1779475573.jpg"
-    },
-    {
-      "Site": "Murray Point Road",
-      "Tag ID": "027",
-      "Date": "2026-05-22",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a5b86ae8-423d-42dd-bf40-3b30a23d1119_1779475714.jpg"
     },
     {
       "Site": "Murray Point Road",
-      "Tag ID": "028",
+      "Tag ID": "027",
       "Date": "2026-05-22",
       "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1ce86517-f004-4b62-883b-fda80aa055d4_1779475342.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a5b86ae8-423d-42dd-bf40-3b30a23d1119_1779475573.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3471,6 +3464,13 @@
       "Date": "2026-05-22",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1ce86517-f004-4b62-883b-fda80aa055d4_1779475380.jpg"
+    },
+    {
+      "Site": "Murray Point Road",
+      "Tag ID": "028",
+      "Date": "2026-05-22",
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1ce86517-f004-4b62-883b-fda80aa055d4_1779475342.jpg"
     },
     {
       "Site": "Murray Point Road",
@@ -3504,22 +3504,15 @@
       "Site": "Orono High School",
       "Tag ID": "001",
       "Date": "2026-05-21",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=952ec272-1bf5-4754-8ce5-581c711d9121_1779385075.jpg"
-    },
-    {
-      "Site": "Orono High School",
-      "Tag ID": "001",
-      "Date": "2026-05-21",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=952ec272-1bf5-4754-8ce5-581c711d9121_1779385100.jpg"
     },
     {
       "Site": "Orono High School",
-      "Tag ID": "002",
+      "Tag ID": "001",
       "Date": "2026-05-21",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=22b89f80-40bb-4823-82ec-fca1fe3ebe73_1779384931.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=952ec272-1bf5-4754-8ce5-581c711d9121_1779385075.jpg"
     },
     {
       "Site": "Orono High School",
@@ -3530,10 +3523,10 @@
     },
     {
       "Site": "Orono High School",
-      "Tag ID": "003",
+      "Tag ID": "002",
       "Date": "2026-05-21",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0ee02cd0-b794-4d8f-a7ba-70fd29af2953_1779381896.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=22b89f80-40bb-4823-82ec-fca1fe3ebe73_1779384931.jpg"
     },
     {
       "Site": "Orono High School",
@@ -3541,6 +3534,13 @@
       "Date": "2026-05-21",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0ee02cd0-b794-4d8f-a7ba-70fd29af2953_1779381026.jpg"
+    },
+    {
+      "Site": "Orono High School",
+      "Tag ID": "003",
+      "Date": "2026-05-21",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0ee02cd0-b794-4d8f-a7ba-70fd29af2953_1779381896.jpg"
     },
     {
       "Site": "Orono High School",
@@ -3574,22 +3574,15 @@
       "Site": "Orono High School",
       "Tag ID": "006",
       "Date": "2026-05-21",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0600c4eb-c3e2-436b-a15f-db5ee4ad32a9_1779382940.jpg"
-    },
-    {
-      "Site": "Orono High School",
-      "Tag ID": "006",
-      "Date": "2026-05-21",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0600c4eb-c3e2-436b-a15f-db5ee4ad32a9_1779382958.jpg"
     },
     {
       "Site": "Orono High School",
-      "Tag ID": "007",
+      "Tag ID": "006",
       "Date": "2026-05-21",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=77c978c1-9aac-4a96-8f11-7ebcd70f5855_1779383199.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0600c4eb-c3e2-436b-a15f-db5ee4ad32a9_1779382940.jpg"
     },
     {
       "Site": "Orono High School",
@@ -3597,6 +3590,13 @@
       "Date": "2026-05-21",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=77c978c1-9aac-4a96-8f11-7ebcd70f5855_1779383179.jpg"
+    },
+    {
+      "Site": "Orono High School",
+      "Tag ID": "007",
+      "Date": "2026-05-21",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=77c978c1-9aac-4a96-8f11-7ebcd70f5855_1779383199.jpg"
     },
     {
       "Site": "Orono High School",
@@ -3616,15 +3616,15 @@
       "Site": "Orono High School",
       "Tag ID": "009",
       "Date": "2026-05-21",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=26744b04-9cb6-4aac-816a-2b96e30a2671_1779384295.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=26744b04-9cb6-4aac-816a-2b96e30a2671_1779384418.jpg"
     },
     {
       "Site": "Orono High School",
       "Tag ID": "009",
       "Date": "2026-05-21",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=26744b04-9cb6-4aac-816a-2b96e30a2671_1779384418.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=26744b04-9cb6-4aac-816a-2b96e30a2671_1779384295.jpg"
     },
     {
       "Site": "Orono High School",
@@ -3644,15 +3644,15 @@
       "Site": "Peabody Fitch Woods",
       "Tag ID": "001",
       "Date": "2025-08-24",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2f357923-e81a-4ad8-80d7-6d2991dfc15f_1756066542.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2f357923-e81a-4ad8-80d7-6d2991dfc15f_1756066525.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
       "Tag ID": "001",
       "Date": "2025-08-24",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2f357923-e81a-4ad8-80d7-6d2991dfc15f_1756066525.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2f357923-e81a-4ad8-80d7-6d2991dfc15f_1756066542.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3666,14 +3666,14 @@
       "Tag ID": "001",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=cccd83e2-f5b2-4968-9573-1df93cda7b88_1781461478.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=cccd83e2-f5b2-4968-9573-1df93cda7b88_1781461502.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
       "Tag ID": "001",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=cccd83e2-f5b2-4968-9573-1df93cda7b88_1781461502.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=cccd83e2-f5b2-4968-9573-1df93cda7b88_1781461478.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3708,21 +3708,14 @@
       "Tag ID": "002",
       "Date": "2025-09-23",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=abc64509-40b7-44e8-a07c-c4761ab91850_1758641689.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=abc64509-40b7-44e8-a07c-c4761ab91850_1758641744.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
       "Tag ID": "002",
       "Date": "2025-09-23",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=abc64509-40b7-44e8-a07c-c4761ab91850_1758641744.jpg"
-    },
-    {
-      "Site": "Peabody Fitch Woods",
-      "Tag ID": "003",
-      "Date": "2025-08-24",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=64a6bc9c-1305-44f8-b44c-6199223b6e97_1756066119.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=abc64509-40b7-44e8-a07c-c4761ab91850_1758641689.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3730,6 +3723,13 @@
       "Date": "2025-08-24",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=64a6bc9c-1305-44f8-b44c-6199223b6e97_1756066242.jpg"
+    },
+    {
+      "Site": "Peabody Fitch Woods",
+      "Tag ID": "003",
+      "Date": "2025-08-24",
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=64a6bc9c-1305-44f8-b44c-6199223b6e97_1756066119.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3743,14 +3743,14 @@
       "Tag ID": "003",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=aebd4d5f-0943-4e1c-864a-0f2c5a58e6b0_1781452130.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=aebd4d5f-0943-4e1c-864a-0f2c5a58e6b0_1781452101.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
       "Tag ID": "003",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=aebd4d5f-0943-4e1c-864a-0f2c5a58e6b0_1781452101.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=aebd4d5f-0943-4e1c-864a-0f2c5a58e6b0_1781452130.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3770,15 +3770,15 @@
       "Site": "Peabody Fitch Woods",
       "Tag ID": "004",
       "Date": "2025-08-24",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=48345538-255b-4bdd-9890-778360b67bea_1756065486.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=48345538-255b-4bdd-9890-778360b67bea_1756065446.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
       "Tag ID": "004",
       "Date": "2025-08-24",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=48345538-255b-4bdd-9890-778360b67bea_1756065446.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=48345538-255b-4bdd-9890-778360b67bea_1756065486.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3841,14 +3841,14 @@
       "Tag ID": "005",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c751ff2a-73a5-44a2-861e-280581375942_1781450991.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c751ff2a-73a5-44a2-861e-280581375942_1781451032.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
       "Tag ID": "005",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c751ff2a-73a5-44a2-861e-280581375942_1781451032.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c751ff2a-73a5-44a2-861e-280581375942_1781450991.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3883,14 +3883,14 @@
       "Tag ID": "006",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1746ec44-6d46-43ca-ae7a-4de53ebabb09_1781450409.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1746ec44-6d46-43ca-ae7a-4de53ebabb09_1781450471.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
       "Tag ID": "006",
       "Date": "2026-06-14",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1746ec44-6d46-43ca-ae7a-4de53ebabb09_1781450471.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=1746ec44-6d46-43ca-ae7a-4de53ebabb09_1781450409.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3903,22 +3903,15 @@
       "Site": "Peabody Fitch Woods",
       "Tag ID": "021",
       "Date": "2025-08-24",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a1478222-49c4-4377-afc9-cef9508d987c_1756067483.jpg"
-    },
-    {
-      "Site": "Peabody Fitch Woods",
-      "Tag ID": "021",
-      "Date": "2025-08-24",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a1478222-49c4-4377-afc9-cef9508d987c_1756067500.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
       "Tag ID": "021",
-      "Date": "2025-09-23",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8a3fb8ed-2d7d-46e9-a5ee-5ce5fddc0564_1758642355.jpg"
+      "Date": "2025-08-24",
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a1478222-49c4-4377-afc9-cef9508d987c_1756067483.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3930,9 +3923,9 @@
     {
       "Site": "Peabody Fitch Woods",
       "Tag ID": "021",
-      "Date": "2026-06-14",
+      "Date": "2025-09-23",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c2606894-1dd8-4db2-9e11-a1dd2e02c3f5_1781453896.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8a3fb8ed-2d7d-46e9-a5ee-5ce5fddc0564_1758642355.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3940,6 +3933,13 @@
       "Date": "2026-06-14",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c2606894-1dd8-4db2-9e11-a1dd2e02c3f5_1781453879.jpg"
+    },
+    {
+      "Site": "Peabody Fitch Woods",
+      "Tag ID": "021",
+      "Date": "2026-06-14",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c2606894-1dd8-4db2-9e11-a1dd2e02c3f5_1781453896.jpg"
     },
     {
       "Site": "Peabody Fitch Woods",
@@ -3995,14 +3995,14 @@
       "Tag ID": "003",
       "Date": "2025-08-25",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0b14c203-814b-4151-95e9-6411d673dea8_1756068178.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2793ee86-6478-4e64-bc65-c109eaaf5cf3_1756066705.jpg"
     },
     {
       "Site": "PVT KLC House",
       "Tag ID": "003",
       "Date": "2025-08-25",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=2793ee86-6478-4e64-bc65-c109eaaf5cf3_1756066705.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=0b14c203-814b-4151-95e9-6411d673dea8_1756068178.jpg"
     },
     {
       "Site": "PVT KLC House",
@@ -4121,14 +4121,14 @@
       "Tag ID": "001",
       "Date": "2026-05-27",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=45c1a451-fe30-41df-a925-52e61151cff9_1779920022.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=45c1a451-fe30-41df-a925-52e61151cff9_1779919980.jpg"
     },
     {
       "Site": "PVT RWB Parkland",
       "Tag ID": "001",
       "Date": "2026-05-27",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=45c1a451-fe30-41df-a925-52e61151cff9_1779919980.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=45c1a451-fe30-41df-a925-52e61151cff9_1779920022.jpg"
     },
     {
       "Site": "PVT RWB Parkland",
@@ -4303,14 +4303,14 @@
       "Tag ID": "014",
       "Date": "2026-09-22",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d9ba2ce7-7879-4258-9b8f-b337f3a18a84_1790101776.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d9ba2ce7-7879-4258-9b8f-b337f3a18a84_1790101791.jpg"
     },
     {
       "Site": "SLSP Boat Ramp",
       "Tag ID": "014",
       "Date": "2026-09-22",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d9ba2ce7-7879-4258-9b8f-b337f3a18a84_1790101791.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=d9ba2ce7-7879-4258-9b8f-b337f3a18a84_1790101776.jpg"
     },
     {
       "Site": "SLSP Boat Ramp",
@@ -4401,21 +4401,14 @@
       "Tag ID": "002",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e04728c8-f73c-4a8f-a75b-1bbc0c79df07_1783949082.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e04728c8-f73c-4a8f-a75b-1bbc0c79df07_1783949041.jpg"
     },
     {
       "Site": "SLSP New Gate",
       "Tag ID": "002",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e04728c8-f73c-4a8f-a75b-1bbc0c79df07_1783949041.jpg"
-    },
-    {
-      "Site": "SLSP New Gate",
-      "Tag ID": "002",
-      "Date": "2026-09-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e9586e9b-ccf1-4d8d-922f-88bdf6a94c01_1790098522.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e04728c8-f73c-4a8f-a75b-1bbc0c79df07_1783949082.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4423,6 +4416,13 @@
       "Date": "2026-09-22",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e9586e9b-ccf1-4d8d-922f-88bdf6a94c01_1790098553.jpg"
+    },
+    {
+      "Site": "SLSP New Gate",
+      "Tag ID": "002",
+      "Date": "2026-09-22",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e9586e9b-ccf1-4d8d-922f-88bdf6a94c01_1790098522.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4492,21 +4492,14 @@
       "Tag ID": "005",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=11f4c106-bfd4-4442-b489-e42471676f0f_1783951799.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=11f4c106-bfd4-4442-b489-e42471676f0f_1783951769.jpg"
     },
     {
       "Site": "SLSP New Gate",
       "Tag ID": "005",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=11f4c106-bfd4-4442-b489-e42471676f0f_1783951769.jpg"
-    },
-    {
-      "Site": "SLSP New Gate",
-      "Tag ID": "005",
-      "Date": "2026-09-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=22197395-1717-4f98-8580-8457b5cd7270_1790100053.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=11f4c106-bfd4-4442-b489-e42471676f0f_1783951799.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4514,6 +4507,13 @@
       "Date": "2026-09-22",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=22197395-1717-4f98-8580-8457b5cd7270_1790100064.jpg"
+    },
+    {
+      "Site": "SLSP New Gate",
+      "Tag ID": "005",
+      "Date": "2026-09-22",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=22197395-1717-4f98-8580-8457b5cd7270_1790100053.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4554,15 +4554,15 @@
       "Site": "SLSP New Gate",
       "Tag ID": "007",
       "Date": "2025-08-30",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c08ad00d-b339-4d17-a0e1-84ee6cb316c6_1756575376.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c08ad00d-b339-4d17-a0e1-84ee6cb316c6_1756575480.jpg"
     },
     {
       "Site": "SLSP New Gate",
       "Tag ID": "007",
       "Date": "2025-08-30",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c08ad00d-b339-4d17-a0e1-84ee6cb316c6_1756575480.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c08ad00d-b339-4d17-a0e1-84ee6cb316c6_1756575376.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4576,14 +4576,14 @@
       "Tag ID": "007",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e7a28c37-dce5-49a4-8f8a-f8ba0fac2222_1783948740.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e7a28c37-dce5-49a4-8f8a-f8ba0fac2222_1783948698.jpg"
     },
     {
       "Site": "SLSP New Gate",
       "Tag ID": "007",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e7a28c37-dce5-49a4-8f8a-f8ba0fac2222_1783948698.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=e7a28c37-dce5-49a4-8f8a-f8ba0fac2222_1783948740.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4758,21 +4758,14 @@
       "Tag ID": "015",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8ccebdcd-782f-4f86-b05c-527c7d7aed11_1783952388.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8ccebdcd-782f-4f86-b05c-527c7d7aed11_1783952371.jpg"
     },
     {
       "Site": "SLSP New Gate",
       "Tag ID": "015",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8ccebdcd-782f-4f86-b05c-527c7d7aed11_1783952371.jpg"
-    },
-    {
-      "Site": "SLSP New Gate",
-      "Tag ID": "015",
-      "Date": "2026-09-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9ec54fa4-3e2d-418a-a781-8599f4d1e2fd_1790100193.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8ccebdcd-782f-4f86-b05c-527c7d7aed11_1783952388.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4780,6 +4773,13 @@
       "Date": "2026-09-22",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9ec54fa4-3e2d-418a-a781-8599f4d1e2fd_1790100205.jpg"
+    },
+    {
+      "Site": "SLSP New Gate",
+      "Tag ID": "015",
+      "Date": "2026-09-22",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9ec54fa4-3e2d-418a-a781-8599f4d1e2fd_1790100193.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4807,14 +4807,14 @@
       "Tag ID": "016",
       "Date": "2026-09-22",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8e56dc24-a06d-4d92-827c-285f795ce5a2_1790100640.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8e56dc24-a06d-4d92-827c-285f795ce5a2_1790100629.jpg"
     },
     {
       "Site": "SLSP New Gate",
       "Tag ID": "016",
       "Date": "2026-09-22",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8e56dc24-a06d-4d92-827c-285f795ce5a2_1790100629.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=8e56dc24-a06d-4d92-827c-285f795ce5a2_1790100640.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4835,21 +4835,14 @@
       "Tag ID": "017",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=02580027-a33e-4210-861a-0b76db14b933_1783952745.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=02580027-a33e-4210-861a-0b76db14b933_1783952711.jpg"
     },
     {
       "Site": "SLSP New Gate",
       "Tag ID": "017",
       "Date": "2026-07-13",
       "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=02580027-a33e-4210-861a-0b76db14b933_1783952711.jpg"
-    },
-    {
-      "Site": "SLSP New Gate",
-      "Tag ID": "017",
-      "Date": "2026-09-22",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=4c6f6069-5bc2-4b64-a68b-3216564ba95e_1790099934.jpg"
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=02580027-a33e-4210-861a-0b76db14b933_1783952745.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4857,6 +4850,13 @@
       "Date": "2026-09-22",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=4c6f6069-5bc2-4b64-a68b-3216564ba95e_1790099945.jpg"
+    },
+    {
+      "Site": "SLSP New Gate",
+      "Tag ID": "017",
+      "Date": "2026-09-22",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=4c6f6069-5bc2-4b64-a68b-3216564ba95e_1790099934.jpg"
     },
     {
       "Site": "SLSP New Gate",
@@ -4890,15 +4890,15 @@
       "Site": "Tidal Falls Preserve",
       "Tag ID": "001",
       "Date": "2026-06-26",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=68821adb-ca39-4fed-a299-6e51ec3818cf_1782502721.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=68821adb-ca39-4fed-a299-6e51ec3818cf_1782502695.jpg"
     },
     {
       "Site": "Tidal Falls Preserve",
       "Tag ID": "001",
       "Date": "2026-06-26",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=68821adb-ca39-4fed-a299-6e51ec3818cf_1782502695.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=68821adb-ca39-4fed-a299-6e51ec3818cf_1782502721.jpg"
     },
     {
       "Site": "Tidal Falls Preserve",
@@ -4946,22 +4946,15 @@
       "Site": "Tidal Falls Preserve",
       "Tag ID": "006",
       "Date": "2026-06-26",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bb7cfffe-6364-4f54-8255-1b0bc31f7616_1782505754.jpg"
-    },
-    {
-      "Site": "Tidal Falls Preserve",
-      "Tag ID": "006",
-      "Date": "2026-06-26",
       "Tag Photo": false,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bb7cfffe-6364-4f54-8255-1b0bc31f7616_1782505773.jpg"
     },
     {
       "Site": "Tidal Falls Preserve",
-      "Tag ID": "007",
+      "Tag ID": "006",
       "Date": "2026-06-26",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c7b75932-499c-443e-8e81-b39dd7739156_1782504262.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=bb7cfffe-6364-4f54-8255-1b0bc31f7616_1782505754.jpg"
     },
     {
       "Site": "Tidal Falls Preserve",
@@ -4969,6 +4962,13 @@
       "Date": "2026-06-26",
       "Tag Photo": true,
       "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c7b75932-499c-443e-8e81-b39dd7739156_1782504241.jpg"
+    },
+    {
+      "Site": "Tidal Falls Preserve",
+      "Tag ID": "007",
+      "Date": "2026-06-26",
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=c7b75932-499c-443e-8e81-b39dd7739156_1782504262.jpg"
     },
     {
       "Site": "Tidal Falls Preserve",
@@ -5030,15 +5030,15 @@
       "Site": "West of Main Building",
       "Tag ID": "002",
       "Date": "2026-05-29",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=363ab008-4204-4ea1-8cda-3a481cdc05d1_1780078524.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=363ab008-4204-4ea1-8cda-3a481cdc05d1_1780078565.jpg"
     },
     {
       "Site": "West of Main Building",
       "Tag ID": "002",
       "Date": "2026-05-29",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=363ab008-4204-4ea1-8cda-3a481cdc05d1_1780078565.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=363ab008-4204-4ea1-8cda-3a481cdc05d1_1780078524.jpg"
     },
     {
       "Site": "West of Main Building",
@@ -5086,99 +5086,15 @@
       "Site": "West of Main Building",
       "Tag ID": "014",
       "Date": "2026-05-29",
-      "Tag Photo": true,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9d4bc17b-2871-4e61-92c1-9f392345110c_1780079211.jpg"
+      "Tag Photo": false,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9d4bc17b-2871-4e61-92c1-9f392345110c_1780079193.jpg"
     },
     {
       "Site": "West of Main Building",
       "Tag ID": "014",
       "Date": "2026-05-29",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9d4bc17b-2871-4e61-92c1-9f392345110c_1780079193.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-BR004",
-      "Date": "2026-04-26",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=40d2d524-b9ce-4682-8083-8e4bf35ea50c_1777230541.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-FP001",
-      "Date": "2026-06-07",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=92c5cd81-5709-4d3c-b023-10863c64e531_1780862670.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-FP001",
-      "Date": "2026-06-07",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=92c5cd81-5709-4d3c-b023-10863c64e531_1780862644.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-FP002",
-      "Date": "2026-06-07",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=78c71c1c-6255-4baa-b4b0-38ea134e1ae3_1780862349.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-HA111",
-      "Date": "2026-06-15",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7b941469-3f25-4cb8-8358-e4c577990f4d_1781563797.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-HA111",
-      "Date": "2026-06-15",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=7b941469-3f25-4cb8-8358-e4c577990f4d_1781563817.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-HA222",
-      "Date": "2026-06-15",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a72d6644-f549-474d-a73c-0022f732acb4_1781565230.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-HA222",
-      "Date": "2026-06-15",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=a72d6644-f549-474d-a73c-0022f732acb4_1781565273.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-RD001",
-      "Date": "2026-06-16",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b8a2e93a-2d9a-4284-9866-6f7119cbd048_1781642471.jpg"
-    },
-    {
-      "Site": "Wild tree KNOWN to TACF",
-      "Tag ID": "ME-RD001",
-      "Date": "2026-06-16",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=b8a2e93a-2d9a-4284-9866-6f7119cbd048_1781642446.jpg"
-    },
-    {
-      "Site": "Wild tree UNKNOWN to TACF",
-      "Tag ID": "-70.716516 43.997666",
-      "Date": "2025-10-03",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=880f6b62-2a5b-4ee1-a857-7750edb5d22e_1759506443.jpg"
-    },
-    {
-      "Site": "Wild tree UNKNOWN to TACF",
-      "Tag ID": "-70.716516 43.997666",
-      "Date": "2025-10-03",
-      "Tag Photo": false,
-      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=880f6b62-2a5b-4ee1-a857-7750edb5d22e_1759506408.jpg"
+      "Tag Photo": true,
+      "Photo URL": "https://five.epicollect.net/api/internal/media/cam-tree-maintenance?type=photo&format=entry_original&name=9d4bc17b-2871-4e61-92c1-9f392345110c_1780079211.jpg"
     }
   ]
 }

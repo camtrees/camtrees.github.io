@@ -38,7 +38,7 @@ CAM_TREE_COLUMNS = (
     "town",
     "hub",
     "cam_org",
-    "date_planted_or_observed(wild)",
+    "date_planted",
     "planted_by",
     "primary_caretaker",
     "secondary_caretaker",
