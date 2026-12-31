@@ -3,7 +3,7 @@
   <p><strong>EpiCollect login required:</strong> Sign in to EpiCollect in this browser before selecting <strong>View Tree Photo</strong>. Otherwise, EpiCollect will display an authorization error instead of the photograph.</p>
 </aside>
 
-<section class="cam-table" data-cam-table data-source="{{ '/data/cam_tree_photos.json' | relative_url }}">
+<section class="cam-table cam-table--site-tag" data-cam-table data-source="{{ '/data/cam_tree_photos.json' | relative_url }}">
   <!-- This table intentionally provides search and CSV export, but no map,
        print, or column-chooser actions. -->
   <div class="cam-table__controls">
@@ -45,5 +45,5 @@
 </section>
 
 <!-- Shared assets; query values prevent stale browser caches. -->
-<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261114-tree-tags-1">
+<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261231-site-tag-widths-1">
 <script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20261231-cam-record-links-2"></script>

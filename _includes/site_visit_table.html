@@ -1,5 +1,5 @@
 <!-- Site Visit shell; JavaScript builds the table from public JSON. -->
-<section class="cam-table" data-cam-table data-source="{{ '/data/site_visit.json' | relative_url }}">
+<section class="cam-table cam-table--site-tag" data-cam-table data-source="{{ '/data/site_visit.json' | relative_url }}">
   <!-- Search, print, and CSV actions use the complete filtered result set. -->
   <div class="cam-table__controls">
     <label>
@@ -49,5 +49,5 @@
 </section>
 
 <!-- Shared table assets; the query value prevents stale browser caches. -->
-<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261114-tree-tags-1">
+<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261231-site-tag-widths-1">
 <script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20261107-tag-id-1"></script>
