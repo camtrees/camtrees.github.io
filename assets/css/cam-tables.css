@@ -100,9 +100,17 @@
   --cam-table-first-column-width: 24rem;
 }
 
-/* Tag identifiers are much shorter than Site names, so the first frozen data
-   column in Tree TAGs does not need the shared 24rem Site-column width. */
-.cam-table--tree-tags .cam-table__scroll { --cam-table-first-column-width: 12rem; }
+/* Tree TAGs use a 7rem first data column, consistent with the other Tag ID
+   columns. Include padding in the frozen cell widths to keep offsets aligned. */
+@media screen {
+  .cam-table--tree-tags .cam-table__scroll { --cam-table-first-column-width: 7rem; }
+  .cam-table--tree-tags .cam-table__scroll thead th:nth-child(-n + 2),
+  .cam-table--tree-tags .cam-table__scroll tbody td:nth-child(-n + 2) {
+    box-sizing: border-box;
+  }
+  .cam-table--tree-tags .cam-table__scroll tbody td:nth-child(2) { white-space: nowrap; }
+  .cam-table--tree-tags .cam-table__scroll thead th:nth-child(2) input { min-width: 0; }
+}
 
 /* Freeze the column headings at the top of the scrolling table. */
 .cam-table__scroll th {
@@ -155,9 +163,37 @@
 
 /* Chestnut Chaser Trees freeze only View Record and their short CC Tree ID.
    The third column scrolls horizontally, while its heading remains sticky vertically. */
-.cam-table--chestnut-chaser-trees .cam-table__scroll { --cam-table-first-column-width: 12rem; }
+.cam-table--chestnut-chaser-trees .cam-table__scroll { --cam-table-first-column-width: 7rem; }
 .cam-table--chestnut-chaser-trees .cam-table__scroll thead th:nth-child(3) { left: auto; z-index: 2; box-shadow: none; }
 .cam-table--chestnut-chaser-trees .cam-table__scroll tbody td:nth-child(3) { position: static; left: auto; z-index: auto; box-shadow: none; }
+
+/* The three Chestnut Chaser identifiers fit in 7rem at normal text size.
+   Match column keys so hiding an optional ID does not resize another column. */
+@media screen {
+  .cam-table--chestnut-chaser-trees .cam-table__scroll :is(th, td):first-child {
+    box-sizing: border-box;
+  }
+  .cam-table--chestnut-chaser-trees .cam-table__scroll :is(th, td):is(
+    [data-column-key="cc_tree_id"], [data-column-key="CC Tree ID"],
+    [data-column-key="tacf_tree_id"], [data-column-key="TACF Tree ID"],
+    [data-column-key="treesnap_tree_id"], [data-column-key="TreeSnap ID"]
+  ) {
+    box-sizing: border-box;
+    width: 7rem;
+    min-width: 7rem;
+    max-width: 7rem;
+  }
+  .cam-table--chestnut-chaser-trees .cam-table__scroll td:is(
+    [data-column-key="cc_tree_id"], [data-column-key="CC Tree ID"],
+    [data-column-key="tacf_tree_id"], [data-column-key="TACF Tree ID"],
+    [data-column-key="treesnap_tree_id"], [data-column-key="TreeSnap ID"]
+  ) { white-space: nowrap; }
+  .cam-table--chestnut-chaser-trees .cam-table__scroll th:is(
+    [data-column-key="cc_tree_id"], [data-column-key="CC Tree ID"],
+    [data-column-key="tacf_tree_id"], [data-column-key="TACF Tree ID"],
+    [data-column-key="treesnap_tree_id"], [data-column-key="TreeSnap ID"]
+  ) input { min-width: 0; }
+}
 
 /* CAM tree tables share Site and Tag ID as their two frozen data columns.
    Keep the short tag identifier at 7rem, including the cell padding. */

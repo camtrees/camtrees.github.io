@@ -1050,7 +1050,7 @@
           const label = document.createElement('span'); label.className = 'cam-table__view-label'; label.textContent = 'View Record';
           viewButton.append(icon, label); viewButton.addEventListener('click', () => openRecordDialog(item)); actionCell.append(viewButton); row.append(actionCell);
           visibleColumns().forEach((column) => {
-            const cell = document.createElement('td');
+            const cell = document.createElement('td'); cell.dataset.columnKey = column.key;
             if (column.encrypted) cell.classList.add(locked ? 'cam-table__encrypted--locked' : 'cam-table__encrypted--unlocked');
             appendValue(cell, item, column); row.append(cell);
           });
