@@ -199,7 +199,9 @@
    Keep the short tag identifier at 7rem, including the cell padding. */
 @media screen {
   .cam-table--site-tag .cam-table__scroll thead th:nth-child(-n + 3),
-  .cam-table--site-tag .cam-table__scroll tbody td:nth-child(-n + 3) {
+  .cam-table--site-tag .cam-table__scroll tbody td:nth-child(-n + 3),
+  .cam-table--sites .cam-table__scroll thead th:nth-child(-n + 2),
+  .cam-table--sites .cam-table__scroll tbody td:nth-child(-n + 2) {
     box-sizing: border-box;
   }
   .cam-table--site-tag .cam-table__scroll thead th:nth-child(3),
@@ -210,7 +212,8 @@
   }
   .cam-table--site-tag .cam-table__scroll tbody td:nth-child(3) { white-space: nowrap; }
   .cam-table--site-tag .cam-table__scroll thead th:nth-child(3) input,
-  .cam-table--site-tag .cam-table__scroll thead th:nth-child(2) .cam-table__dialog-filter {
+  .cam-table--site-tag .cam-table__scroll thead th:nth-child(2) .cam-table__dialog-filter,
+  .cam-table--sites .cam-table__scroll thead th:nth-child(2) input {
     min-width: 0;
   }
 }
@@ -218,10 +221,10 @@
 /* On narrower screens, allow Site names to wrap and reduce their column width.
    All three frozen columns stay visible, leaving more room for scrolling. */
 @media screen and (max-width: 64rem) {
-  .cam-table--site-tag .cam-table__scroll {
+  :is(.cam-table--site-tag, .cam-table--sites) .cam-table__scroll {
     --cam-table-first-column-width: clamp(8rem, 32vw, 16rem);
   }
-  .cam-table--site-tag .cam-table__scroll tbody td:nth-child(2) {
+  :is(.cam-table--site-tag, .cam-table--sites) .cam-table__scroll tbody td:nth-child(2) {
     white-space: normal;
     overflow-wrap: anywhere;
   }
