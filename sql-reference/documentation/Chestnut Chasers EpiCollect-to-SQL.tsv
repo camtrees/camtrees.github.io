@@ -39,7 +39,7 @@ blight_visible	MULTI-SELECT TEXT	cc_tree_blight	blight_id	INTEGER	"YES, FOREIGN 
 live_crown_ratio	INTEGER	cc_tree_health_assessment	same	INTEGER	NO	NOT APPLICABLE for cc_tree_health_assessment table			
 diameter	INTEGER	cc_tree_health_assessment	diameter_in_inches	INTEGER	NO	NOT APPLICABLE for cc_tree_health_assessment table			
 circumference	INTEGER	cc_tree_health_assessment	see comment				calculate diameter_in_inches from circumference		
-height	INTEGER	cc_tree_health_assessment	height_in_inches	INTEGER	NO	NOT APPLICABLE for cc_tree_health_assessment table			
+height	INTEGER	cc_tree_health_assessment	height_in_feet	INTEGER	NO	NOT APPLICABLE for cc_tree_health_assessment table	Height is collected in whole feet; store the value directly.		
 nuts_present	TEXT	cc_tree_health_assessment	nuts_present_id	INTEGER	"YES, FOREIGN KEY"	NOT APPLICABLE for cc_tree_health_assessment table			
 last_years_nuts	BOOLEAN No/Yes	cc_tree_health_assessment	same	BOOLEAN	NO	NOT APPLICABLE for cc_tree_health_assessment table			
 catkins	BOOLEAN No/Yes	cc_tree_health_assessment	same	BOOLEAN	NO	NOT APPLICABLE for cc_tree_health_assessment table			

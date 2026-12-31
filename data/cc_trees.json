@@ -5,26 +5,26 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "9uk8DzIGkAuu9fIh",
-        "ciphertext": "s6/quSpTgBnyFjU25sfaCmmjJXXvZ/rcVa4="
+        "nonce": "fheQiddIuSgsAUR4",
+        "ciphertext": "SyG366v7bcgSM9PS3cbcOVuusiIKi18Yy2U="
       },
       "volunteer_email": {
-        "nonce": "kSEpUyCgAkWxPWu9",
-        "ciphertext": "pZMebHFSP1IoywDFbp81TCYPhjaFGc1QmxHRUIEFk+/Lqj3OvyZxkl+p"
+        "nonce": "c8Gd0oy2WQE/bOwX",
+        "ciphertext": "jD3Adn3a+IqcezqpdnUQX6dG88ingRhk2TEX+Yy+ALvD4oVUG4mKkpeG"
       },
       "date": "2026-09-19",
       "owner_last_name": {
-        "nonce": "C+K1FU4RoGC+z9Iv",
-        "ciphertext": "in4uOKBgFDNVKB7rdMaEp3r5COLp"
+        "nonce": "FJdedd1OuKt4dq/9",
+        "ciphertext": "evlFS/spABjoE9P/PN7Bs02PdupZ"
       },
       "owner_first_name": {
-        "nonce": "VrNIAzxesdRT1WRG",
-        "ciphertext": "Tnwp3cOuyq3tM8nWmV7QnKo6XJTwRQ=="
+        "nonce": "N8djwDjROknwYFv+",
+        "ciphertext": "oA8h+E3y0Lslx0c4lHIpufCYDkm1pg=="
       },
       "owner_phone_number": null,
       "owner_email": {
-        "nonce": "CGD/3bGk0+DbdRhJ",
-        "ciphertext": "zBvgqsmrrbgpoXNMQq5OvFpwggwAitSNtGXzLmhMMpJMqA=="
+        "nonce": "qPPPFy2Am5JY3TGm",
+        "ciphertext": "8xvVZeiDN1I5e65glx4mOA34slL7jKmgH6XWS0tlsrDxKg=="
       },
       "alt_con_last_name": null,
       "alt_con_first_name": null,
@@ -60,12 +60,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-09-19",
       "latest_health_assessment_volunteer": {
-        "nonce": "FgRyDAEF1+ZziusS",
-        "ciphertext": "ngQAX8SSY/LhGXvp3vO6RTpGGzyjILfJeDg="
+        "nonce": "sqkOVMJdaaMwMAbq",
+        "ciphertext": "rN4Lgf8KkKZvR8sB/9LpCM7aPTarLMT9qOA="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "cD3X+wdSvSqwMDbJ",
-        "ciphertext": "d/BPSTFnwiqunUn/h4kV1pj7S8bdDmYiB8H0SabUXHXiGx/FjZJOFmtO"
+        "nonce": "lI7TrFRKGT7As0vh",
+        "ciphertext": "YUOKKFMhtsDH4XIigNEzrBAM9G2zVVfB5DyLXxQ75I3XJOWq6LsQ0WGI"
       },
       "latest_health": "good",
       "latest_health_date": "2026-09-19",
@@ -81,8 +81,8 @@
       "latest_live_crown_ratio_date": "2026-09-19",
       "latest_diameter_in_inches": 4,
       "latest_diameter_in_inches_date": "2026-09-19",
-      "latest_height_in_inches": 20,
-      "latest_height_in_inches_date": "2026-09-19",
+      "latest_height_in_feet": 20,
+      "latest_height_in_feet_date": "2026-09-19",
       "latest_nuts_present": "some",
       "latest_nuts_present_date": "2026-09-19",
       "latest_last_years_nuts": false,
@@ -101,25 +101,25 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "Xac4OiekSku+GCSx",
-        "ciphertext": "Eslm9Og+omykh81JZM5snbs95SDkhslSuKs="
+        "nonce": "SHxPfHMwx5YBS8p9",
+        "ciphertext": "NbeYkR5HAhOaQ+XfaZX54knGy+u1I+Ixzoc="
       },
       "volunteer_email": {
-        "nonce": "TgxPgMueDt9ZdoPV",
-        "ciphertext": "SspE4Lxs97OKC0w9Gp9wpJ2FLs9MU4smcuFnKzWAEcXKA84xT3g3sWub"
+        "nonce": "i/Ng6B01TcI0tgiz",
+        "ciphertext": "8CTVCF/KSqvvNcsAbrVOGiXP0lajrjnSMy072mZByyPooI2wKNWXak0p"
       },
       "date": "2026-10-03",
       "owner_last_name": {
-        "nonce": "PVjYaPFdid3jRbSX",
-        "ciphertext": "RTky6dCrwcjltSX5Vv598+OqGtDO"
+        "nonce": "Bb+XK3EDwTBfar2B",
+        "ciphertext": "k6NIPawZmAYkxoxQWe0Yuc+htvgb"
       },
       "owner_first_name": {
-        "nonce": "gv89ynU0XY/FvKOb",
-        "ciphertext": "BCIl/WGWHT2hZ/nutmUyYR/2Rwk="
+        "nonce": "dPpF962iC97wpRoG",
+        "ciphertext": "ryDRfs8HPMGlUhbdk85vVcXt8bw="
       },
       "owner_phone_number": {
-        "nonce": "5U1poxYh9GNy7bg8",
-        "ciphertext": "nFLxWj99+UNGglHZ6+Cj0rXYW4iL7OL45IQ="
+        "nonce": "R7eE9hOL0eno/0wi",
+        "ciphertext": "VrSygT5xMWJQIRwflhMxbniY9dfaNsd2O7A="
       },
       "owner_email": null,
       "alt_con_last_name": null,
@@ -156,12 +156,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-10-03",
       "latest_health_assessment_volunteer": {
-        "nonce": "6kNyXPbEWKCWvihy",
-        "ciphertext": "9llKaLYdSJmeV+iNAmoiHA98LxOnxJ8UXyk="
+        "nonce": "45eM9vnzj6IKPe+j",
+        "ciphertext": "x2OcgVb219/jpT5u5Ka7gfb0Y2oojDFCj7I="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "xQv7RjcGPmdorjI6",
-        "ciphertext": "VyE3ZG+i6NSLjk1ZGunRZyPn6IE5460egbjI+pgxLDMC7/B+Wce3IUup"
+        "nonce": "eOaPzvDZkEklGaa3",
+        "ciphertext": "qcZBlSEhBo7y4hc9AgQKxUiv2XUrz+a2DPzV1jTwrJyjqn96gOrz6xcU"
       },
       "latest_health": "poor",
       "latest_health_date": "2026-10-03",
@@ -177,8 +177,8 @@
       "latest_live_crown_ratio_date": null,
       "latest_diameter_in_inches": 18,
       "latest_diameter_in_inches_date": "2026-10-03",
-      "latest_height_in_inches": 30,
-      "latest_height_in_inches_date": "2026-10-03",
+      "latest_height_in_feet": 30,
+      "latest_height_in_feet_date": "2026-10-03",
       "latest_nuts_present": "many",
       "latest_nuts_present_date": "2026-10-03",
       "latest_last_years_nuts": true,
@@ -197,29 +197,29 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "RvMAwaFIlBx/bgdX",
-        "ciphertext": "bmW8A0UTDa59ypFpA1YfROXkywxT4zEhs5k="
+        "nonce": "p8CP7B6CFut1paZH",
+        "ciphertext": "VHuFd4XzLm4rxOiocrVTVyJd8+47ZE2sOFE="
       },
       "volunteer_email": {
-        "nonce": "toRT45sjCY5Bq30a",
-        "ciphertext": "Ib7iipAkFhuUqR3lpjPFTg7kdrt45dIuNkV1bnGPDKuhP5L6ptqi+hkJ"
+        "nonce": "a3219CNweOnxAAPC",
+        "ciphertext": "tYAVwZBe64Qr0X5ouetLH9Heoq2hSFmto5JjC5FptHsx3+F2ULzNV98x"
       },
       "date": "2026-10-03",
       "owner_last_name": {
-        "nonce": "ssgjHCfeLn5GQavd",
-        "ciphertext": "3UoGqIoKLJW1fvVghB1IwBSLCvnG"
+        "nonce": "R8x7SlBe2deMM/Xk",
+        "ciphertext": "9k9NVLlrl/uWc5DgaLNqZQiqwgLY"
       },
       "owner_first_name": {
-        "nonce": "3tQJePmX+grlO9l6",
-        "ciphertext": "2LoYFJo9xvRr61CKQrvboUvs7BA="
+        "nonce": "3Zt4u44cmVzN2lsh",
+        "ciphertext": "/GSXJwJVXtHTs9+4ksZsK+M2/Xs="
       },
       "owner_phone_number": {
-        "nonce": "hOv/R2AKg12Ihndt",
-        "ciphertext": "mmBH4SPHRXFRDn4TowUxhHo6O18WDuUqMlw="
+        "nonce": "rlOYRoYJ2A0cihQ4",
+        "ciphertext": "KupWdtnFG4TzFSdPrjexuf5W/eeONuD9WNk="
       },
       "owner_email": {
-        "nonce": "HaI/jv/GhS9fP2qA",
-        "ciphertext": "0yU3aIohPOj8uYAZNvkcYMRNpvUGzhp3pMtiIjNijuuK4AfZwwoHgv49"
+        "nonce": "jsn/Qk4HJISOKE4V",
+        "ciphertext": "Ihhm/lnZp3Sdlwkh7RyhY2MzYx3AqNzNS8aTA+aYYP1CEhqDKkNa7Fz5"
       },
       "alt_con_last_name": null,
       "alt_con_first_name": null,
@@ -255,12 +255,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-10-03",
       "latest_health_assessment_volunteer": {
-        "nonce": "m6PBCYNxSOt3wCli",
-        "ciphertext": "5IvrpEnpwcRbI/W7RsGHXWTjrRv7+pbltts="
+        "nonce": "73ZzgQJaLW9DsYYt",
+        "ciphertext": "zslmgRH57KYRg8Dmwwx8HcTTBZKS4VETk+I="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "fkqiGB6qexAtPEXr",
-        "ciphertext": "r8zqbuduvqulcPs1BNo33qwthbQ0f5ko2GXsS2lo9ipZphDeDPbSIQ+P"
+        "nonce": "OkEEqdtEhU8Wht6B",
+        "ciphertext": "omraJUtbS+Q2/sRi+idbguFx5WLwLwBg078BiAGSEEjzLueTNB/p2qyy"
       },
       "latest_health": "poor",
       "latest_health_date": "2026-10-03",
@@ -276,8 +276,8 @@
       "latest_live_crown_ratio_date": null,
       "latest_diameter_in_inches": 17,
       "latest_diameter_in_inches_date": "2026-10-03",
-      "latest_height_in_inches": 45,
-      "latest_height_in_inches_date": "2026-10-03",
+      "latest_height_in_feet": 45,
+      "latest_height_in_feet_date": "2026-10-03",
       "latest_nuts_present": "many",
       "latest_nuts_present_date": "2026-10-03",
       "latest_last_years_nuts": true,
@@ -296,29 +296,29 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "dsJqFvFUb2kZzv0Z",
-        "ciphertext": "9ogVkdM9OfioInnNbuLFIqbGsnJBRgbohCE="
+        "nonce": "0Lf7t4S0z0a6GZhr",
+        "ciphertext": "SJUd4VwDmKdufgnQnOdHtPz42NLEFtiHd84="
       },
       "volunteer_email": {
-        "nonce": "tidLqkgAqXq9eIMH",
-        "ciphertext": "PLqIBhB5Pl2k6Q2U2eXJ0VTQcEjVLw2QECRCPAYUEoS6eNGIWPM="
+        "nonce": "i3FaP2/93+WYKwwa",
+        "ciphertext": "EsA46yONRpuLGMER8CZpnpIHgZWzifQRMvMDGSYQUrkK0My/gLs="
       },
       "date": "2026-10-16",
       "owner_last_name": {
-        "nonce": "iytRj1TT9x7eP8a9",
-        "ciphertext": "wdwW/yVBhrZGJg+VmRuu483sV5ji"
+        "nonce": "OJxK99aNJS/WB/YD",
+        "ciphertext": "4HoTjMgBg7YjIJu2JYa/ocCiB/uK"
       },
       "owner_first_name": {
-        "nonce": "t/IvdnqvcbsBcR6X",
-        "ciphertext": "KtWLOC8wuT+pUgC4Zp4ZNMi8ge/j"
+        "nonce": "sD0u0Yp950EGcW+F",
+        "ciphertext": "I722IZS3Aua5pERTvGzmjxzZJN6h"
       },
       "owner_phone_number": {
-        "nonce": "Zhx8gl3acjTaeuHx",
-        "ciphertext": "M8pYDTsqvfED/BN/5Vg0Djh246RzklFMIe0="
+        "nonce": "MLkJNQYrWurzM4H1",
+        "ciphertext": "M6uRLHNraSaB3Fn+9fbPtScVTaLIiKC+vKg="
       },
       "owner_email": {
-        "nonce": "I4UXVMNYcbvwI3he",
-        "ciphertext": "o45y2iOiH30bcdQbNZr+wdRc4eTc/4orjS359ui/+p6lwzhF"
+        "nonce": "xOiK86bLR5MTz8DE",
+        "ciphertext": "27J6yMIYUcNNd165J6AhQrux1CaaoiZ7ySiUDVyFYY07rnVu"
       },
       "alt_con_last_name": null,
       "alt_con_first_name": null,
@@ -354,12 +354,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-10-16",
       "latest_health_assessment_volunteer": {
-        "nonce": "Asqc6iT8TbOZWRkH",
-        "ciphertext": "s8NX0rgtmsn7+cVBhkf23PuBVdgWTuUx3e8="
+        "nonce": "eHCBrKVB5KhqDft6",
+        "ciphertext": "AxRZVv67pMj9IMy0UAw5YDSMX1PvAu9GGoE="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "qsfD9sHVJ1Uo90w6",
-        "ciphertext": "KtUog1HnxN7tOg1MKnQSx2RB8tOW7jzgdE1Cz+18OK167hF5ofA="
+        "nonce": "XfgwLqYjwyxZ9vBF",
+        "ciphertext": "hGXMC7PyiVFAIuggIKhFTXnxW8+Z3swrptckl9ZJhbHtvjbIPJk="
       },
       "latest_health": "good",
       "latest_health_date": "2026-10-16",
@@ -375,8 +375,8 @@
       "latest_live_crown_ratio_date": "2026-10-16",
       "latest_diameter_in_inches": 26,
       "latest_diameter_in_inches_date": "2026-10-16",
-      "latest_height_in_inches": 81,
-      "latest_height_in_inches_date": "2026-10-16",
+      "latest_height_in_feet": 81,
+      "latest_height_in_feet_date": "2026-10-16",
       "latest_nuts_present": "many",
       "latest_nuts_present_date": "2026-10-16",
       "latest_last_years_nuts": true,
@@ -395,12 +395,12 @@
       "tacf_tree_id": "ME-BR004",
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "3hXz1TuCd6gPrOBV",
-        "ciphertext": "EBR35paGIn7bIn02OyAnxDE4hi+77xHj5CgPniHXa7rQRg=="
+        "nonce": "9R6EaVJUR3B0HO5X",
+        "ciphertext": "PUL4hvz5jFdlX61DLyTnXjaI9nM1tVcU13F8ZwmcZA234A=="
       },
       "volunteer_email": {
-        "nonce": "unDdU4NppgUOW3Y0",
-        "ciphertext": "BOULgvBSEh8gEwKxj59+8fA4dJORK0OU/XDcqts/dHSI2pQ1Xj+oSQ=="
+        "nonce": "+z8wTz/4aB/YQ9pT",
+        "ciphertext": "4Vo9Yh2FKHtPlVN0tPz5DfP6EX9Nq6RLUDWnyIon7HXAED+Gbc3hJA=="
       },
       "date": "2026-04-26",
       "owner_last_name": null,
@@ -441,12 +441,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-04-26",
       "latest_health_assessment_volunteer": {
-        "nonce": "FyY4fqBpcvMipPSX",
-        "ciphertext": "5SJI5nXg45W5QhcHmDxabe4fFgZl4ai7CLhk2uTn48l8Pw=="
+        "nonce": "fy10WsawoFi4IfGB",
+        "ciphertext": "+cCOTe2hEwdxZH0jZAsOqCUpdkV0ZRVtb9FvcsMjqnZ7jQ=="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "QnK33u+RZz4QPiJ3",
-        "ciphertext": "tJi0CSeaUZeDk152QAbhjXBuWmAvH1N30X5hm/WR2lcmAiVhxZwvjw=="
+        "nonce": "6jo+2j5098E4OVML",
+        "ciphertext": "1uGsfJiYkzM6RO0+8C0OISznpTkFP7a1YUGCgDaiM1bTs0RegNmVqA=="
       },
       "latest_health": "good",
       "latest_health_date": "2026-04-26",
@@ -462,8 +462,8 @@
       "latest_live_crown_ratio_date": null,
       "latest_diameter_in_inches": null,
       "latest_diameter_in_inches_date": null,
-      "latest_height_in_inches": 70,
-      "latest_height_in_inches_date": "2026-04-26",
+      "latest_height_in_feet": 70,
+      "latest_height_in_feet_date": "2026-04-26",
       "latest_nuts_present": "some",
       "latest_nuts_present_date": "2026-04-26",
       "latest_last_years_nuts": null,
@@ -482,12 +482,12 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "gPPDepi2M5hQrU3Q",
-        "ciphertext": "oSU40kNf5PeGfnYyHdzsay+CrRw8KKUU3ApuQbafX+KvXQ=="
+        "nonce": "PDFp/3EXNGScZJwG",
+        "ciphertext": "0B9hOxGCIl/FhNcc0F/eodNwg4yAwUGImEaeHtjGiexBPQ=="
       },
       "volunteer_email": {
-        "nonce": "OSjA0tiknmimttyl",
-        "ciphertext": "Nx3nBBQB3Jao64arNlGxLp9Uf8VFET8aGigVbd/Ond0p3fOFAyUhKA=="
+        "nonce": "Uy4Dhn2Jh2doFZbT",
+        "ciphertext": "oL/ITb27DGY6VBf/CS7uy1q0BOx8j+V2U0rCGAbJV6f8W7DqcYxuwg=="
       },
       "date": "2026-06-07",
       "owner_last_name": null,
@@ -528,12 +528,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-06-07",
       "latest_health_assessment_volunteer": {
-        "nonce": "bq43ydYEaWXQlpgu",
-        "ciphertext": "4nFAQ933O7BqHAqTv6q9cyquaHxtoWkeuqRYivoTfDDyqw=="
+        "nonce": "rwF77WchcTWR/F3s",
+        "ciphertext": "RoNO/bhRFMRqg/bIhS69CIKDxHRXxEu43Y2mdAv+hAbqIw=="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "A8SJ6hKGHz++QaoI",
-        "ciphertext": "6ibcD5FjREUQzMDHxedA2RrivDbJlJN/FOYuox1OevoyvZsPOklWGQ=="
+        "nonce": "20ZVF+9ifz3qCtjJ",
+        "ciphertext": "12iDgLP96Ph8kTth5hqNtGggbaq3cLZC9hjMnIaIaZuqIYpHGFtidA=="
       },
       "latest_health": "good",
       "latest_health_date": "2026-06-07",
@@ -549,8 +549,8 @@
       "latest_live_crown_ratio_date": null,
       "latest_diameter_in_inches": 9,
       "latest_diameter_in_inches_date": "2026-06-07",
-      "latest_height_in_inches": 35,
-      "latest_height_in_inches_date": "2026-06-07",
+      "latest_height_in_feet": 35,
+      "latest_height_in_feet_date": "2026-06-07",
       "latest_nuts_present": "none",
       "latest_nuts_present_date": "2026-06-07",
       "latest_last_years_nuts": null,
@@ -569,12 +569,12 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "47ilmU0n9CYctoqr",
-        "ciphertext": "V9rnYygSwcANNuhd3BGrTaTgt7IqG/9raP73ZJ8JGyeTiw=="
+        "nonce": "3GTAZq+QuinSagzw",
+        "ciphertext": "YLjNerHZGZXSnGapSf23ECLkCNy9nTLNg2fJqWWU6slnUQ=="
       },
       "volunteer_email": {
-        "nonce": "5BEojYiPkGzzBLtP",
-        "ciphertext": "VzCXUBOqSXhPm5gF0ZepxQW6Xm9bd69QnC1fFbJ986BO7lnFzY8hjQ=="
+        "nonce": "Mgs+rh2DUapQPzHY",
+        "ciphertext": "LmndskWV62akbap4e8IYpCQvs0itQRf24ImBixd9cix/PNlW6pwhrA=="
       },
       "date": "2026-06-07",
       "owner_last_name": null,
@@ -615,12 +615,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-06-07",
       "latest_health_assessment_volunteer": {
-        "nonce": "KG8wQ2BWUBxJ39NG",
-        "ciphertext": "RnLaR5WwhFmqsNsYM8YbuC88A2aVfsBgQJV8u7/Wn8dGpA=="
+        "nonce": "atO8SVKf3xOnPH89",
+        "ciphertext": "+295nsF1hHOXQNA0p1scWEKXz6hrTofXFtr7K6V04XsBhg=="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "bbi8GY9Qq42XwuAh",
-        "ciphertext": "Kj5G6SH6Imr/gG1kN3FRKiYWUkwjCOwNvM12OEcWjCKq/8HydWphbQ=="
+        "nonce": "7MiAAML9mUdfjWC7",
+        "ciphertext": "Sw8cDlxFyxJcizRTHDmLfcRSxcEF8AWGbISBEwtDiCsEiGaSHGUXsw=="
       },
       "latest_health": "good",
       "latest_health_date": "2026-06-07",
@@ -636,8 +636,8 @@
       "latest_live_crown_ratio_date": null,
       "latest_diameter_in_inches": 15,
       "latest_diameter_in_inches_date": "2026-06-07",
-      "latest_height_in_inches": 45,
-      "latest_height_in_inches_date": "2026-06-07",
+      "latest_height_in_feet": 45,
+      "latest_height_in_feet_date": "2026-06-07",
       "latest_nuts_present": "none",
       "latest_nuts_present_date": "2026-06-07",
       "latest_last_years_nuts": null,
@@ -656,12 +656,12 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "qI3armR3iltEpvGP",
-        "ciphertext": "nhsvD1GG5YKr66gyeMIE4e2qOMEyDV7vstBF9oyFdamR6A=="
+        "nonce": "OGpf99Db7wPP2Bk8",
+        "ciphertext": "Z8CnLwtFEDpweowRn5cQcwuFqqmqjYUjVc4eCweePgrboA=="
       },
       "volunteer_email": {
-        "nonce": "6EHNQvS0/CqhVVAH",
-        "ciphertext": "cNQJOCdHVI4vhJ4qHCS0cIeU1zMLTBov79uxU/NBXuezB1Qbb9u/gw=="
+        "nonce": "hcXKmrTwxZ0CoWgB",
+        "ciphertext": "LlD4aCrpjLZzUHb+p+hG0vjV9Yc27/RkcjxdlN9yHJJNlYRyC9HTkA=="
       },
       "date": "2026-06-15",
       "owner_last_name": null,
@@ -702,12 +702,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-06-15",
       "latest_health_assessment_volunteer": {
-        "nonce": "U+ZgXYoEEnes5JDL",
-        "ciphertext": "GVKjfAO+VJ11TZUHD4AXDJYhzxaD7KYjpcOmaV1f+dMHRg=="
+        "nonce": "mNYV50891nXQEnQj",
+        "ciphertext": "pl5u8cxYuEFb4sCKGENvtnj8LnZs8/bXx2eF+n3vEFTaLw=="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "MatitR3d0rX3np2L",
-        "ciphertext": "pfYfFoILLPJjfu6H4D0ODJz4qhf9zhiw3JrfKcdYziXnTv1VMx9J/w=="
+        "nonce": "dt3It8z+BAdLZZsY",
+        "ciphertext": "5s73N3kuLsnWguVID43vJJxza93560328DPnBWvYkx8n+tDVIdUUBA=="
       },
       "latest_health": "good",
       "latest_health_date": "2026-06-15",
@@ -723,8 +723,8 @@
       "latest_live_crown_ratio_date": null,
       "latest_diameter_in_inches": 28,
       "latest_diameter_in_inches_date": "2026-06-15",
-      "latest_height_in_inches": 40,
-      "latest_height_in_inches_date": "2026-06-15",
+      "latest_height_in_feet": 40,
+      "latest_height_in_feet_date": "2026-06-15",
       "latest_nuts_present": "none",
       "latest_nuts_present_date": "2026-06-15",
       "latest_last_years_nuts": null,
@@ -743,21 +743,21 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "z6rVqFMAG+LVWij5",
-        "ciphertext": "+kEVg7KtCHnUUg8vQewdO6m+i7ntv+TiVz0VKHXx66Kfbg=="
+        "nonce": "rBCdcSVutDA77GVH",
+        "ciphertext": "vqHzFwnP5l6NtOEVkiR4zZXULpHeA7gjHzFllP954LKAow=="
       },
       "volunteer_email": {
-        "nonce": "e6NDn+zDY6/Q/V9N",
-        "ciphertext": "bqlswuNqAxqfYjCYW1kWEz2/qe91Z4/CCL/XEy8qXRe4jd+vSPO0OA=="
+        "nonce": "ipLH8umy+/rg3MRO",
+        "ciphertext": "BhVmqbdDuAV/KwEjy6a0QxoEwLWAMgvNJMhCQC3PRf10AEnNuMph+g=="
       },
       "date": "2026-06-15",
       "owner_last_name": {
-        "nonce": "KaaMyb572HYe2O7N",
-        "ciphertext": "U3HzgGc/OqajHNjC9lj7s4TFrCY="
+        "nonce": "+ZAnNjizTtkpfckb",
+        "ciphertext": "8QFkizCN8BFpsZ5drL33Jj/WBw8="
       },
       "owner_first_name": {
-        "nonce": "6fWL1Mkhnwyo33YP",
-        "ciphertext": "ufrs8PybJGD0g2yp5+VUCANlDg=="
+        "nonce": "yakMthajvK/JAzFQ",
+        "ciphertext": "QpRqaUtilMUZu8DcyK0wo7E0FQ=="
       },
       "owner_phone_number": null,
       "owner_email": null,
@@ -795,12 +795,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-06-15",
       "latest_health_assessment_volunteer": {
-        "nonce": "2oKObeth0Lm9NFrD",
-        "ciphertext": "oyokkEsmik2q4F+mE+bFt/2RZ3n34nR8Jwzd7uSqmL2Lmg=="
+        "nonce": "W6V1N65JfTpQcuH4",
+        "ciphertext": "lbULS7MQvmzlOygePDekDOwiShBu5Jq+ow+E1XaeL9b49w=="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "NmdR+NQGA53jUr31",
-        "ciphertext": "k4Ua0/5oZ2r5Rm46JDgnDY9RCI6hX3oHSgttrW/X6Od/eTsIeTKpcg=="
+        "nonce": "dPkMDKomzLlC/vA6",
+        "ciphertext": "C9oB9dUPsaxp5qAyPBsGZo9t8ecqQmCJfiyn9rTzLiPbBnwjCqNsKw=="
       },
       "latest_health": "good",
       "latest_health_date": "2026-06-15",
@@ -816,8 +816,8 @@
       "latest_live_crown_ratio_date": null,
       "latest_diameter_in_inches": 24,
       "latest_diameter_in_inches_date": "2026-06-15",
-      "latest_height_in_inches": 75,
-      "latest_height_in_inches_date": "2026-06-15",
+      "latest_height_in_feet": 75,
+      "latest_height_in_feet_date": "2026-06-15",
       "latest_nuts_present": "none",
       "latest_nuts_present_date": "2026-06-15",
       "latest_last_years_nuts": null,
@@ -836,12 +836,12 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "vqNQoPMB4FJ7qoTy",
-        "ciphertext": "WpY5XZKYnkBR/+S3KGWzRuCnha5GPPSVK/vZDys2ASMtDQ=="
+        "nonce": "uzV5gvMSBmr3XK4B",
+        "ciphertext": "6UX2Hb8i9ewRZfXN53AJXrJZiOdy1tYbNEq9qhLXY1/YFQ=="
       },
       "volunteer_email": {
-        "nonce": "1zLFblqW24BAG03M",
-        "ciphertext": "3I6pA9W5TbXnDT4uPItoLipxx9+J/pv7N56osWwZKpcy56p33JKFuw=="
+        "nonce": "zpP49BsaO0PVWoJ3",
+        "ciphertext": "KIRSNRtWorowOTZI6cq3MFnPowqzxS99xkE1tsQgMgYyT5LfEt095A=="
       },
       "date": "2026-06-16",
       "owner_last_name": null,
@@ -882,12 +882,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2026-06-16",
       "latest_health_assessment_volunteer": {
-        "nonce": "FuTY/ARiM2N+NTRP",
-        "ciphertext": "exblOt2OvVvWaKcDfWHkqo31aTA5NHW63VFeLg+7k3b7bg=="
+        "nonce": "BOpI5+Wi9ofMBIeY",
+        "ciphertext": "yrwzV6tfwqbAPoeg+ZC4di1ljs+4btW6A1uXml/y5tqm8Q=="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "kG7UDx/4bOoLBteB",
-        "ciphertext": "Ybthbom0znj7fCgr/IcYCY2kyuYS4Z7a1hAKHiYoJMCNYaoxF92MMQ=="
+        "nonce": "YIp24Ay3cDPKnZZO",
+        "ciphertext": "j6a+4eZObb21oLk/NIy/uXAxPqvJuteP8uorP0UEhGI20h0ao2we6A=="
       },
       "latest_health": "poor",
       "latest_health_date": "2026-06-16",
@@ -903,8 +903,8 @@
       "latest_live_crown_ratio_date": null,
       "latest_diameter_in_inches": 28,
       "latest_diameter_in_inches_date": "2026-06-16",
-      "latest_height_in_inches": 95,
-      "latest_height_in_inches_date": "2026-06-16",
+      "latest_height_in_feet": 95,
+      "latest_height_in_feet_date": "2026-06-16",
       "latest_nuts_present": "some",
       "latest_nuts_present_date": "2026-06-16",
       "latest_last_years_nuts": null,
@@ -923,12 +923,12 @@
       "tacf_tree_id": null,
       "treesnap_tree_id": null,
       "volunteer": {
-        "nonce": "tab+qjYUHXvjeeer",
-        "ciphertext": "mCM4THg25nWJHJprYXjCZ2l1pjcEhalRg9lH1ZvFvkR+WQ=="
+        "nonce": "+FxOoz9R14WzcUKd",
+        "ciphertext": "6hpOaRN9JseKdjZp+1CudXz5yDjESQvscmwIbwW5+SS1Zg=="
       },
       "volunteer_email": {
-        "nonce": "Q3gl/5jZpnupAXnX",
-        "ciphertext": "oFnKdvFfh5tj5jI3MTCGN4xAVy00nqFAw34TNHQkeJRQ+NaNWF5KQQ=="
+        "nonce": "69Ik6aoiGIv4UwI0",
+        "ciphertext": "8Xje6G0hyIcoxVD0CB8L9ojidE13ze/imFgm8FvgICEZcY1AxjcZQg=="
       },
       "date": "2025-10-03",
       "owner_last_name": null,
@@ -969,12 +969,12 @@
       "date_updated": "2026-12-29",
       "latest_health_assessment_date": "2025-10-03",
       "latest_health_assessment_volunteer": {
-        "nonce": "GFPuWYOYItRTcSGV",
-        "ciphertext": "DblBN9Hbxa0G/IfuCkdljVjJW2Mj/ltnd806KwZHtqFjLw=="
+        "nonce": "pbdlBrHeEFBTnGk/",
+        "ciphertext": "DLpfeqzCfsEioshcLj/uWV/JXP1+8Y0v0VEnvRGSZ2/4lA=="
       },
       "latest_health_assessment_volunteer_email": {
-        "nonce": "E1AP87nrsj5Ckouz",
-        "ciphertext": "v3eeFnu5k3maD0SAFvVfp5IESRgkHtgZ7Dt5NzJtsvxcg9qmSlRx9g=="
+        "nonce": "X4hGEjvoLu8lSr3Q",
+        "ciphertext": "OMgcs08Aw0X7KmOYhFDE+JP9Fk54J8F04SmowhmptIg7e057kN3o8w=="
       },
       "latest_health": "good",
       "latest_health_date": "2025-10-03",
@@ -990,8 +990,8 @@
       "latest_live_crown_ratio_date": null,
       "latest_diameter_in_inches": null,
       "latest_diameter_in_inches_date": null,
-      "latest_height_in_inches": null,
-      "latest_height_in_inches_date": null,
+      "latest_height_in_feet": null,
+      "latest_height_in_feet_date": null,
       "latest_nuts_present": "none",
       "latest_nuts_present_date": "2025-10-03",
       "latest_last_years_nuts": null,
@@ -1011,7 +1011,7 @@
     "algorithm": "AES-256-GCM",
     "kdf": "PBKDF2-SHA-256",
     "iterations": 310000,
-    "salt": "cAiXDAftveNqyVEEbfriQA==",
+    "salt": "osfoygg485ddgTRT/L4J4g==",
     "columns": [
       "volunteer",
       "volunteer_email",
@@ -1028,8 +1028,8 @@
     ],
     "context": "cc_trees",
     "check": {
-      "nonce": "mUhL/hB7wSnNxvRH",
-      "ciphertext": "1rUu+yrZWxncuRCpg5t+VNnCRdAT83xRYSu2hb/oDHiExQ=="
+      "nonce": "0iA7gWgXb648ei2Z",
+      "ciphertext": "Cl8YJFD5u01rGOyFd3glTFKBTytCDxY1dJITQDrtq/hJ2A=="
     }
   }
 }

@@ -207,7 +207,7 @@ def prepare_observation(row):
         "nuts_present": required_text(source["nuts_present"], "nuts_present"),
         "live_crown_ratio": optional_number(row.get("live_crown_ratio"), "live_crown_ratio",
                                             integer=True, minimum=0, maximum=100),
-        "height_in_inches": optional_number(row.get("height"), "height", integer=True, minimum=0),
+        "height_in_feet": optional_number(row.get("height"), "height", integer=True, minimum=0),
         "diameter_in_inches": optional_number(row.get("diameter"), "diameter", integer=True, minimum=0),
     }
     if health["diameter_in_inches"] is None:
