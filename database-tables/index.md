@@ -16,6 +16,7 @@ refreshed each morning, usually between the hours of 3 and 6am.
 - <a href="https://camtrees.github.io/database-tables/cam-sites.html">**CAM Sites**</a> – Site info where trees have been planted
 - <a href="https://camtrees.github.io/database-tables/cam-trees.html">**CAM Trees**</a> – Master list of all trees planted by CAM
 - <a href="{{ '/database-tables/cam-tree-photos.html' | relative_url }}">**CAM Tree Photos**</a> – Links to tree photographs stored in EpiCollect
+- <a href="{{ '/database-tables/cam-tree-health-assessments.html' | relative_url }}">**CAM Tree Health Assessments**</a> – Complete history of individual CAM tree health observations
 - <a href="{{ '/database-tables/tree-tags.html' | relative_url }}">**CAM Tree TAGs**</a> – Created tree tags and their parent-tree information
 - <a href="{{ '/database-tables/cam-volunteers.html' | relative_url }}">**CAM Volunteers**</a> – Volunteer roles, locations, and protected contact information
 - <a href="{{ '/database-tables/chestnut-chaser-trees.html' | relative_url }}">**Chestnut Chaser Trees**</a> – Observed trees, latest health assessments, and protected contact information

@@ -32,6 +32,7 @@
     {
       "pageSize": 1000,
       "csvFilename": "cam-tree-photos.csv",
+      "urlFilters": [{"key":"Site","parameter":"site"},{"key":"Tag ID","parameter":"tag_id"}],
       "columns": [
         {"key":"Site","label":"Site","type":"text","filter":"dialog-multi"},
         {"key":"Tag ID","label":"Tag ID","type":"text"},
@@ -45,4 +46,4 @@
 
 <!-- Shared assets; query values prevent stale browser caches. -->
 <link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261114-tree-tags-1">
-<script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20261107-tag-id-1"></script>
+<script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20261231-cam-record-links-2"></script>

@@ -296,7 +296,8 @@
 
     const updateSummary = () => {
       let text = `${selectedValues.size} selected`;
-      if (selectedValues.size === availableValues.size) text = 'All';
+      if (selectedValues.size === availableValues.size
+        && [...availableValues.keys()].every((value) => selectedValues.has(value))) text = 'All';
       else if (!selectedValues.size) text = 'None';
       openButton.textContent = text;
       openButton.setAttribute('aria-label', `Filter ${column.label}: ${text}`);
@@ -316,6 +317,7 @@
             if (checkbox.checked) selectedValues.add(value);
             else selectedValues.delete(value);
             updateSummary();
+            openButton.onSelectionChange?.();
             refresh();
           });
           label.append(checkbox, document.createTextNode(labelText));
@@ -328,12 +330,13 @@
 
     const showAll = document.createElement('button'); showAll.type = 'button'; showAll.textContent = 'Show All';
     showAll.addEventListener('click', () => {
-      availableValues.forEach((_, value) => selectedValues.add(value));
+      selectedValues.clear(); availableValues.forEach((_, value) => selectedValues.add(value));
+      openButton.onSelectionChange?.();
       renderChoices(); updateSummary(); refresh();
     });
     const hideAll = document.createElement('button'); hideAll.type = 'button'; hideAll.textContent = 'Hide All';
     hideAll.addEventListener('click', () => {
-      selectedValues.clear(); renderChoices(); updateSummary(); refresh();
+      selectedValues.clear(); openButton.onSelectionChange?.(); renderChoices(); updateSummary(); refresh();
     });
     const close = document.createElement('button'); close.type = 'button'; close.textContent = 'Close';
     close.addEventListener('click', () => dialog.close());
@@ -362,6 +365,12 @@
       selectedValues.clear();
       availableValues.forEach((_, value) => selectedValues.add(value));
       search.value = ''; renderChoices(); updateSummary();
+    };
+    // A linked page may start with one exact option selected, even if absent.
+    openButton.selectExactValue = (value) => {
+      selectedValues.clear();
+      selectedValues.add(normalise(value));
+      renderChoices(); updateSummary();
     };
     updateSummary();
     return openButton;
@@ -443,11 +452,13 @@
       currentIndex = index;
       const record = currentRecords[currentIndex];
       relatedButtons.forEach(({ link, button }) => {
-        const value = rawValue(record, link.key);
         const url = new URL(link.url, window.location.href);
-        url.searchParams.set(link.parameter, value);
-        button.hidden = !value;
-        if (value) button.href = url.href;
+        const parameters = link.parameters || [{ key: link.key, parameter: link.parameter }];
+        const values = parameters.map(({ key, parameter }) => ({ parameter, value: rawValue(record, key) }));
+        const complete = values.every(({ value }) => value !== '');
+        values.forEach(({ parameter, value }) => url.searchParams.set(parameter, value));
+        button.hidden = !complete;
+        if (complete) button.href = url.href;
         else button.removeAttribute('href');
       });
       details.replaceChildren();
@@ -978,8 +989,10 @@
     let sortCriteria = initialSortColumn ? [{ key: initialSortColumn.key, direction: 'asc' }] : [];
     // A configured URL filter selects an exact ID until the visitor edits or clears
     // its text input, at which point normal substring matching resumes.
-    const urlFilter = config.urlFilter;
-    let exactUrlValue = urlFilter ? normalise(new URLSearchParams(window.location.search).get(urlFilter.parameter)) : '';
+    const urlFilters = config.urlFilters || (config.urlFilter ? [config.urlFilter] : []);
+    const queryParams = new URLSearchParams(window.location.search);
+    const exactUrlValues = new Map(urlFilters.map(({ key, parameter }) => [key, queryParams.get(parameter)])
+      .filter(([, value]) => normalise(value)));
 
     // Apply the global search and every active column filter simultaneously.
     function filteredRows() {
@@ -993,7 +1006,8 @@
           if (locked && column.encrypted) return true;
           if (filter.matchesValue) return filter.matchesValue(displayValue(row, column));
           const filterValue = normalise(filter.value);
-          if (exactUrlValue && key === urlFilter.key && filterValue === exactUrlValue) {
+          const exactUrlValue = normalise(exactUrlValues.get(key));
+          if (exactUrlValue && filterValue === exactUrlValue) {
             return normalise(displayValue(row, column)) === exactUrlValue;
           }
           return !filterValue || normalise(displayValue(row, column)).includes(filterValue);
@@ -1105,14 +1119,18 @@
       }
       if (column.filter !== false) {
         const filter = createFilter(column, refreshFromFirstPage); filters.set(column.key, filter); cell.append(filter);
-        if (exactUrlValue && column.key === urlFilter.key && filter.type === 'search') {
-          filter.value = new URLSearchParams(window.location.search).get(urlFilter.parameter);
+        const clearUrlFilter = () => {
+          if (!exactUrlValues.delete(column.key)) return;
+          const url = new URL(window.location.href);
+          url.searchParams.delete(urlFilters.find(({ key }) => key === column.key).parameter);
+          window.history.replaceState(window.history.state, '', url.href);
+        };
+        if (filter.selectExactValue) filter.onSelectionChange = clearUrlFilter;
+        if (exactUrlValues.has(column.key) && filter.type === 'search') {
+          filter.value = exactUrlValues.get(column.key);
           filter.addEventListener('input', () => {
             // Remove the initial external filter when the user takes control of it.
-            exactUrlValue = '';
-            const url = new URL(window.location.href);
-            url.searchParams.delete(urlFilter.parameter);
-            window.history.replaceState(window.history.state, '', url.href);
+            clearUrlFilter();
             refreshFromFirstPage();
           }, { once: true });
         }
@@ -1302,6 +1320,7 @@
         // Multi-select options come from the complete JSON dataset.
         filters.forEach((filter, key) => {
           if (filter.populateOptions && !(locked && encryptedColumns.includes(key))) filter.populateOptions(rows);
+          if (filter.selectExactValue && exactUrlValues.has(key)) filter.selectExactValue(exactUrlValues.get(key));
         });
         render();
       })

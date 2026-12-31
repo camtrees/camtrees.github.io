@@ -259,6 +259,23 @@ CC_TREE_HEALTH_ASSESSMENT_COLUMNS = (
     "Note",
 )
 
+CAM_TREE_HEALTH_ASSESSMENT_COLUMNS = (
+    "Site",
+    "Tag ID",
+    "Volunteer",
+    "Date",
+    "Record Type",
+    "Health",
+    "Height in Inches",
+    "Diameter in Inches",
+    "Blight",
+    "Stump Sprouting",
+    "Catkins",
+    "Blossoms",
+    "Nuts Present",
+    "Note",
+)
+
 CAM_TREE_TAG_COLUMNS = (
     "tag_id",
     "created_by",
@@ -360,6 +377,13 @@ EXPORTS = (
         "columns": CC_TREE_PHOTO_COLUMNS,
         "output": ROOT / "data" / "cc_tree_photos.json",
         "order_by": '"CC Tree ID", "Date", "Photo URL"',
+    },
+    {
+        "name": "cam_tree_health_assessments",
+        "view": "public_cam_tree_health_assessments",
+        "columns": CAM_TREE_HEALTH_ASSESSMENT_COLUMNS,
+        "output": ROOT / "data" / "cam_tree_health_assessments.json",
+        "order_by": '"Site", "Tag ID", "Date"',
     },
     {
         "name": "cc_tree_health_assessments",
