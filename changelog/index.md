@@ -7,13 +7,14 @@ nav_order: 98
 <img src="../assets/images/website/changelog.png" alt="CAMTREE Volunteer consulting a day planner showing the ChangeLog" height="512" width="828">
 
 # {{ page.title }}
-_Version: December 29 edit # 1_
+_Version: December 31 edit # 1_
 
 <!-- This content will not appear in the rendered Markdown 
 <details markdown="1">
 <summary markdown="span"><strong>YYYY Month</strong></summary>
 
 ### Area (EpiCollect / GitHub / Python / SQL / Website)
+### Documentation
 ### EpiCollect
 ### GitHub
 ### Google Map
@@ -50,18 +51,30 @@ Each entry is grouped by month. Within each month, changes are organized by area
 <details markdown="1">
 <summary markdown="span"><strong>2026 December</strong></summary>
 
+### Documentation
+- Updated and archived the complete CAMTREES and Chestnut Chasers project conversations
+
+### EpiCollect
+- Developed and successfully tested the Chestnut Chasers data importer, including tree
+identification using unique identifiers and GPS proximity.
+
 ### GitHub
 - Delete 'codebase' repository. No longer keeping SQL code outside PostgreSQL.
 
 ### Python
-- Created program to import EpiCollect CAM Chestnut Chasers Project into SQL
-- Modified the Set Tree Elevation Data to also process Chestnut Chaser Trees
+- Integrated the Chestnut Chasers import and elevation processing into the automated GitHub Actions workflow.
 
 ### SQL
-- Created tables, views, and functions to support Chestnut Chasers trees
+- Streamlined SQL source management by establishing PostgreSQL as the authoritative source for database definitions
+- Completed the database design for recording trees, health assessments, photographs, and associated observations.
 
 ### Website Content
-- Added Chestnut Chaser Trees database table
+- Improved column filtering, and refined responsive frozen-column widths
+- Added links between tree records, photographs, and health assessment histories
+- Added Chestnut Chaser Trees table
+- Added Chestnut Chaser Tree Photos table
+- Added Chestnut Chaser Tree Health Assessments table
+- Added CAM Tree Health Assessments table
 - Added 2027 CAM Tree Tag System PDF
 - Round the tree elevation to whole numbers in the CAM Trees Database Table
 
