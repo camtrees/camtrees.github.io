@@ -19,6 +19,7 @@ refreshed each morning, usually between the hours of 3 and 6am.
 - <a href="{{ '/database-tables/tree-tags.html' | relative_url }}">**CAM Tree TAGs**</a> – Created tree tags and their parent-tree information
 - <a href="{{ '/database-tables/cam-volunteers.html' | relative_url }}">**CAM Volunteers**</a> – Volunteer roles, locations, and protected contact information
 - <a href="{{ '/database-tables/chestnut-chaser-trees.html' | relative_url }}">**Chestnut Chaser Trees**</a> – Observed trees, latest health assessments, and protected contact information
+- <a href="{{ '/database-tables/chestnut-chaser-tree-photos.html' | relative_url }}">**Chestnut Chaser Tree Photos**</a> – Links to tree photographs stored in EpiCollect
 - <a href="https://camtrees.github.io/database-tables/parent-trees.html">**Parent Trees**</a> – Trees used as Mother and Father trees
 - <a href="https://camtrees.github.io/database-tables/site-visit.html">**Site Visit**</a> – A subset of the columns in the CAM Trees table useful to print and
 carry with you on a site visit

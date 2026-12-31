@@ -1,0 +1,48 @@
+<!-- Chestnut Chaser Tree Photos use the shared table component. -->
+<aside class="cam-table__notice" role="note">
+  <p><strong>EpiCollect login required:</strong> Sign in to EpiCollect in this browser before selecting <strong>View Tree Photo</strong>. Otherwise, EpiCollect will display an authorization error instead of the photograph.</p>
+</aside>
+
+<section class="cam-table cam-table--chestnut-chaser-trees" data-cam-table data-source="{{ '/data/cc_tree_photos.json' | relative_url }}">
+  <!-- Like CAM Tree Photos, this table offers search and CSV export. -->
+  <div class="cam-table__controls">
+    <label>
+      Search all tree photos
+      <input type="search" autocomplete="off" data-cam-table-search>
+    </label>
+    <button type="button" data-cam-table-csv>Export as CSV</button>
+    <p aria-live="polite" data-cam-table-summary></p>
+  </div>
+
+  <!-- Freeze View Record and CC Tree ID, as on the Chestnut Chaser Trees table. -->
+  <div class="cam-table__scroll" tabindex="0">
+    <table data-cam-table-table>
+      <caption class="sr-only">Chestnut Chaser Tree Photos</caption>
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <nav class="cam-table__pagination" aria-label="Chestnut Chaser Tree Photos table pages" data-cam-table-pagination></nav>
+
+  <!-- Keys match the public view; the photo button does not need a filter. -->
+  <script type="application/json" data-cam-table-config>
+    {
+      "pageSize": 1000,
+      "csvFilename": "chestnut-chaser-tree-photos.csv",
+      "columns": [
+        {"key":"CC Tree ID","label":"CC Tree ID","type":"text","filter":"dialog-multi"},
+        {"key":"TACF Tree ID","label":"TACF Tree ID","type":"text"},
+        {"key":"TreeSnap ID","label":"TreeSnap ID","type":"text"},
+        {"key":"Town","label":"Town","type":"text","filter":"dialog-multi"},
+        {"key":"Volunteer","label":"Volunteer","type":"text","filter":"dialog-multi"},
+        {"key":"Date","label":"Date","type":"date"},
+        {"key":"Photo URL","label":"Tree Photo","type":"url","linkLabel":"View Tree Photo","filter":false},
+        {"key":"Note","label":"Note","type":"text"}
+      ]
+    }
+  </script>
+</section>
+
+<!-- Shared table assets, including the Chestnut Chasers sticky-column style. -->
+<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261229-chestnut-chasers-1">
+<script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20261107-tag-id-1"></script>

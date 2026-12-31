@@ -226,6 +226,17 @@ CAM_TREE_PHOTO_COLUMNS = (
     "Photo URL",
 )
 
+CC_TREE_PHOTO_COLUMNS = (
+    "CC Tree ID",
+    "TACF Tree ID",
+    "TreeSnap ID",
+    "Town",
+    "Volunteer",
+    "Date",
+    "Photo URL",
+    "Note",
+)
+
 CAM_TREE_TAG_COLUMNS = (
     "tag_id",
     "created_by",
@@ -320,6 +331,13 @@ EXPORTS = (
         "columns": CAM_TREE_PHOTO_COLUMNS,
         "output": ROOT / "data" / "cam_tree_photos.json",
         "order_by": '"Site", "Tag ID", "Date"',
+    },
+    {
+        "name": "cc_tree_photos",
+        "view": "public_cc_tree_photos",
+        "columns": CC_TREE_PHOTO_COLUMNS,
+        "output": ROOT / "data" / "cc_tree_photos.json",
+        "order_by": '"CC Tree ID", "Date", "Photo URL"',
     },
     {
         "name": "cam_tree_tags",
