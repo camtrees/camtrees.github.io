@@ -41,6 +41,10 @@
     {
       "pageSize": 1000,
       "csvFilename": "chestnut-chaser-trees.csv",
+      "recordLinks": [
+        {"label":"View Tree Photos","url":"{{ '/database-tables/chestnut-chaser-tree-photos.html' | relative_url }}","key":"cc_tree_id","parameter":"cc_tree_id"},
+        {"label":"View Health Assessments","url":"{{ '/database-tables/chestnut-chaser-tree-health-assessments.html' | relative_url }}","key":"cc_tree_id","parameter":"cc_tree_id"}
+      ],
       "map": {
         "singular": "tree",
         "plural": "trees",
@@ -444,7 +448,8 @@
           "key": "latest_significant_damage",
           "label": "Latest Significant Damage",
           "type": "text",
-          "filter": "multi"
+          "filter": "multi",
+          "filterSeparator": ","
         },
         {
           "key": "latest_significant_damage_date",
@@ -466,7 +471,8 @@
           "key": "latest_sprouting_evident",
           "label": "Latest Sprouting Evident",
           "type": "text",
-          "filter": "multi"
+          "filter": "multi",
+          "filterSeparator": ","
         },
         {
           "key": "latest_sprouting_evident_date",
@@ -477,7 +483,8 @@
           "key": "latest_blight_visible",
           "label": "Latest Blight Visible",
           "type": "text",
-          "filter": "multi"
+          "filter": "multi",
+          "filterSeparator": ","
         },
         {
           "key": "latest_blight_visible_date",
@@ -586,6 +593,6 @@
 <!-- Leaflet supplies the map; each integrity value must match its file version. -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <!-- Shared table assets; the query value prevents stale browser caches. -->
-<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261229-chestnut-chasers-1">
+<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261231-record-links-1">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20261107-tag-id-1"></script>
+<script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20261231-record-links-1"></script>

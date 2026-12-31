@@ -237,6 +237,28 @@ CC_TREE_PHOTO_COLUMNS = (
     "Note",
 )
 
+CC_TREE_HEALTH_ASSESSMENT_COLUMNS = (
+    "CC Tree ID",
+    "TACF Tree ID",
+    "TreeSnap ID",
+    "Town",
+    "Volunteer",
+    "Date",
+    "Health",
+    "Significant Damage",
+    "Peeling Bark",
+    "Sprouting Evident",
+    "Blight Visible",
+    "Live Crown Ratio",
+    "Diameter in Inches",
+    "Height in Feet",
+    "Nuts Present",
+    "Last Year's Nuts",
+    "Catkins",
+    "Blossoms",
+    "Note",
+)
+
 CAM_TREE_TAG_COLUMNS = (
     "tag_id",
     "created_by",
@@ -338,6 +360,13 @@ EXPORTS = (
         "columns": CC_TREE_PHOTO_COLUMNS,
         "output": ROOT / "data" / "cc_tree_photos.json",
         "order_by": '"CC Tree ID", "Date", "Photo URL"',
+    },
+    {
+        "name": "cc_tree_health_assessments",
+        "view": "public_cc_tree_health_assessments",
+        "columns": CC_TREE_HEALTH_ASSESSMENT_COLUMNS,
+        "output": ROOT / "data" / "cc_tree_health_assessments.json",
+        "order_by": '"CC Tree ID", "Date"',
     },
     {
         "name": "cam_tree_tags",

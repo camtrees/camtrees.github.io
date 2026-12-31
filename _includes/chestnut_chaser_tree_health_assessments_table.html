@@ -1,0 +1,57 @@
+<!-- Assessment history uses the shared interactive table component. -->
+<section class="cam-table cam-table--chestnut-chaser-trees" data-cam-table data-source="{{ '/data/cc_tree_health_assessments.json' | relative_url }}">
+  <div class="cam-table__controls">
+    <label>
+      Search all health assessments
+      <input type="search" autocomplete="off" data-cam-table-search>
+    </label>
+    <button type="button" data-cam-table-print>Print filtered assessments</button>
+    <button type="button" data-cam-table-csv>Export as CSV</button>
+    <button type="button" data-cam-table-columns>Choose columns</button>
+    <p aria-live="polite" data-cam-table-summary></p>
+  </div>
+
+  <!-- Freeze View Record and CC Tree ID for easy comparison across visits. -->
+  <div class="cam-table__scroll" tabindex="0">
+    <table data-cam-table-table>
+      <caption class="sr-only">Chestnut Chaser Tree Health Assessments</caption>
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <nav class="cam-table__pagination" aria-label="Health assessment table pages" data-cam-table-pagination></nav>
+
+  <!-- Dates and measurements use typed sorting; categories use populated filters. -->
+  <script type="application/json" data-cam-table-config>
+    {
+      "pageSize": 1000,
+      "csvFilename": "chestnut-chaser-tree-health-assessments.csv",
+      "urlFilter": {"key":"CC Tree ID","parameter":"cc_tree_id"},
+      "columns": [
+        {"key":"CC Tree ID","label":"CC Tree ID","type":"text","hideable":false},
+        {"key":"TACF Tree ID","label":"TACF Tree ID","type":"text"},
+        {"key":"TreeSnap ID","label":"TreeSnap ID","type":"text"},
+        {"key":"Town","label":"Town","type":"text","filter":"dialog-multi"},
+        {"key":"Volunteer","label":"Volunteer","type":"text","filter":"dialog-multi"},
+        {"key":"Date","label":"Date","type":"date"},
+        {"key":"Health","label":"Health","type":"text","filter":"multi"},
+        {"key":"Significant Damage","label":"Significant Damage","type":"text","filter":"multi","filterSeparator":","},
+        {"key":"Peeling Bark","label":"Peeling Bark","type":"boolean","filter":"multi"},
+        {"key":"Sprouting Evident","label":"Sprouting Evident","type":"text","filter":"multi","filterSeparator":","},
+        {"key":"Blight Visible","label":"Blight Visible","type":"text","filter":"multi","filterSeparator":","},
+        {"key":"Live Crown Ratio","label":"Live Crown Ratio (%)","type":"number"},
+        {"key":"Diameter in Inches","label":"Diameter (inches)","type":"number"},
+        {"key":"Height in Feet","label":"Height (feet)","type":"number"},
+        {"key":"Nuts Present","label":"Nuts Present","type":"text","filter":"multi"},
+        {"key":"Last Year's Nuts","label":"Last Year's Nuts","type":"boolean","filter":"multi"},
+        {"key":"Catkins","label":"Catkins","type":"boolean","filter":"multi"},
+        {"key":"Blossoms","label":"Blossoms","type":"boolean","filter":"multi"},
+        {"key":"Note","label":"Note","type":"text"}
+      ]
+    }
+  </script>
+</section>
+
+<!-- The shared stylesheet provides the sticky columns and print formatting. -->
+<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261229-chestnut-chasers-1">
+<script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20261231-record-links-1"></script>

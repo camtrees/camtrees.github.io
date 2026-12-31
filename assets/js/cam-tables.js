@@ -158,6 +158,15 @@
   }
 
   // Build a checkbox menu whose choices are populated from the downloaded JSON.
+  // Split list-valued cells only when the column explicitly requests it.
+  // Ordinary text and Boolean filters continue to match whole cell values.
+  function multiFilterValues(value, column) {
+    const text = String(value ?? '').trim();
+    return column.filterSeparator
+      ? text.split(column.filterSeparator).map((part) => part.trim()).filter(Boolean)
+      : [text];
+  }
+
   function createMultiFilter(column, refresh) {
     const filter = document.createElement('details');
     filter.className = 'cam-table__multi-filter';
@@ -231,12 +240,14 @@
       summary.textContent = text;
       summary.setAttribute('aria-label', `Filter ${column.label}: ${text}`);
     };
-    filter.matchesValue = (value) => !selectedValues.size || selectedValues.has(normalise(value));
+    filter.matchesValue = (value) => !selectedValues.size
+      || multiFilterValues(value, column).some((part) => selectedValues.has(normalise(part)));
     filter.populateOptions = (records) => {
       const uniqueValues = new Map();
       records.forEach((record) => {
-        const value = displayValue(record, column);
-        if (value && !uniqueValues.has(normalise(value))) uniqueValues.set(normalise(value), value);
+        multiFilterValues(displayValue(record, column), column).forEach((value) => {
+          if (value && !uniqueValues.has(normalise(value))) uniqueValues.set(normalise(value), value);
+        });
       });
       choices.replaceChildren();
       [...uniqueValues].sort((left, right) => left[1].localeCompare(right[1], undefined, { sensitivity: 'base' })).forEach(([value, labelText]) => {
@@ -379,7 +390,7 @@
 
   // Create one reusable dialog that displays a selected row vertically and
   // navigates through the table's complete current filtered-and-sorted list.
-  function createRecordDialog(columns, getRecords, isLocked = () => false) {
+  function createRecordDialog(columns, getRecords, isLocked = () => false, relatedLinks = []) {
     dialogNumber += 1;
     const dialog = document.createElement('dialog');
     dialog.className = 'cam-record-dialog';
@@ -391,7 +402,18 @@
     const print = document.createElement('button');
     print.type = 'button'; print.className = 'cam-record-dialog__print'; print.textContent = 'Print Record';
     const headerActions = document.createElement('div');
-    headerActions.className = 'cam-record-dialog__header-actions'; headerActions.append(print, close);
+    headerActions.className = 'cam-record-dialog__header-actions';
+    // Links are configured per table and always follow the currently displayed record.
+    const relatedButtons = relatedLinks.map((link) => {
+      const button = document.createElement('a');
+      button.className = 'cam-record-dialog__related-link';
+      button.textContent = link.label;
+      button.target = '_blank'; button.rel = 'noopener noreferrer';
+      headerActions.append(button);
+      return { link, button };
+    });
+    if (relatedButtons.length) dialog.classList.add('cam-record-dialog--related');
+    headerActions.append(print, close);
     const header = document.createElement('div');
     header.className = 'cam-record-dialog__header'; header.append(title, headerActions);
     const details = document.createElement('dl');
@@ -420,6 +442,14 @@
       if (index < 0 || index >= currentRecords.length) return;
       currentIndex = index;
       const record = currentRecords[currentIndex];
+      relatedButtons.forEach(({ link, button }) => {
+        const value = rawValue(record, link.key);
+        const url = new URL(link.url, window.location.href);
+        url.searchParams.set(link.parameter, value);
+        button.hidden = !value;
+        if (value) button.href = url.href;
+        else button.removeAttribute('href');
+      });
       details.replaceChildren();
       columns.forEach((column) => {
         const label = document.createElement('dt'); label.textContent = column.label;
@@ -933,7 +963,7 @@
       return;
     }
     const filters = new Map();
-    const openRecordDialog = createRecordDialog(columns, sortedRows, () => locked);
+    const openRecordDialog = createRecordDialog(columns, sortedRows, () => locked, config.recordLinks);
     const openMapDialog = mapButton ? createMapDialog(openRecordDialog, config.map) : null;
     let rows = []; let encryptedRows = []; let encryptionMetadata = null;
     let locked = encryptedColumns.length > 0;
@@ -946,6 +976,10 @@
     // in order as tie-breakers, enabling secondary-first, primary-second sorting.
     const initialSortColumn = columns.find((column) => !column.encrypted && column.sortable !== false);
     let sortCriteria = initialSortColumn ? [{ key: initialSortColumn.key, direction: 'asc' }] : [];
+    // A configured URL filter selects an exact ID until the visitor edits or clears
+    // its text input, at which point normal substring matching resumes.
+    const urlFilter = config.urlFilter;
+    let exactUrlValue = urlFilter ? normalise(new URLSearchParams(window.location.search).get(urlFilter.parameter)) : '';
 
     // Apply the global search and every active column filter simultaneously.
     function filteredRows() {
@@ -959,6 +993,9 @@
           if (locked && column.encrypted) return true;
           if (filter.matchesValue) return filter.matchesValue(displayValue(row, column));
           const filterValue = normalise(filter.value);
+          if (exactUrlValue && key === urlFilter.key && filterValue === exactUrlValue) {
+            return normalise(displayValue(row, column)) === exactUrlValue;
+          }
           return !filterValue || normalise(displayValue(row, column)).includes(filterValue);
         });
       });
@@ -1068,6 +1105,17 @@
       }
       if (column.filter !== false) {
         const filter = createFilter(column, refreshFromFirstPage); filters.set(column.key, filter); cell.append(filter);
+        if (exactUrlValue && column.key === urlFilter.key && filter.type === 'search') {
+          filter.value = new URLSearchParams(window.location.search).get(urlFilter.parameter);
+          filter.addEventListener('input', () => {
+            // Remove the initial external filter when the user takes control of it.
+            exactUrlValue = '';
+            const url = new URL(window.location.href);
+            url.searchParams.delete(urlFilter.parameter);
+            window.history.replaceState(window.history.state, '', url.href);
+            refreshFromFirstPage();
+          }, { once: true });
+        }
         if (column.encrypted && locked) filter.hidden = true;
       }
       headerRow.append(cell);

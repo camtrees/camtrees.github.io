@@ -204,6 +204,12 @@
 .cam-record-dialog__header-actions { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: .5rem; }
 .cam-record-dialog__header-actions button { padding: .3rem .55rem; color: #315d38; font: inherit; white-space: nowrap; background: #fff; border: 1px solid #5b765c; border-radius: .25rem; cursor: pointer; }
 .cam-record-dialog__header-actions button:hover, .cam-record-dialog__header-actions button:focus { background: #d5ebd6; }
+/* Related-record links share the navigation buttons' yellow fill and wrap on small screens. */
+.cam-record-dialog--related { width: min(56rem, calc(100vw - 2rem)); max-width: 56rem; }
+.cam-record-dialog--related .cam-record-dialog__header { flex-wrap: wrap; }
+.cam-record-dialog__related-link { display: inline-flex; align-items: center; padding: .2rem .55rem; color: #315d38; font: inherit; font-size: .9rem; line-height: 1.25; white-space: nowrap; text-decoration: none; background: #fff4c2; border: 1px solid #9a8433; border-radius: .25rem; }
+.cam-record-dialog__related-link:hover, .cam-record-dialog__related-link:focus { background: #ffe99a; }
+.cam-record-dialog__related-link[hidden] { display: none; }
 .cam-record-dialog__details { display: grid; grid-template-columns: minmax(10rem, max-content) minmax(0, 1fr); gap: .6rem 1rem; max-height: calc(80vh - 9rem); margin: 0; padding: 1rem; overflow: auto; }
 .cam-record-dialog__details dt { font-weight: 700; }
 .cam-record-dialog__details dd { margin: 0; overflow-wrap: anywhere; }
