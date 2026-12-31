@@ -61,6 +61,7 @@ Each entry is grouped by month. Within each month, changes are organized by area
 - Created tables, views, and functions to support Chestnut Chasers trees
 
 ### Website Content
+- Added Chestnut Chaser Trees database table
 - Added 2027 CAM Tree Tag System PDF
 - Round the tree elevation to whole numbers in the CAM Trees Database Table
 
