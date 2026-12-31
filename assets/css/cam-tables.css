@@ -153,6 +153,12 @@
 .cam-table__scroll tbody td:nth-child(3) { z-index: 1; }
 .cam-table__scroll thead th:nth-child(3) { z-index: 3; }
 
+/* Chestnut Chaser Trees freeze only View Record and their short CC Tree ID.
+   The third column scrolls horizontally, while its heading remains sticky vertically. */
+.cam-table--chestnut-chaser-trees .cam-table__scroll { --cam-table-first-column-width: 12rem; }
+.cam-table--chestnut-chaser-trees .cam-table__scroll thead th:nth-child(3) { left: auto; z-index: 2; box-shadow: none; }
+.cam-table--chestnut-chaser-trees .cam-table__scroll tbody td:nth-child(3) { position: static; left: auto; z-index: auto; box-shadow: none; }
+
 /* Keep the sort buttons and filters usable above overlapping sticky cells. */
 .cam-table__scroll thead th:nth-child(-n + 3) > button,
 .cam-table__scroll thead th:nth-child(-n + 3) > input,

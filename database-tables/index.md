@@ -18,6 +18,7 @@ refreshed each morning, usually between the hours of 3 and 6am.
 - <a href="{{ '/database-tables/cam-tree-photos.html' | relative_url }}">**CAM Tree Photos**</a> – Links to tree photographs stored in EpiCollect
 - <a href="{{ '/database-tables/tree-tags.html' | relative_url }}">**CAM Tree TAGs**</a> – Created tree tags and their parent-tree information
 - <a href="{{ '/database-tables/cam-volunteers.html' | relative_url }}">**CAM Volunteers**</a> – Volunteer roles, locations, and protected contact information
+- <a href="{{ '/database-tables/chestnut-chaser-trees.html' | relative_url }}">**Chestnut Chaser Trees**</a> – Observed trees, latest health assessments, and protected contact information
 - <a href="https://camtrees.github.io/database-tables/parent-trees.html">**Parent Trees**</a> – Trees used as Mother and Father trees
 - <a href="https://camtrees.github.io/database-tables/site-visit.html">**Site Visit**</a> – A subset of the columns in the CAM Trees table useful to print and
 carry with you on a site visit
@@ -37,15 +38,14 @@ Hub and secondarily by Site. The number beside each sort arrow shows its priorit
 - **Refresh the webpage** to clear all filters and search terms.
 
 You can also:
-- On the CAM Trees table, click **"Choose columns"** to hide optional columns. Site,
-Tag ID, and View Record always remain visible. Hidden columns are also omitted from
+- On the CAM Trees and Chestnut Chaser Trees tables, click **"Choose columns"** to hide optional columns. Their identifying columns and View Record always remain visible. Hidden columns are also omitted from
 printed tables and CSV exports, but remain available to maps and Record Details.
 - Click the **"Print filtered ..."** button to print the table records. Most tables will print
 best using landscape mode.
 - Click the **"Export as CSV"** button to export the table as a CSV file. Once downloaded you
 can import the CSV file into MS Excel to create professional looking charts. Or you might
 import the CSV file into the R application to perform statistical analysis.
-- Click the **"Map filtered ..."** button on the CAM Hubs, CAM Sites, and CAM Trees tables
+- Click the **"Map filtered ..."** button on the CAM Hubs, CAM Sites, CAM Trees, and Chestnut Chaser Trees tables
 to open a pop-up window showing records on a street, satellite, or topographic map.
 Each map has clickable controls:
 	- The "plus and minus icons" in the upper left will zoom the map in and out.
@@ -54,13 +54,13 @@ Each map has clickable controls:
 	- The "layers" icon in the upper right will allow you to select the type of map: Street,
 	  Satellite, Topographic, or Satellite + Labels.
 	- The "Hub Areas" checkbox within the "layers" icon will toggle on/off the hub boundaries.
-	- Only on the CAM Trees Map there is a "Color pins by" control in the lower left of
+	- On the CAM Trees and Chestnut Chaser Trees maps there is a "Color pins by" control in the lower left of
 	  the map. You can select to either color pins by the "Tree Health" or by the "Nuts
 	  Present" column for each tree. Selecting either option will zoom in the map as
 	  far as possible to show all the appropriate trees based upon the selection.
 	  Selecting "Nuts Present" will hide all trees except those that have either "some"
 	  or "many" nuts.
-	- Note: The CAM Trees Map has what looks like a control in the lower right of map.
+	- Note: Both tree maps have what looks like a control in the lower right of the map.
 	  This is **not a control!** Rather, it is a legend showing what the pin colors on the
 	  map represent.
 	- You can click each pin on the map and a small popup window will appear showing just

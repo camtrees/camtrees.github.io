@@ -187,6 +187,16 @@ unlock/lock controls, red locked headings/cells, short `Encrypted…` placeholde
 and black unlocked values. While locked, protected columns cannot be searched,
 filtered, sorted, or downloaded in CSV; after unlocking they behave normally.
 
+Chestnut Chaser Trees uses `public_cc_trees` and exports `data/cc_trees.json`.
+Create the Neon view from the reviewed SQL and configure a separate GitHub
+secret named `CHASE_DECRYPTION_KEY` before deploying the updated nightly
+workflow. For local exports, set that variable in `.env`. Both the original
+volunteer and latest assessment volunteer contact fields, plus the eight
+owner and alternate contact fields, use the shared encryption format with
+this separate key. Coordinates and other unprotected columns are public.
+The table shares the CAM Trees map themes, column chooser, record details,
+printing and CSV export, and freezes View Record and CC Tree ID.
+
 Encryption uses a fresh salt for each export, PBKDF2-SHA-256 to derive an
 AES-256-GCM key, and a fresh nonce for each non-NULL protected cell. Choose a
 long, randomly generated secret and deliver it to users out of band. The key

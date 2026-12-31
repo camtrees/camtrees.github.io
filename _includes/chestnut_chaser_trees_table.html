@@ -1,0 +1,591 @@
+<!-- Chestnut Chaser Trees use the shared protected table and map components. -->
+<section class="cam-table cam-table--chestnut-chaser-trees" data-cam-table data-source="{{ '/data/cc_trees.json' | relative_url }}">
+  <!-- These controls act on all filtered records, not only the visible page. -->
+  <div class="cam-table__controls cam-table__controls--protected">
+    <div class="cam-table__control-row">
+      <label data-cam-table-key-group>
+        Decryption key
+        <input type="password" autocomplete="off" spellcheck="false" data-cam-table-key>
+      </label>
+      <button type="button" data-cam-table-unlock disabled>Unlock sensitive data</button>
+      <span role="status" aria-live="polite" data-cam-table-key-status>Sensitive data is locked.</span>
+    </div>
+    <div class="cam-table__control-row">
+    <label>
+      Search all trees
+      <input type="search" autocomplete="off" data-cam-table-search>
+    </label>
+    <button type="button" data-cam-table-print>Print filtered trees</button>
+    <button type="button" data-cam-table-csv>Export as CSV</button>
+    <button type="button" data-cam-table-columns>Choose columns</button>
+    <button type="button" data-cam-table-map>Map filtered trees</button>
+    <p aria-live="polite" data-cam-table-summary></p>
+    </div>
+  </div>
+
+  <!-- Scrollable region for the generated table and its sticky headings. -->
+  <div class="cam-table__scroll" tabindex="0">
+    <table data-cam-table-table>
+      <caption class="sr-only">Chestnut Chaser Trees</caption>
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <!-- JavaScript adds Previous and Next buttons here when needed. -->
+  <nav class="cam-table__pagination" aria-label="Chestnut Chaser Trees table pages" data-cam-table-pagination></nav>
+
+  <!-- Settings consumed by cam-tables.js. Health is the default map theme; the
+       Nuts Present theme includes only Some and Many. Keep this as valid JSON. -->
+  <script type="application/json" data-cam-table-config>
+    {
+      "pageSize": 1000,
+      "csvFilename": "chestnut-chaser-trees.csv",
+      "map": {
+        "singular": "tree",
+        "plural": "trees",
+        "overlays": [
+          {
+            "label": "Hub Areas",
+            "url": "{{ '/data/hub-areas.geojson' | relative_url }}?v=20260912-qgis-hubs-1"
+          }
+        ],
+        "popupTitleKey": "cc_tree_id",
+        "popupFields": [
+          {
+            "key": "tree_town",
+            "label": "Town"
+          },
+          {
+            "key": "latest_health",
+            "label": "Health"
+          },
+          {
+            "key": "latest_nuts_present",
+            "label": "Nuts Present"
+          },
+          {
+            "key": "viewing_restriction",
+            "label": "Viewing Restriction"
+          }
+        ],
+        "defaultTheme": "health",
+        "themes": {
+          "health": {
+            "label": "Tree Health",
+            "legendTitle": "Tree Health",
+            "markerStyleKey": "latest_health",
+            "defaultMarkerStyle": {
+              "label": "Unknown",
+              "legendOrder": 4,
+              "order": -1,
+              "color": "#555555",
+              "fillColor": "#8E8E8E"
+            },
+            "markerStyles": {
+              "good": {
+                "label": "Good",
+                "legendOrder": 0,
+                "order": 0,
+                "color": "#2f6b3a",
+                "fillColor": "#5eaa6c"
+              },
+              "dormant": {
+                "label": "Dormant",
+                "legendOrder": 1,
+                "order": 1,
+                "color": "#245a8d",
+                "fillColor": "#4f9bd8"
+              },
+              "poor": {
+                "label": "Poor",
+                "legendOrder": 2,
+                "order": 2,
+                "color": "#806800",
+                "fillColor": "#f2d64b"
+              },
+              "dead": {
+                "label": "Dead",
+                "legendOrder": 3,
+                "order": 3,
+                "color": "#8b1e1e",
+                "fillColor": "#d94343"
+              }
+            }
+          },
+          "nuts": {
+            "label": "Nuts Present",
+            "legendTitle": "Nuts Present",
+            "markerStyleKey": "latest_nuts_present",
+            "includeValues": [
+              "some",
+              "many"
+            ],
+            "statusSuffix": "with Some or Many nuts present and valid coordinates mapped.",
+            "defaultMarkerStyle": {
+              "order": -1,
+              "color": "#555555",
+              "fillColor": "#8E8E8E"
+            },
+            "markerStyles": {
+              "some": {
+                "label": "Some",
+                "legendOrder": 0,
+                "order": 0,
+                "color": "#8A5700",
+                "fillColor": "#E69F00"
+              },
+              "many": {
+                "label": "Many",
+                "legendOrder": 1,
+                "order": 1,
+                "color": "#4A2A10",
+                "fillColor": "#7A4A21"
+              }
+            }
+          }
+        }
+      },
+      "columns": [
+        {
+          "key": "cc_tree_id",
+          "label": "CC Tree ID",
+          "type": "text",
+          "hideable": false
+        },
+        {
+          "key": "tacf_tree_id",
+          "label": "TACF Tree ID",
+          "type": "text"
+        },
+        {
+          "key": "treesnap_tree_id",
+          "label": "TreeSnap Tree ID",
+          "type": "text"
+        },
+        {
+          "key": "volunteer",
+          "label": "Volunteer",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "volunteer_email",
+          "label": "Volunteer Email",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "date",
+          "label": "Date First Observed",
+          "type": "date"
+        },
+        {
+          "key": "owner_last_name",
+          "label": "Owner Last Name",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "owner_first_name",
+          "label": "Owner First Name",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "owner_phone_number",
+          "label": "Owner Phone Number",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "owner_email",
+          "label": "Owner Email",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "alt_con_last_name",
+          "label": "Alternate Contact Last Name",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "alt_con_first_name",
+          "label": "Alternate Contact First Name",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "alt_con_phone_number",
+          "label": "Alternate Contact Phone Number",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "alt_con_email",
+          "label": "Alternate Contact Email",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "viewing_restriction",
+          "label": "Viewing Restriction",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "tree_street_address",
+          "label": "Street Address",
+          "type": "text"
+        },
+        {
+          "key": "tree_town",
+          "label": "Town",
+          "type": "text",
+          "filter": "dialog-multi"
+        },
+        {
+          "key": "tree_state",
+          "label": "State",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "tree_state_name",
+          "label": "State Name",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "google_maps",
+          "label": "Google Maps",
+          "type": "map-link",
+          "provider": "google",
+          "linkLabel": "Google Maps",
+          "locationLabelKeys": [
+            "cc_tree_id"
+          ],
+          "sortable": false,
+          "filter": false,
+          "includeInCsv": false
+        },
+        {
+          "key": "apple_maps",
+          "label": "Apple Maps",
+          "type": "map-link",
+          "provider": "apple",
+          "linkLabel": "Apple Maps",
+          "locationLabelKeys": [
+            "cc_tree_id"
+          ],
+          "sortable": false,
+          "filter": false,
+          "includeInCsv": false
+        },
+        {
+          "key": "latitude",
+          "label": "Latitude",
+          "type": "number"
+        },
+        {
+          "key": "longitude",
+          "label": "Longitude",
+          "type": "number"
+        },
+        {
+          "key": "accuracy_gps_location",
+          "label": "GPS Accuracy (meters)",
+          "type": "number"
+        },
+        {
+          "key": "gps_locked",
+          "label": "GPS Locked",
+          "type": "boolean",
+          "filter": "multi"
+        },
+        {
+          "key": "elevation_in_feet",
+          "label": "Elevation (feet)",
+          "type": "number"
+        },
+        {
+          "key": "how_to_find_tree",
+          "label": "How to Find Tree",
+          "type": "text"
+        },
+        {
+          "key": "access_path",
+          "label": "Access Path",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "access_level",
+          "label": "Access Level",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "classification",
+          "label": "Classification",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "form",
+          "label": "Form",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "large_truck_access",
+          "label": "Large Truck Access",
+          "type": "boolean",
+          "filter": "multi"
+        },
+        {
+          "key": "pollination_method",
+          "label": "Pollination Method",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "harvest_method",
+          "label": "Harvest Method",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "leaf_collected",
+          "label": "Leaf Collected",
+          "type": "boolean",
+          "filter": "multi"
+        },
+        {
+          "key": "leaf_punch_collected",
+          "label": "Leaf Punch Collected",
+          "type": "boolean",
+          "filter": "multi"
+        },
+        {
+          "key": "sun_availability",
+          "label": "Sun Availability",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "tree_density",
+          "label": "Tree Density",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "num_trees_nearby",
+          "label": "Number of Nearby Trees",
+          "type": "number"
+        },
+        {
+          "key": "planted_or_wild",
+          "label": "Planted or Wild",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "planted_trees_nearby",
+          "label": "Planted Trees Nearby",
+          "type": "boolean",
+          "filter": "multi"
+        },
+        {
+          "key": "note",
+          "label": "Note",
+          "type": "text"
+        },
+        {
+          "key": "date_created",
+          "label": "Date Created",
+          "type": "date"
+        },
+        {
+          "key": "date_updated",
+          "label": "Date Updated",
+          "type": "date"
+        },
+        {
+          "key": "latest_health_assessment_date",
+          "label": "Latest Assessment Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_health_assessment_volunteer",
+          "label": "Latest Assessment Volunteer",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "latest_health_assessment_volunteer_email",
+          "label": "Latest Assessment Volunteer Email",
+          "type": "text",
+          "encrypted": true
+        },
+        {
+          "key": "latest_health",
+          "label": "Latest Health",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "latest_health_date",
+          "label": "Latest Health Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_significant_damage",
+          "label": "Latest Significant Damage",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "latest_significant_damage_date",
+          "label": "Latest Significant Damage Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_peeling_bark",
+          "label": "Latest Peeling Bark",
+          "type": "boolean",
+          "filter": "multi"
+        },
+        {
+          "key": "latest_peeling_bark_date",
+          "label": "Latest Peeling Bark Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_sprouting_evident",
+          "label": "Latest Sprouting Evident",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "latest_sprouting_evident_date",
+          "label": "Latest Sprouting Evident Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_blight_visible",
+          "label": "Latest Blight Visible",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "latest_blight_visible_date",
+          "label": "Latest Blight Visible Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_live_crown_ratio",
+          "label": "Latest Live Crown Ratio",
+          "type": "number"
+        },
+        {
+          "key": "latest_live_crown_ratio_date",
+          "label": "Latest Live Crown Ratio Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_diameter_in_inches",
+          "label": "Latest Diameter (inches)",
+          "type": "number"
+        },
+        {
+          "key": "latest_diameter_in_inches_date",
+          "label": "Latest Diameter (inches) Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_height_in_inches",
+          "label": "Latest Height (inches)",
+          "type": "number"
+        },
+        {
+          "key": "latest_height_in_inches_date",
+          "label": "Latest Height (inches) Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_nuts_present",
+          "label": "Latest Nuts Present",
+          "type": "text",
+          "filter": "multi"
+        },
+        {
+          "key": "latest_nuts_present_date",
+          "label": "Latest Nuts Present Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_last_years_nuts",
+          "label": "Latest Last Year's Nuts",
+          "type": "boolean",
+          "filter": "multi"
+        },
+        {
+          "key": "latest_last_years_nuts_date",
+          "label": "Latest Last Year's Nuts Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_catkins",
+          "label": "Latest Catkins",
+          "type": "boolean",
+          "filter": "multi"
+        },
+        {
+          "key": "latest_catkins_date",
+          "label": "Latest Catkins Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_blossoms",
+          "label": "Latest Blossoms",
+          "type": "boolean",
+          "filter": "multi"
+        },
+        {
+          "key": "latest_blossoms_date",
+          "label": "Latest Blossoms Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_health_assessment_note",
+          "label": "Latest Health Assessment Note",
+          "type": "text"
+        },
+        {
+          "key": "latest_health_assessment_note_date",
+          "label": "Latest Health Assessment Note Date",
+          "type": "date"
+        },
+        {
+          "key": "latest_health_assessment_date_created",
+          "label": "Latest Assessment Record Created",
+          "type": "date"
+        },
+        {
+          "key": "latest_health_assessment_date_updated",
+          "label": "Latest Assessment Record Updated",
+          "type": "date"
+        }
+      ]
+    }
+  </script>
+</section>
+
+<!-- Leaflet supplies the map; each integrity value must match its file version. -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<!-- Shared table assets; the query value prevents stale browser caches. -->
+<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20261229-chestnut-chasers-1">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20261107-tag-id-1"></script>
