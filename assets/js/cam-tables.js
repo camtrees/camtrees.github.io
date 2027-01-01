@@ -58,9 +58,14 @@
     return '';
   }
 
-  // Choose the visible marker size using the viewport width, including phones
-  // in landscape orientation. No extra hit area is added.
-  const mapMarkerSize = () => window.innerWidth <= 767 ? 28 : window.innerWidth <= 1024 ? 22 : 14;
+  // A touch-first device with a phone-sized short screen edge keeps 28px
+  // markers in either orientation. Other devices use the viewport breakpoints.
+  const mapMarkerSize = () => {
+    const touchFirst = window.matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+    const shortScreenEdge = Math.min(window.screen.width, window.screen.height);
+    if (touchFirst && shortScreenEdge <= 767) return 28;
+    return window.innerWidth <= 767 ? 28 : window.innerWidth <= 1024 ? 22 : 14;
+  };
 
   // Resize existing markers in place when the viewport changes.
   function responsiveMapMarker(marker, resize) {
