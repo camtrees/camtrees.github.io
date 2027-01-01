@@ -204,9 +204,9 @@ CAM_VOLUNTEER_COLUMNS = (
     "work_phone",
     "home_phone",
     "town",
+    "hub",
     "state",
     "state_name",
-    "hub",
 )
 
 CAM_VOLUNTEER_ENCRYPTED_COLUMNS = (
