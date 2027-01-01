@@ -689,8 +689,18 @@
       // The legend describes only marker categories present after filtering.
       updateLegend(theme, points);
 
-      // Create each marker popup without inserting untrusted database HTML.
+      // Group coincident hometown coordinates so every volunteer can be opened.
+      const markerGroups = new Map();
       points.forEach((point) => {
+        const key = mapConfig.groupByCoordinates
+          ? `${point.latitude},${point.longitude}` : point.sourceIndex;
+        if (!markerGroups.has(key)) markerGroups.set(key, []);
+        markerGroups.get(key).push(point);
+      });
+
+      // Create each marker popup without inserting untrusted database HTML.
+      markerGroups.forEach((group) => {
+        const point = group[0];
         const popup = document.createElement('div');
         const popupTitle = document.createElement('strong'); popupTitle.textContent = rawValue(point.record, popupTitleKey) || `Unknown ${singular}`;
         const detailButton = document.createElement('button');
@@ -706,7 +716,19 @@
             document.createTextNode(`${field.label}: ${rawValue(point.record, field.key) || '—'}`)
           );
         });
-        popup.append(document.createElement('br'), detailButton);
+        if (mapConfig.groupByCoordinates) {
+          const count = document.createElement('div');
+          count.textContent = `${group.length} ${group.length === 1 ? singular : plural}`;
+          popup.append(count);
+          group.forEach((entry) => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'cam-map-dialog__record-button';
+            button.textContent = `View ${rawValue(entry.record, mapConfig.groupRecordLabelKey) || singular}`;
+            button.addEventListener('click', () => { map.closePopup(); openRecordDialog(entry.record); });
+            popup.append(document.createElement('br'), button);
+          });
+        } else popup.append(document.createElement('br'), detailButton);
         // Hubs use labeled triangles, Sites use configured squares, and
         // tables without a special setting retain circular record markers.
         let marker;

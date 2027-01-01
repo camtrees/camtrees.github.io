@@ -43,14 +43,14 @@ Hub and secondarily by Site. The number beside each sort arrow shows its priorit
 - **Refresh the webpage** to clear all filters and search terms.
 
 You can also:
-- On the CAM Trees, Chestnut Chaser Trees, and Towns tables, click **"Choose columns"** to hide optional columns. Their identifying columns and View Record always remain visible. Hidden columns are also omitted from
+- On the CAM Trees, Chestnut Chaser Trees, CAM Volunteers, and Towns tables, click **"Choose columns"** to hide optional columns. Their identifying columns and View Record always remain visible. Hidden columns are also omitted from
 printed tables and CSV exports, but remain available to maps and Record Details.
 - Click the **"Print filtered ..."** button to print the table records. Most tables will print
 best using landscape mode.
 - Click the **"Export as CSV"** button to export the table as a CSV file. Once downloaded you
 can import the CSV file into MS Excel to create professional looking charts. Or you might
 import the CSV file into the R application to perform statistical analysis.
-- Click the **"Map filtered ..."** button on the CAM Hubs, CAM Sites, CAM Trees, Chestnut Chaser Trees, and Towns tables
+- Click the **"Map filtered ..."** button on the CAM Hubs, CAM Sites, CAM Trees, Chestnut Chaser Trees, CAM Volunteers, and Towns tables
 to open a pop-up window showing records on a street, satellite, or topographic map.
 Each map has clickable controls:
 	- The "plus and minus icons" in the upper left will zoom the map in and out.

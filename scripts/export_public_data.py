@@ -207,6 +207,8 @@ CAM_VOLUNTEER_COLUMNS = (
     "hub",
     "state",
     "state_name",
+    "latitude",
+    "longitude",
 )
 
 CAM_VOLUNTEER_ENCRYPTED_COLUMNS = (
