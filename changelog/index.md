@@ -53,10 +53,14 @@ Each entry is grouped by month. Within each month, changes are organized by area
 
 ### SQL
 - Added 'within_hub' or 'closest_hub' to the town table
+- Added Hub to the CAM Volunteer table
+- Added latitude and longitude to the CAM Volunteer table for mapping
 - Added latitude and longitude to the town table (from ExpertGPS website)
 
 ### Website Content
-- Updated CAM Volunteers to include a HUB column (based upon the volunteer's hometown)
+- Added a 'Town' table that includes what Hub a town is in, or closest to if not in any Hub
+- CAM Volunteer table allows for showing volunteers on a map
+- CAM Volunteer table shows a Hub column (based upon the volunteer's hometown)
 
 </details>
 
