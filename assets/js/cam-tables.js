@@ -58,14 +58,26 @@
     return '';
   }
 
+  // Choose the visible marker size using the viewport width, including phones
+  // in landscape orientation. No extra hit area is added.
+  const mapMarkerSize = () => window.innerWidth <= 767 ? 28 : window.innerWidth <= 1024 ? 22 : 14;
+
+  // Resize existing markers in place when the viewport changes.
+  function responsiveMapMarker(marker, resize) {
+    marker.resizeCamMarker = resize;
+    marker.on('add', resize);
+    return marker;
+  }
+
   // Use one shared icon builder so Hub records and Hub reference points have
   // the same black triangle and permanently visible name.
-  function createHubTriangleIcon(labelText) {
+  function createHubTriangleIcon(labelText, size = mapMarkerSize()) {
     const content = document.createElement('div');
     content.className = 'cam-hub-center-marker';
     const triangle = document.createElement('span');
     triangle.className = 'cam-hub-center-marker__triangle';
     triangle.setAttribute('aria-hidden', 'true');
+    triangle.style.width = `${size}px`; triangle.style.height = `${size}px`;
     const label = document.createElement('span');
     label.className = 'cam-hub-center-marker__label';
     label.textContent = labelText || 'Hub';
@@ -73,21 +85,22 @@
     return window.L.divIcon({
       className: 'cam-hub-center-icon',
       html: content,
-      iconSize: [160, 32],
-      iconAnchor: [80, 5]
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2]
     });
   }
 
   // Create a compact square marker whose fill can be configured per table.
-  function createSquareMarkerIcon(fillColor) {
+  function createSquareMarkerIcon(fillColor, size = mapMarkerSize()) {
     const square = document.createElement('span');
     square.className = 'cam-map-square-marker';
     square.style.backgroundColor = fillColor;
+    square.style.width = `${size}px`; square.style.height = `${size}px`;
     return window.L.divIcon({
       className: 'cam-map-square-icon',
       html: square,
-      iconSize: [14, 14],
-      iconAnchor: [7, 7]
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2]
     });
   }
 
@@ -733,21 +746,22 @@
         // tables without a special setting retain circular record markers.
         let marker;
         if (mapConfig.recordMarkerType === 'hubTriangle') {
-          marker = window.L.marker([point.latitude, point.longitude], {
-            icon: createHubTriangleIcon(rawValue(point.record, popupTitleKey) || 'Hub')
-          });
+          const label = rawValue(point.record, popupTitleKey) || 'Hub';
+          marker = window.L.marker([point.latitude, point.longitude], { icon: createHubTriangleIcon(label) });
+          responsiveMapMarker(marker, () => marker.setIcon(createHubTriangleIcon(label)));
         } else if (mapConfig.recordMarkerType === 'square') {
-          marker = window.L.marker([point.latitude, point.longitude], {
-            icon: createSquareMarkerIcon(mapConfig.recordMarkerFillColor || point.markerStyle.fillColor)
-          });
+          const fillColor = mapConfig.recordMarkerFillColor || point.markerStyle.fillColor;
+          marker = window.L.marker([point.latitude, point.longitude], { icon: createSquareMarkerIcon(fillColor) });
+          responsiveMapMarker(marker, () => marker.setIcon(createSquareMarkerIcon(fillColor)));
         } else {
           marker = window.L.circleMarker([point.latitude, point.longitude], {
-              radius: 7,
+              radius: (mapMarkerSize() - 1.5) / 2,
               color: point.markerStyle.color,
               fillColor: point.markerStyle.fillColor,
               fillOpacity: .9,
               weight: 1.5
           });
+          responsiveMapMarker(marker, () => marker.setRadius((mapMarkerSize() - 1.5) / 2));
         }
         marker.bindPopup(popup).addTo(markers);
       });
@@ -776,6 +790,13 @@
         if (!map) {
           // Initialize Leaflet only on the first click and offer four base maps.
           map = window.L.map(canvas);
+          let previousMarkerSize = mapMarkerSize();
+          window.addEventListener('resize', () => {
+            const size = mapMarkerSize();
+            if (size === previousMarkerSize) return;
+            previousMarkerSize = size;
+            map.eachLayer((layer) => layer.resizeCamMarker?.());
+          });
           const streetLayer = window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
             maxZoom: 19,
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
@@ -845,13 +866,15 @@
                   fillOpacity: .14,
                   weight: 1
                 }).addTo(userLocationLayer);
-                window.L.circleMarker(latlng, {
-                  radius: 7,
+                const locationMarker = window.L.circleMarker(latlng, {
+                  radius: (mapMarkerSize() - 2) / 2,
                   color: '#fff',
                   fillColor: '#1769aa',
                   fillOpacity: 1,
                   weight: 2
-                }).bindPopup('Your approximate location').addTo(userLocationLayer);
+                });
+                responsiveMapMarker(locationMarker, () => locationMarker.setRadius((mapMarkerSize() - 2) / 2));
+                locationMarker.bindPopup('Your approximate location').addTo(userLocationLayer);
                 map.setView(latlng, Math.max(map.getZoom(), 15), { animate: false });
                 button.disabled = false;
                 button.title = 'Center map on your location';
@@ -891,11 +914,15 @@
                 filter: (feature) => !featureTypes.length || featureTypes.includes(feature.properties?.feature_type),
                 // Hub centers use noninteractive black triangles with their
                 // names directly below; record markers retain all popups.
-                pointToLayer: (feature, latlng) => window.L.marker(latlng, {
+                pointToLayer: (feature, latlng) => {
+                  const label = feature.properties?.Name || 'Hub';
+                  const marker = window.L.marker(latlng, {
                     pane: 'camReferenceOverlay',
                     interactive: false,
-                    icon: createHubTriangleIcon(feature.properties?.Name || 'Hub')
-                  })
+                    icon: createHubTriangleIcon(label)
+                  });
+                  return responsiveMapMarker(marker, () => marker.setIcon(createHubTriangleIcon(label)));
+                }
               });
               fetch(overlayConfig.url, { credentials: 'same-origin' })
                 .then((response) => response.ok ? response.json() : Promise.reject(new Error(`HTTP ${response.status}`)))
