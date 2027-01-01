@@ -3,127 +3,135 @@
     {
       "first_name": "Aaron",
       "last_name": {
-        "nonce": "IlJ1HYsI8CMYEXSf",
-        "ciphertext": "o20kbBvD25jbvjPdrbOTsETl8xiU8w=="
+        "nonce": "/udc6Pe7hndRlyt2",
+        "ciphertext": "uGUwEV9aGRcqiMT3DDNBjG+hdz2aUw=="
       },
       "volunteer": {
-        "nonce": "+0PKyImcB5yqBOHZ",
-        "ciphertext": "WUdl70a0CHb13fBinjwhbAPcl2QxoD4wXHKQbA=="
+        "nonce": "p8NxUe+xG1nu9V2d",
+        "ciphertext": "L62Jil2lj0bkX0LEdvHcjycVNabi331eEAap0g=="
       },
       "email": {
-        "nonce": "+7GEC34gotlNSb5u",
-        "ciphertext": "gxPtzOgLOsGC8HclAJwVesFoIDecCo05I7FJlVbWvJ8jpZiuyowoEEWArFY="
+        "nonce": "ghXl/y42cR0QETBP",
+        "ciphertext": "GOZpEU3QNWigzHCe9inF3KAyaWjYstGdOlRug7U2EPxuIB5rkGgFSd1cx2Q="
       },
       "title": "Manager, Mt Joy Community Orchard",
       "status": "active",
       "cell_phone": {
-        "nonce": "W3XghD5mSbvFSWNH",
-        "ciphertext": "QBo6KBfme0PGBOV81YVSswc3HaDqEbaFy6s9CF88"
+        "nonce": "IxU8j7cFb3SE81CG",
+        "ciphertext": "uVhmvKxKF3b2Um6qjbOXLnq7Z6R6H0Zt9m6EW98D"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Aaron",
       "last_name": {
-        "nonce": "zdF7azxN82fm7dnK",
-        "ciphertext": "ZOLUfy3igMTMBp4QcrzWhiJAEMOsFQ=="
+        "nonce": "uB3nLRHwpoNexzG0",
+        "ciphertext": "rEMsC4hXvKxEuhs0+EgcIB6aUGMEqg=="
       },
       "volunteer": {
-        "nonce": "4o2lBfDat4AkGsdi",
-        "ciphertext": "pouRJ8NQGh5fXzMy71FNMUOUuL9brqw+zud61Q=="
+        "nonce": "afhgdo2B9x6EFG8+",
+        "ciphertext": "PpqrezPAh5w36zLDdpd0Wsa5xz+iJ/Zkj3qRzQ=="
       },
       "email": {
-        "nonce": "vIuKnGV5n0BEYJXN",
-        "ciphertext": "5HtDeQoJm0fiqX7PpaUQtE2qa7rAYPoPN6HSutJoRysnRMV8IXaVCg=="
+        "nonce": "+nQ87H+UT4FK4/fC",
+        "ciphertext": "lkVyzRdz9dBs0arhTrMmL22mKBONASajt0IE1TlKFO9RXmcWcbHXEw=="
       },
       "title": "Director of Sustainability",
       "status": "active",
       "cell_phone": {
-        "nonce": "3opT3Wr+1KDlXTzh",
-        "ciphertext": "wbWJl5WEBDI/JhVBqwJHxcbff8RLIH3X99aVOUmi"
+        "nonce": "Y2ZDywH8IsPAaoDq",
+        "ciphertext": "QYhYe7X5DvWY38TJm21/I4VrgXG8RH7ooRjwH2v9"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Albert",
       "last_name": {
-        "nonce": "AEJqynGmoXNptuYz",
-        "ciphertext": "tjgux1+qELZ6fSzkQKrU5HuWGWJd"
+        "nonce": "LJIUe3lajkpScDEq",
+        "ciphertext": "TGQTaggV73By8uvc/EuFXrHF6IYc"
       },
       "volunteer": {
-        "nonce": "JNUhPbpMQW217fv8",
-        "ciphertext": "J+fRsvbW5FzfNz1OCFOxcE6zQXsZqNVLfubRcw=="
+        "nonce": "VlYoJsHA4Czt/UPo",
+        "ciphertext": "BcTPwmkaG9W7Va8Szp2mEZVtUmlPk4l3eKe2pA=="
       },
       "email": {
-        "nonce": "ByZBSiRdNCz0H73x",
-        "ciphertext": "3TxGu+CtSvqlv4X/OJxyGgt0wptqSDQGJZFPoT0VRw6+80DEnJj3"
+        "nonce": "Fb+7enm6PRmfFA2Q",
+        "ciphertext": "YtT0OOSPPkmcRIgpyEGcHqRsbZwR7+zYcyq9T2jRzqaP+VSiQKcA"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "2/FVg04yM/LapgmT",
-        "ciphertext": "1lqfh346C9RdlzLt7/twNg4cpkRYAjnzzgi+N3lD"
+        "nonce": "FMXx6okz+4Im++XW",
+        "ciphertext": "44vR/5YqQAnbdiFasVo5ucSaX45rR5ttpRteBbkd"
       },
       "work_phone": null,
       "home_phone": {
-        "nonce": "l2tmAt5Q9dbtRFum",
-        "ciphertext": "jQSbxBc+qDsS4ueVTJRCTH1DtwL16hTYqUfJtx9a"
+        "nonce": "ATg+ctozdVI3vWhv",
+        "ciphertext": "WWlT6I8gDEC+ZQXYX2MmENGE9td7goll9nda11oF"
       },
       "town": "Winterport",
       "hub": "Searsport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.6672944,
+      "longitude": -68.9114262
     },
     {
       "first_name": "Alexander",
       "last_name": {
-        "nonce": "/PKXwQQu1T8bXZRy",
-        "ciphertext": "SLf35aJfbzXYum0qrrhd+x+7I5XT1E4="
+        "nonce": "S2H0doEkrT4PJvSS",
+        "ciphertext": "qlMz8ke+YDc38WfJKkCT7v6Egd4dH2Y="
       },
       "volunteer": {
-        "nonce": "8JM2JLkFRtE596MU",
-        "ciphertext": "LnEjsP2/FezKiOK08ZbWf30TR2nmF9jKKm8/ibim4ABS"
+        "nonce": "gwDefcH6dcASz2FI",
+        "ciphertext": "6qYfsfsPpU7sbKBupepiwdJD3Rijfj3xRqTl+u3xuF7L"
       },
       "email": {
-        "nonce": "PA+vFhEemRmZzWv0",
-        "ciphertext": "fH2tL50Il/KUMstOS6xyPYuRA/Kx7c1oE4DMwFwDHErSCvVG13ZvcUN0"
+        "nonce": "J3TdEtLGw3rJAt4T",
+        "ciphertext": "EKWKrfdS1a6eSj4tZpjCl/a3VHRz9g7AUIAMQWkixUd76uUGx3G47EeF"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "Gl5KkDYo9pzuto0V",
-        "ciphertext": "SJ1tPm6T4jVWFIqRbxy86W19o/EP26ANF5aj3Ln3"
+        "nonce": "37tlL/OMAAW41jpl",
+        "ciphertext": "J0E4EUhzTdyun68SBQYaAhez5fnse1mJxyfH0YYD"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Belfast",
       "hub": "Searsport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.4266347,
+      "longitude": -69.027501
     },
     {
       "first_name": "Amanda",
       "last_name": {
-        "nonce": "ObgOGGy8m4iZiAbj",
-        "ciphertext": "UPIHE+J+t5Ou2D/ZNmBwR6CI92TmOw=="
+        "nonce": "lT+oZxuEBhD8514L",
+        "ciphertext": "aA1PxOghmynqmgjlONG0Z/OXqrEkDA=="
       },
       "volunteer": {
-        "nonce": "VGv6jMHPDH2Kmh+d",
-        "ciphertext": "n3zqnZrBLYkwz7kDZL+D5lljL/WI+iJUrirQOnE="
+        "nonce": "juLfLBejOk/hIXJp",
+        "ciphertext": "AH7vJr07NOj5U8SvYiaog1xusbImzVxbv5gScEE="
       },
       "email": {
-        "nonce": "JQO0U1i5wtHjho/2",
-        "ciphertext": "3cJ8JVNPM+1Bm6NadWoWkeSYiVewwOOabda0k1jV8lk="
+        "nonce": "fznRkjy0dQZ620Fh",
+        "ciphertext": "OajcTCTICXmc1WAwiF24EM0kEwcbt6WeU+vCgAY7Wcs="
       },
       "title": "Stewardship Director, MCHT",
       "status": "active",
@@ -133,105 +141,113 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Amy",
       "last_name": {
-        "nonce": "JhR+ybCaZJ9mhFx7",
-        "ciphertext": "iDWSL2liPu6M31anUF36v/jXevuF"
+        "nonce": "sdEfMJfbjiuibIgw",
+        "ciphertext": "ljubEtUsTw3aF8hmQMtno6v9zw54"
       },
       "volunteer": {
-        "nonce": "1KBEL5QtfagZ3Ds1",
-        "ciphertext": "CSVBbp0yEL7OmxAALVsOibXBac8KQj48DA=="
+        "nonce": "20iw/LQJMlL3v/vb",
+        "ciphertext": "gpfw3tuO0r9eXoNnNkRIKXZsj1UknzS9Kg=="
       },
       "email": {
-        "nonce": "GgmbAwnzj5XQJ3U9",
-        "ciphertext": "pWd4sVTBZETUiRiXUwB3GnT+h4jDZKA3P1MWkKZwcxy+LzS2LepzUqTR"
+        "nonce": "hOQb3srwTC76qtJi",
+        "ciphertext": "6szRkIcRcWbBkNkDVeXimQHrwXs3rJUpNKe8PnknZRjoHqefwhNnvu3h"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "AGWieYTmAe7WIX4T",
-        "ciphertext": "iHng1AgXqpaiIFiRTklkHfCcXyxkIobpfKcBj/OT"
+        "nonce": "f8AjStEuH87oMlEE",
+        "ciphertext": "GDK61i3UGI8bgEktXe8jr6/Au4w2XcjtQ9beEz69"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Casco",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9661841,
+      "longitude": -70.5133906
     },
     {
       "first_name": "Andrew",
       "last_name": {
-        "nonce": "vY8UmZMeLmVtfkQ5",
-        "ciphertext": "zI+EwZzlW+kGrohgIJVHzPyxbeE="
+        "nonce": "tA5z6T3Rx+ykzWlY",
+        "ciphertext": "ZcOT/FpzzDus7ySz+bMAIny31LA="
       },
       "volunteer": {
-        "nonce": "/aZd0BYuQte9IxOG",
-        "ciphertext": "EJ7mKU9nPhfnImL7PQ8U1nqbCOGDxGBohhtm"
+        "nonce": "Itu8w1HthyERr8ll",
+        "ciphertext": "kbHCakQ2/8WeItr1wKbB9cQx+GwJza0glK3R"
       },
       "email": {
-        "nonce": "W0rY1y97aA7hKyrf",
-        "ciphertext": "srgY6yO37s9uKAqkloRsS8m4da/H5XxWoRby0FiA"
+        "nonce": "qoFyJziyfKmbkHo/",
+        "ciphertext": "UA62Wu4zmRuBGrXuSj3oyGkgJJAQB0LURb/uQIc2"
       },
       "title": "Regional Stewardship Manager, MCHT",
       "status": "active",
       "cell_phone": {
-        "nonce": "qp+5YcU474QCL4L+",
-        "ciphertext": "LEAWUnGPX6clZnGGeGpxHbYW0Ot4odL/Jl1QsM8X"
+        "nonce": "krc/Y2rpOBgkHCqy",
+        "ciphertext": "iZhdv737AU9Zf7w+PaBfh4oyCAH0L28BmVb7Rtk8"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Andrew",
       "last_name": {
-        "nonce": "DNJrm/tzyYyrJ5p2",
-        "ciphertext": "OBfGSlD8jVX3fpTrMxkryPOP7YA="
+        "nonce": "8Cl/2gNK5XizApgG",
+        "ciphertext": "TwZzPBDtuIWAz9XXLG7IAxXW3RI="
       },
       "volunteer": {
-        "nonce": "HKkCgnLVrW/uF0xf",
-        "ciphertext": "L0m+O61rewJ7BR8fqe+eA4Qx8dAm3IZ9TXI7"
+        "nonce": "UbRf2GKDDRfGS2Ii",
+        "ciphertext": "npwjKB+4ODitHhH+dX6QQ0z9riG8LCW8Rcau"
       },
       "email": {
-        "nonce": "wh2YSvmv6tYn+avk",
-        "ciphertext": "HhirQRzx6A/nJMz4x6nuYrfFcd7uRYnoMUW4Bs3gdcjWBFY="
+        "nonce": "VwhI3tw8/BH9ouzn",
+        "ciphertext": "cUSYIMR6S/Bm+0nnR+HA03t3X94NR8xccRRRaIqKkXxEr7Y="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "t9ZKU8H+KXGGMypw",
-        "ciphertext": "Gokh78R2S+o3lbreaUC+8vzmkzYYSFdaChopVJm7"
+        "nonce": "I9J7yN4sPJV7vi1x",
+        "ciphertext": "eODQN5ad+UHQ0s9WRbGUxghIbTiF+B6MXFyX9B/d"
       },
       "work_phone": null,
       "home_phone": {
-        "nonce": "r5K45hcIg2nHIoYk",
-        "ciphertext": "4yOoX2cHp1/qWsiM6vAUF2dIHS9jbYyCUUwR4xh1"
+        "nonce": "OxblTvxnQ/bzWdlf",
+        "ciphertext": "NYgmV9BsVdUxWD726wNmkbQDvrHuEGjHH8KktOXu"
       },
       "town": "Unity",
       "hub": "Searsport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.5936797,
+      "longitude": -69.331711
     },
     {
       "first_name": "Arthur and Martha",
       "last_name": {
-        "nonce": "GfdJ9E2MCnQfcFqU",
-        "ciphertext": "sOtr0cr932DAhO9qibqYf0+ieu4oag=="
+        "nonce": "YQoFJXUZbvzt/d9o",
+        "ciphertext": "mzCekzCQC1FwnHjsp1fqoGlBy3boYQ=="
       },
       "volunteer": {
-        "nonce": "XMVTmTK3P6Tz63uQ",
-        "ciphertext": "DWGJGRz8dTH5JNN2TvtPjjgIX+CRz85bqs0ZwlHY8irakQJe55VCKw=="
+        "nonce": "hL8XbeNOfMArTK6T",
+        "ciphertext": "EiLk7fuy5D2JvE4HNEJAMxwlWZiMXqHjdpsuR+M2x4CDG0R9I14bVw=="
       },
       "email": {
-        "nonce": "YfYAEkbdCWLMX7en",
-        "ciphertext": "mwvVPSDW+xCmxHXkOStEeNC8RgWtsMBDtv9wmp+/n2d5Nc+mQ4v1zw=="
+        "nonce": "yiN8oMYz0xgxi6id",
+        "ciphertext": "KavRS7mN+B0Kxnq0RRs76/98Q9P3wVVVD/1XMAF2IPaxTSdWtklEEQ=="
       },
       "title": null,
       "status": "active",
@@ -241,21 +257,23 @@
       "town": "Freeport",
       "hub": "Freeport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.8445245,
+      "longitude": -70.1000499
     },
     {
       "first_name": "Ashley",
       "last_name": {
-        "nonce": "gVPag9/v6nEZRR9w",
-        "ciphertext": "CZxnibeCvCSeTelcz5QjMy+geFPrwFQ="
+        "nonce": "FiGcs5nWMhg1MEgT",
+        "ciphertext": "7Xk/KTQ7Q7NcZ7tmr4ePYJmNT6tTvn4="
       },
       "volunteer": {
-        "nonce": "Wg1cbS2zR2yT8wSQ",
-        "ciphertext": "3AFJskTgdYtAmCwmUfaRsUpgQuCixAP5HcmqMQuV"
+        "nonce": "3Y0JSjylogBqBmzC",
+        "ciphertext": "IhCGmHcjPX0CcSOD6mt38JdrsLPc3V3SPpI/vDOA"
       },
       "email": {
-        "nonce": "YJCcTGaAFdlZvOmV",
-        "ciphertext": "UE9GqO/GK/E1Snusq4W5p2kfELWM0clqzyyhCQ88rJEfbHdcEOsT"
+        "nonce": "R1/TUptw13J+mC8v",
+        "ciphertext": "1ZRl2fdQyMxnOtYyO9IW+cAzYCy4IQt8Pr+HPnN6UPsjLJOYPdlS"
       },
       "title": null,
       "status": "active",
@@ -265,21 +283,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Austin",
       "last_name": {
-        "nonce": "irMlMAze2S2EO1lZ",
-        "ciphertext": "EYgLGEu7m2HWEw8qlFqGmobVeKwOLtE="
+        "nonce": "FWlbHs0FMYpCguFY",
+        "ciphertext": "m6hRFrza99dxQgO+YqV+hj2DFWdKwIE="
       },
       "volunteer": {
-        "nonce": "e2AQ4XbhOMmiKlwo",
-        "ciphertext": "1ZldyclasHbIW8/PoHQDMQhkENXUS2ZbaytOSs07"
+        "nonce": "FJ4frlU8K95YgWN2",
+        "ciphertext": "jMUInhiks3Tx5MawVFPrMYwL/eacbXEVE8VrUQ7F"
       },
       "email": {
-        "nonce": "wWZnF4TlGKCTC/vK",
-        "ciphertext": "r0ItxDbcPhQ+kKjP/nfDiBV3IUyL+AcZRMVZEyZ9EIizwcuUglWs"
+        "nonce": "ox+wcJNDyqpYxZrf",
+        "ciphertext": "5+1aHOYwAWVa+Pxn+qMcuPL1yx6Sckl17XdVvWfUPzv8jnXzgl7A"
       },
       "title": "Land Steward",
       "status": "active",
@@ -289,48 +309,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Becky",
       "last_name": {
-        "nonce": "wWwW8sjR7BVud2TA",
-        "ciphertext": "QigFE5xU1Ss5mDDbWsjtkptg5Piprg=="
+        "nonce": "VvF02eVIHUqxImoa",
+        "ciphertext": "NdSEEdMhmEoNSI2RsBEaalzY9x3TlA=="
       },
       "volunteer": {
-        "nonce": "1n47E0LJOztIHM4B",
-        "ciphertext": "z6Kkis0VRdGVyXyL2jMWtZSG9YFOxP8UL5j1MA=="
+        "nonce": "UqIFgX8Li28Re3+d",
+        "ciphertext": "z9M8acRyh4imXwQGyW0dNdAfXg88715tkE1sng=="
       },
       "email": {
-        "nonce": "rUeWPEB5BMBRiPJQ",
-        "ciphertext": "a80zr23y435ZsUCDRAbyGR4dkN4bXxkoclfTdZ/m7JxQYxWx7ko="
+        "nonce": "xfBdQ5uPANS6XhUJ",
+        "ciphertext": "uo2RgdqBW8hedAOwhpMzPdZmSPN0QKEQ+4dVie40bhFgYjF4l38="
       },
       "title": null,
       "status": "inactive",
       "cell_phone": {
-        "nonce": "QmFxu1y5u7/Lseb9",
-        "ciphertext": "Py71iTOTGV3ReDn3zV4vNX+RM0XX/EwMgjUgIDMduRMN"
+        "nonce": "sp2gF482TKgsytwf",
+        "ciphertext": "8TzwYOkKQRFMpwYNJBfnYIMCJzKiskV6ipHBv5jsr3sP"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Beth",
       "last_name": {
-        "nonce": "ra/FoHexK93BHh3m",
-        "ciphertext": "IF+JP+LHQye966Lto0A9SkBsdK8m"
+        "nonce": "Dr3iVpwHidNxFZtK",
+        "ciphertext": "MYEJ6mkyIuiDHREieWYlGIuID1Bi"
       },
       "volunteer": {
-        "nonce": "wsmYdaB9FvG4gS8X",
-        "ciphertext": "t5tLjhJGpdVnfeWFXR4FSDVpqH0WKwETekI="
+        "nonce": "jt1szzY/jwgw6nLr",
+        "ciphertext": "LcTp8o/VVHpAg7O5wRdrrJc5JnlOxIeK/Q8="
       },
       "email": {
-        "nonce": "cBYlJskgOaU4m66b",
-        "ciphertext": "LEnWXw2k4gAayrSt3Fzx4NHJmFzNYUUkx7zULF+tfrz1"
+        "nonce": "H5ZOO0X03Lruu1jd",
+        "ciphertext": "yH09dS9e0cBsdQzMwsXNUen5+f71hKx4ZHQnKtbwONPU"
       },
       "title": null,
       "status": "active",
@@ -340,186 +364,200 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Bev",
       "last_name": {
-        "nonce": "mTit3GRbZaaQ26N/",
-        "ciphertext": "YvoQ4tXP6cyaSW6eGCqtRjA1hSauYw=="
+        "nonce": "BievZK+gxnvzRcK3",
+        "ciphertext": "PavTBtK8P1BP0QylLK5UqfyscNGdgg=="
       },
       "volunteer": {
-        "nonce": "sN4ZlhQ9FE4AxRVr",
-        "ciphertext": "SbGRBqwvpVIZNlewy1N4Pk1RVd0xfgrG038="
+        "nonce": "nwQIjepea5VGFAtk",
+        "ciphertext": "nxjT35CmWk94QQKbmIc2JiwkB3VzMnWB294="
       },
       "email": {
-        "nonce": "l0PwcxbgxqC99fa0",
-        "ciphertext": "AVRNW6PvV/tor165hH8WwwLR5dm/DMLLNyriG7hrNA=="
+        "nonce": "eM72/G4AsAMIcbWe",
+        "ciphertext": "W355Fy3rGgwXi7SbvIZCSRznp5YaLGyUDd4G+74nLg=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "4hepNbsojEajvxvE",
-        "ciphertext": "KaAB1XQ0FTLbn2aG6CiT7O+NSCxHtLpAffTWyLSp"
+        "nonce": "YeFw43mXU6DMGffP",
+        "ciphertext": "JxHBGcnrpPR6v2IiyzSFNd8gR7DR9xFiIOonWV3y"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Sebago",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.8942405,
+      "longitude": -70.6689484
     },
     {
       "first_name": "Brandon",
       "last_name": {
-        "nonce": "JS/+gPsCJhu9Us6+",
-        "ciphertext": "NfZyS1IWtXdPRXta1xwDylLYJL/BiHNj"
+        "nonce": "04dxBd3cGYxTmIhx",
+        "ciphertext": "lowijm/LVN40Kf/mh9gQ8Jjh4GcQB2p/"
       },
       "volunteer": {
-        "nonce": "G5bP7wbHXqcJzas3",
-        "ciphertext": "Yi56FyWVcoOX3v81ulQRhNChdzpJtwobtMtTw51i0NI="
+        "nonce": "xLr/O+hxoOYE4stj",
+        "ciphertext": "/Z/6hB4VPQamadqddkpiHGKWru7ROX6QSEGyI1tHEXs="
       },
       "email": {
-        "nonce": "5BdQad1/nKtgyRI0",
-        "ciphertext": "U5H7waZc2oTS+hrIdDTvPDsapGr6rdXB4KhFXA5qwHEkENkMWifO"
+        "nonce": "K6xj9KQR5AKtHAWu",
+        "ciphertext": "GfSwix929g/y8Dj9BB/jc0OGcckuULfuavJUhGlmYCaPBXfF0o6C"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "S8xKtaAW52LR0mB8",
-        "ciphertext": "Y86EU3pY6e+g+P/7OU53x9qgPpLlBQi6naAQqNqY"
+        "nonce": "+iOwGrGa6yVqRvz+",
+        "ciphertext": "VovIs1oWxwHb/iVBAqrf11G52GSbOW1uM24btK9/"
       },
       "work_phone": {
-        "nonce": "v1neiDIU1NsT8xA0",
-        "ciphertext": "fF9NYrTLpFDB3hEkbVIAvBTf1GW7Oy8ITyZwD6px"
+        "nonce": "PgdW8j2ARaqAZcFo",
+        "ciphertext": "FvWTGI0EH6UKj+il5dvCrq5mqFmeKrSo71UdQJAL"
       },
       "home_phone": null,
       "town": "Hollis",
       "hub": "Manchester NH",
       "state": "NH",
-      "state_name": "New Hampshire"
+      "state_name": "New Hampshire",
+      "latitude": 42.7431438,
+      "longitude": -71.59174
     },
     {
       "first_name": "Brian",
       "last_name": {
-        "nonce": "DnoVT0ufXiMt5XGB",
-        "ciphertext": "Sgv4pigOiABGlq3nT5j/hW80DzofLsc="
+        "nonce": "/3qEIkAq+fQfkiMy",
+        "ciphertext": "KhGytTku+rMeSnFywk3xqD0Ap3qPw9k="
       },
       "volunteer": {
-        "nonce": "ZlUriXV2ZY5Kwou3",
-        "ciphertext": "aA/AziW1Z4ziYDM1mB0kzg7NR6MfnorOOtwwlJg="
+        "nonce": "LlGYK46YHOtcmerG",
+        "ciphertext": "TPAVQKivtnmkNH/iUX2EYengvjfuY1+J4hry0xs="
       },
       "email": {
-        "nonce": "9pZADLlmJV6OjZ8V",
-        "ciphertext": "U/0DqMX2n16zGNe9RH4tsINRQlzoU/+3qoRGU/TjUR/vDT+gDFGsVooV4ow="
+        "nonce": "LW5iGE1W4GkgLH0K",
+        "ciphertext": "TAjlapd9mxYKvuJmE/IX8tDVWfRCjurCVhJ3qUjsUUeIm+k0SZPIXmQOyx4="
       },
       "title": "Site Manager, Hurricane Valley Farm",
       "status": "active",
       "cell_phone": {
-        "nonce": "M+BjL/hh2vs0xjJR",
-        "ciphertext": "C1JOp/KDXbMWiSJRPZGLziWjZD/NJZQey4SOtE5h"
+        "nonce": "nF/dMipyCGhwROEH",
+        "ciphertext": "P6ozm8dKCiCSvSJgRBIg/P2BI+h5K+JeQ2cdC80x"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Gray",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.8820207,
+      "longitude": -70.355331
     },
     {
       "first_name": "Brian",
       "last_name": {
-        "nonce": "znXJ5Yy3CIrU24D/",
-        "ciphertext": "2SiIh+CWH/Mk3gQw/+B2AzeqN0M="
+        "nonce": "SjODoJ5uq/nR5aA3",
+        "ciphertext": "s4JCm4FG+FqwGMniZaQf+gVlwng="
       },
       "volunteer": {
-        "nonce": "ko5PhVE+op+avjty",
-        "ciphertext": "7gxLOLMKTCNlldJ9q3q2zCtZF8wrwY5UUb0="
+        "nonce": "LxIlEhhhjr2yUlZD",
+        "ciphertext": "Oe8vBJzdCIgjCj3AMTx6DV6tRxY9m0Zl7zM="
       },
       "email": {
-        "nonce": "rC+kdYai5VSOKjnX",
-        "ciphertext": "MdIHrcOp0Jjw0E4s/cCLy/yVqb9bhKjY+R5b5wB9bofRYA=="
+        "nonce": "TF69osnjWbG/0ZzI",
+        "ciphertext": "9lzKLqtFIl96363It7UQSywNbCPMuYFe4MrvebCpLCjtfw=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "2gL0LU+a+ou3j56u",
-        "ciphertext": "P1PlKu40Z2ii1ELWTPmCgTzTAUwDn6BPn+JEo4zH"
+        "nonce": "lbyXCvyxEfmweMcV",
+        "ciphertext": "m5csCjrYRA+WzDErgoQmyD9aDMNzy8UjWNlgteZd"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Stockton Springs",
       "hub": "Searsport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.490353,
+      "longitude": -68.8436426
     },
     {
       "first_name": "Brittany",
       "last_name": {
-        "nonce": "JtbWNOycBNRsfeCg",
-        "ciphertext": "gdJmXy34KMybFmwuqpwTMnp23kWgGVAFmAo="
+        "nonce": "2TJfyF0i+BGZElGE",
+        "ciphertext": "l2s6ibFxUnmTgmr1XkM8qe2hyEot4zL9aw8="
       },
       "volunteer": {
-        "nonce": "ysdhApAcA58GTb2c",
-        "ciphertext": "UuA5K0C+6Gl99kVvUog3QOKthSzBYgxidyYfhcNl2G7Ompg="
+        "nonce": "LcAL/qhdEc56YnLE",
+        "ciphertext": "64N7pDMJYfKQBoSoiA5wTprL8E353KAtwirz5YSdYPLqhP4="
       },
       "email": {
-        "nonce": "aXEs9bFzGaqaLyym",
-        "ciphertext": "RnaFVCKRVxeI0WD0fmBhmWzZhabxFVwCmRwf+8niPhEluloDRIoMlLl1F+vh"
+        "nonce": "ZikuVyos5CbVxv9R",
+        "ciphertext": "KuazFcdi3jBFDydSq7vKqf9mDFo2KDlipFAlItq/pctvlGp8DnKX0o92Mbm2"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "aAICYpRh43Jc8j02",
-        "ciphertext": "XkM5ru47E57aGdb52xWftOmZs2AuuLYVENJ4X2nD"
+        "nonce": "twO3HzU7hMiOUb25",
+        "ciphertext": "l/koXWfylTowPU7QFr20RPkZB2k67fS7b5qEOblR"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Baileyville",
       "hub": "Princeton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 45.1828515,
+      "longitude": -67.4427733
     },
     {
       "first_name": "Cary",
       "last_name": {
-        "nonce": "MHBeuTZuI2ZlCsIm",
-        "ciphertext": "OCQHdG6ta0cDY8VPxyC1596Um451"
+        "nonce": "9t5qU3qpRjZK5AZ9",
+        "ciphertext": "t7N54r0DEwd3Ofa582YUAosQRKmU"
       },
       "volunteer": {
-        "nonce": "jtU0XAXxFvvUti+G",
-        "ciphertext": "cx7Ws0xGK2HY+57TDGuSXJJQ+4ucUM4AxRo="
+        "nonce": "OjqRO0Ua456+pvf9",
+        "ciphertext": "kyfMcQWqbNTjkDNJEv60DAriOqnjPTwCjcI="
       },
       "email": {
-        "nonce": "MphAI1xnGa02oj3Z",
-        "ciphertext": "kpAJe6TvAfQMvkvzDoAQI+lIBfgEM40XW7LzcU8zyo3QTWc="
+        "nonce": "hXCwedVhqxMy7F1T",
+        "ciphertext": "P4PyNd6mvBeucgM+qY8l2PcReR1w5YnSGtojW5XGDHNd7ok="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "FANQRJTP/eefiq8P",
-        "ciphertext": "mTd6ydvsHzph2dywPWfu8ahssXuWt4OIjAfVpXEH"
+        "nonce": "m+QoXTPcCiwByepa",
+        "ciphertext": "zlSWih6+L+hfyJ7QwVCunO/Unwk8c787XogsvW2T"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Baileyville",
       "hub": "Princeton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 45.1828515,
+      "longitude": -67.4427733
     },
     {
       "first_name": "Chris",
       "last_name": {
-        "nonce": "fXoqQvnNhFdtRLee",
-        "ciphertext": "UzVdn003J//ZWPkMd09hUVX4zHNIIQ=="
+        "nonce": "0XN347CDIuEsen2/",
+        "ciphertext": "YfKBINFCLWHmk/UD84DirJnMan3PCA=="
       },
       "volunteer": {
-        "nonce": "eJF0/45wTtNnuGEI",
-        "ciphertext": "fo+9L8bFWySlziF8Yp0IFl4VN8aakiDw68h/EA=="
+        "nonce": "VP4SyaTsM21fHg+j",
+        "ciphertext": "V+DuFDElEstLQe9OS+3J38FTP/TXmMh7iTLSJA=="
       },
       "email": {
-        "nonce": "lf0E6i7lSyYcfsh8",
-        "ciphertext": "PxrZFN0XWQ2UHPh+wzYOAqE1EojO+93gqLnNsWFOUw=="
+        "nonce": "U5+C5YUkzv5xYXpL",
+        "ciphertext": "JHAKdgiB0sWwqlu7cKhMtanUmJYuuiP7QT22Pa79hQ=="
       },
       "title": null,
       "status": "active",
@@ -529,21 +567,23 @@
       "town": "Casco",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9661841,
+      "longitude": -70.5133906
     },
     {
       "first_name": "Chris",
       "last_name": {
-        "nonce": "t+dM3McJKSt9HLhe",
-        "ciphertext": "J1kDM18CzocfSyHBFhxyd7ffFq3f2u4="
+        "nonce": "WoX7Hshzk6vxb+7C",
+        "ciphertext": "7A0SczP1lE8RhVN7A6ZzamMR4RBhn2A="
       },
       "volunteer": {
-        "nonce": "w9md3yaowWpNX688",
-        "ciphertext": "CnevcqdBnhr/sLc1bmLU0X5WPrMhp6YAkgchvIY="
+        "nonce": "kq2B78aGPYdbYUxS",
+        "ciphertext": "1qzeUOAuPTfQPgDSSaFXK57O2Q3OAu5omAlo8Ns="
       },
       "email": {
-        "nonce": "TI1sxayqFx+YUhCh",
-        "ciphertext": "0oGqCoUNYOgSyr87XZFMYPu1kcy0H0PKCQFjF1vbzsCss0E="
+        "nonce": "4dVY2/WYMjD5eQb7",
+        "ciphertext": "u6pgWTdfzADkC6NWJgY4F7Wnh5qPMxIBFj+KO6IfbMep0Z8="
       },
       "title": "Teacher, Bangor High School",
       "status": "active",
@@ -553,21 +593,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Dan",
       "last_name": {
-        "nonce": "2i9PWUkmiMyjdfj6",
-        "ciphertext": "Jb6pYqpIxj7OfW4fZDXkw4nF2CyD4Upx"
+        "nonce": "ru+gklpK/OdodF8b",
+        "ciphertext": "R8acRJhLgpMY8Y5ZeJyfWypudCpQ1gi5"
       },
       "volunteer": {
-        "nonce": "OJmXmLClh5ZQzH2a",
-        "ciphertext": "UTT8Fp1KuhxsLEDneIKt+dSJ8r47ywkeWq8HHw=="
+        "nonce": "HeuqH6m3oMBUfejp",
+        "ciphertext": "y+jtQj4Crr00zBQr3TfiX1uNMIWzsEIPHmxkHg=="
       },
       "email": {
-        "nonce": "4Fi/NLXZJHwkjqp+",
-        "ciphertext": "C+y3v2161S5tDMkI8iH8IQ9R3IjqDg3nrwsDdMWUghw4AL6V"
+        "nonce": "N9uWK6qMBPZPyx1E",
+        "ciphertext": "Lw2UquV6NgFb79+Akd4op8NoxFStFkiubKzdZVYe2iDo+aTK"
       },
       "title": null,
       "status": "active",
@@ -577,21 +619,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Dave",
       "last_name": {
-        "nonce": "3G0fJN2J77nwDcKK",
-        "ciphertext": "NzGAVSirKpkldN/zvktwcbxv0Wvj+P9D"
+        "nonce": "MUCJTPrEPhql67z7",
+        "ciphertext": "67UhutfgJ7TFj1rqqwKHUPFPsOQirfB5"
       },
       "volunteer": {
-        "nonce": "Xg/GEFWpaoTf8/Yx",
-        "ciphertext": "EcsKgnaHMuSqtobUQMbsjLo00Tg+URNuQG9jDxw="
+        "nonce": "OG1lqJS/gYdppHFx",
+        "ciphertext": "hxETexvgeVcEbadtRiNs7KXv9ffF/p/a49lgfVc="
       },
       "email": {
-        "nonce": "Reldyv2VxWMKw5v0",
-        "ciphertext": "T757cWt6auEf3m0bBFdKTc31F9lnbF5jnynJsKTzDSEC03n5icuazIIg"
+        "nonce": "Y1NJknhrj6kd7Exn",
+        "ciphertext": "Sms/ae2dXohE2or5bcoYppFP48cJXqpUqeGaP2PLK2MgSqOiha0QrKPm"
       },
       "title": null,
       "status": "active",
@@ -601,48 +645,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "David",
       "last_name": {
-        "nonce": "jGNT8tm3XAGYKwJI",
-        "ciphertext": "80kUegdnprclSjtIAHbojJelXjvI"
+        "nonce": "zrXo+CUmJnqNxm/q",
+        "ciphertext": "YjNXdlAuU3get4t9xDWrIm01tDYX"
       },
       "volunteer": {
-        "nonce": "l6b5X5uVsodcqksa",
-        "ciphertext": "lCl22WwChGV8LwNQFfgUwTUkQ1MrVKszh5T8"
+        "nonce": "2cUtOpfi5VH1cPbS",
+        "ciphertext": "58/8lfeOQcHWNKAahuy4eIO67BSSOMvxuvl2"
       },
       "email": {
-        "nonce": "TBIEHGcQIc+vUPCP",
-        "ciphertext": "bbSi3rMyKowV3O+wEW4Ef33DS6yEfebs5XkgGpr8RYc="
+        "nonce": "LxQHiUUT7vWC5F+u",
+        "ciphertext": "ENonLIGI+yIlQM4EUW1mbdiVyGwl06lu8hB+Fn2hkM0="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "r+yJIvB1xjvLKSuo",
-        "ciphertext": "mxrWTTyZXeIkdniHztjRg/v7w/AOctNe0tV7O125"
+        "nonce": "x23ry3LgvuWMNX6C",
+        "ciphertext": "ym0x5N2729Xt5bFF6i2VxApCuaxRPkzVf8UR9aUj"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Portland",
       "hub": "Freeport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.6637032,
+      "longitude": -70.20604
     },
     {
       "first_name": "Deb",
       "last_name": {
-        "nonce": "VSGaecSQhjiuai5O",
-        "ciphertext": "aHFwW7AaNynnyfMcOe88FgF6xGE="
+        "nonce": "lTYujjRPqFKpWNsA",
+        "ciphertext": "QgRqAFxbcSPB15hDwEBbhci0bI8="
       },
       "volunteer": {
-        "nonce": "kQMbW4cRGyuMzRHV",
-        "ciphertext": "7AmKPxpw/gZw3ZYhgfISGn7w5L88VlCN"
+        "nonce": "1VGf3kkQH1MqDEUK",
+        "ciphertext": "to78wQDzaHmQNVdyxW1LEOTW2pmDxxKF"
       },
       "email": {
-        "nonce": "L/BWisPHiUdgSRWn",
-        "ciphertext": "AyUXWxOFOiU6Bh+PaN+4TZ7NW4FTtOzLdKbEgCZzfQieQHN7SFM="
+        "nonce": "lLC6AueuyUqzXdvH",
+        "ciphertext": "hmF2glQ9w7/yBpnSRJ/7TnfbeEaLdWVqETnFzFvTRP4zmprd/Pk="
       },
       "title": null,
       "status": "active",
@@ -652,21 +700,23 @@
       "town": "Casco",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9661841,
+      "longitude": -70.5133906
     },
     {
       "first_name": "Deni",
       "last_name": {
-        "nonce": "Mub59RBEC9PSV/u4",
-        "ciphertext": "/ohKfGB+BfwbJSarhXjhf7hiTeONhb2jdrM="
+        "nonce": "3rLN2uStqYtNoYir",
+        "ciphertext": "yPcjdjLn7r6W8C6YGdVdkz2qoFMRc0C5lOg="
       },
       "volunteer": {
-        "nonce": "ej3XIY5o8mkoMESs",
-        "ciphertext": "OygHwbLhFJfIqzR/T6UJX8xyofg3wEVk8vAOMa3IaQ=="
+        "nonce": "aYr1UXPlGcwdeWIM",
+        "ciphertext": "w3vOl6yBG9ImpHteCTioUMU3/W7Vt1dgRbNz9GxPjw=="
       },
       "email": {
-        "nonce": "zmVyO4QgGr+2CspO",
-        "ciphertext": "18ToemCavX3DN8fM04N5OFsRixz4AY2vazGhayuy5SkZqNilCGTb4A=="
+        "nonce": "LVttlmrQ7BL3MabE",
+        "ciphertext": "sC5Tx2/R7XXSUCT6SEcqZLuEQLvPaD7UvESJeE+v2Bs+I8WkoOWd7Q=="
       },
       "title": null,
       "status": "active",
@@ -676,48 +726,52 @@
       "town": "Burlington",
       "hub": "Bethel",
       "state": "VT",
-      "state_name": "Vermont"
+      "state_name": "Vermont",
+      "latitude": 44.484297622717115,
+      "longitude": -73.20795091720971
     },
     {
       "first_name": "Donna",
       "last_name": {
-        "nonce": "JCW6Lock8vc5NSyz",
-        "ciphertext": "KVjf2wra2higsa1Wh118dcJ2yATSlA=="
+        "nonce": "AUdWN0jLDtqfHClr",
+        "ciphertext": "bqX4avrKF6vgsaCMIPZYc9pGt4XVRA=="
       },
       "volunteer": {
-        "nonce": "Dg0WEt1586ydAX2u",
-        "ciphertext": "vR+dGE0i0XJ7MvVJ1grRr5kvZQuTAYn4Sk69gg=="
+        "nonce": "tyeJVXh+waMXMfyq",
+        "ciphertext": "9jRDZAk4jA3TJY2pvKTdkRdtviJhlFEVk/Fg6Q=="
       },
       "email": {
-        "nonce": "aH/jGLOaquQPlkQe",
-        "ciphertext": "XNzoW8p09/r/qfa1p978trwzHscf1Lmu5tnV4ZGK211S83ataIr/Mw=="
+        "nonce": "AaGUyANmpWT8HjMM",
+        "ciphertext": "/9B1y1ykKmrB2+gkZu9Bb0Th2Pg1xE1FdEvn099/EHqgHoxb4m43yg=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "HOQyX6uNtz7Nhl3H",
-        "ciphertext": "vwG8cBf6ApCWhqdQjhvc1m86dmI/I6MwKYYfKkB7"
+        "nonce": "HDJzypYxqYcHoO8Y",
+        "ciphertext": "9MMGQw+F3CBZNle4Ki2OM8g18aUiwYQYJtdWRYQ6"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Edward",
       "last_name": {
-        "nonce": "DbzT6PQiVXL2a2i1",
-        "ciphertext": "ixGuAQIjnSF7NToAexpem8aAL5qByhFW/OI="
+        "nonce": "ebFZas8XHdCpjMoq",
+        "ciphertext": "yAotjGXmjEFBF9I9gN1gcDpVzOw4OF2TQ6Y="
       },
       "volunteer": {
-        "nonce": "Dq41KJdsDpS7aA3B",
-        "ciphertext": "wz6owuH5n2toYDoB52/EgfZBcxWtKYJg6u0hlb24FDEh"
+        "nonce": "AyOg5n2D+RO/K5WO",
+        "ciphertext": "5XSfjv2H6C3ipC21DWfmNW+Sh9FSlOdNofhcs5e6llm6"
       },
       "email": {
-        "nonce": "dXI9E2zpNvibyGE3",
-        "ciphertext": "34/AM705cZ8wNaupzHSCDljfbQQNNwETx0PDhj2A04iMFxwbPoXWnQWI"
+        "nonce": "lRUWfKb11sF26yKT",
+        "ciphertext": "OvJf9LHvWuNORhQ/kwVIqQfUKgtjmkS5CBGN4Jxq1AB12yd8lDwrKzPp"
       },
       "title": null,
       "status": "active",
@@ -727,48 +781,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Emillie",
       "last_name": {
-        "nonce": "fTX3qXsIk6f0O3lF",
-        "ciphertext": "/x9wjDi6CPQ6VK+gZCPYmh7m2Yd/1g=="
+        "nonce": "/zRrLUe/Hr4L1TLV",
+        "ciphertext": "e6mvIzpclzOEHCNOuxnBB7DPL4T+0w=="
       },
       "volunteer": {
-        "nonce": "VVH0u7CNwPSnMG+y",
-        "ciphertext": "YaQEo+RrMw0fwS/GLBVp2da/B/sKX/rgrF7DImcJ"
+        "nonce": "Tfkc8akxCXvrT5Yj",
+        "ciphertext": "pzb17PPiISOoKOmcuvPyHUElWEk/tN3aUlGBaqjX"
       },
       "email": {
-        "nonce": "t6fjpc5pncPwGVJm",
-        "ciphertext": "7E/P4Z5GG0Ox0LM8RQOIG7JrAjcaY6Zad43QBBNo3piMugQIL8lsTBQ="
+        "nonce": "GndlzA733026fNzm",
+        "ciphertext": "OYmzh93F5EjuTvF8i41DAJ0u/oHrxO9tmVWNFDDVAphNlHLCrL9PwpE="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "OaH7MD8Ng0gd92dm",
-        "ciphertext": "6LtC2r6e/p5ftfPVRLr/THDNfCPq8uiZrSdMmHUN"
+        "nonce": "wQNEMIO/rMl0ymRH",
+        "ciphertext": "n+HyyQXl81O73WQjIzhqsoPZSDhPu3vRtHb7DXCA"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Emily",
       "last_name": {
-        "nonce": "K99O8VYJHqtyuR9O",
-        "ciphertext": "vZg0jnHZMuKCk9xXjea0lr20BjdJHTzj"
+        "nonce": "uZgrfUEEB/ekWTR2",
+        "ciphertext": "/g2CUZzZxon+CjvbiU3Oha/fAvtX0iSd"
       },
       "volunteer": {
-        "nonce": "wrJbapCZc7P9pW0J",
-        "ciphertext": "pm06mAN950T5WzO2fRn0HV8oDcQJDpl3/e6pwIR2"
+        "nonce": "62L3SvvgJyiVIsF7",
+        "ciphertext": "yS6x2re7gGRpBMIXG5g1JwBVoy2PrrmVzcg4WTEk"
       },
       "email": {
-        "nonce": "pQDFabBK5uNDnmen",
-        "ciphertext": "0YdsNBJk0Ay7zzJmRHvSUL5aNCs7zNiNVrHvRziURPbG0g=="
+        "nonce": "dDwPwJR+nsfONLmU",
+        "ciphertext": "1bxXbM0n9WYwBfHFa0CoJKAM/G7IlejEpiHKTJwXXv3dAQ=="
       },
       "title": null,
       "status": "active",
@@ -778,48 +836,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Eric",
       "last_name": {
-        "nonce": "FEQw0SGtazOCRn3j",
-        "ciphertext": "BS9R3DelsY/vJI6BK3/TS2NmYJFl"
+        "nonce": "+juT7964kNmhHYdt",
+        "ciphertext": "ZDCxH3Sx6I5VGpdvIP/hExXRMmPU"
       },
       "volunteer": {
-        "nonce": "cLEPoBhJPJGFkuuB",
-        "ciphertext": "LtXTchlOtLyDYIzSgNq0jGQPONwCK0O5ICw="
+        "nonce": "QlhYm7Vhs1g3BINy",
+        "ciphertext": "4iaaYOibne21IaG6FScDn60hv/iI0v8DqjI="
       },
       "email": {
-        "nonce": "qj5B5yF6mW8xqV0R",
-        "ciphertext": "evDcz0Na++P67UxH1bId7yx1AKMMtvdxCSU6hl1XWIUc+kmpgw=="
+        "nonce": "ILo1aIVUmZzzMUcx",
+        "ciphertext": "5OJ8y7b2OmJ44H4CNs7vkhzVa6x2X4jz/SGlD6IPm+/F7IRfYA=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "mJtDa2HdEHIrBZLa",
-        "ciphertext": "FM00gRE2GfngQgpXb6VEy1/FyzTXnv12FmwEIv1M"
+        "nonce": "HOnO9Lv/wRGuLtBb",
+        "ciphertext": "PBd7u5GgnE1wvnTFgAraKTLt6eDgqUB0l5gpzJ3X"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Camden",
       "hub": "Searsport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.2261896,
+      "longitude": -69.0792039
     },
     {
       "first_name": "Erin",
       "last_name": {
-        "nonce": "zR26HZTGXeQLArHF",
-        "ciphertext": "8eZHJdJhxdZtaJuraLwCmciY89F1"
+        "nonce": "s+ZuYHiaxo2chFkz",
+        "ciphertext": "9Q+8AKFNYG/OECQl26dWSFdmorK3"
       },
       "volunteer": {
-        "nonce": "Nbt8dsMcuiGirZDM",
-        "ciphertext": "NQwrfgouSGCW3rV7zqCKsK8tOeM+kgldaV4="
+        "nonce": "9eVCxDwIbMa5f/ly",
+        "ciphertext": "5+R3gKKzQpKXSfd07pxVs3fHrE9fVZax4Gg="
       },
       "email": {
-        "nonce": "YBRa45RF69vmpTC9",
-        "ciphertext": "sD8SyhJHxMj2Yg3VMrZdZ7ZSG2J2/Ho+MJoMworjxHQp+aDfiUk="
+        "nonce": "DJFsj2v6hyAEQqg8",
+        "ciphertext": "uBPbnxxVe9cV+ClWS0tXC3Xxb1+zdQWQZ759SjpPPTIBAwvNKZ8="
       },
       "title": null,
       "status": "active",
@@ -829,48 +891,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Es",
       "last_name": {
-        "nonce": "93/e7yZDCJ/8DgfO",
-        "ciphertext": "V+I0L6IjiEJiWEcsQDGsqb84o5cjZLs="
+        "nonce": "hvXAT+a8+hIe797s",
+        "ciphertext": "snlXRitcb7JI49wr5DK1bjAVFf6R1tw="
       },
       "volunteer": {
-        "nonce": "OEm2lkZA3AMvoZNN",
-        "ciphertext": "CPsmoe4XTI/dRYDjhysjwV0xKiWob9Vj2VY="
+        "nonce": "EyUCs3pJsg4CGrEn",
+        "ciphertext": "60HKNjDaxeCt+4TkCilsiA4PDUbrp5CUISg="
       },
       "email": {
-        "nonce": "OIhIIMSMpOO9rdlY",
-        "ciphertext": "iG7qxizYUNP1ZIQZ6XW97RztrM9zljreTBwrDo66018="
+        "nonce": "FdGQt30RwCO0AdF3",
+        "ciphertext": "SZxHdRdsCxB2ymHeeV8CXKvAMysn3j+jy3hnhoB3DZI="
       },
       "title": "Community Tree Steward",
       "status": "active",
       "cell_phone": {
-        "nonce": "XspuPe9ZymcIFmwD",
-        "ciphertext": "z/KxxI/bSmrTknHJH9JoAQ3N5T87QrMvVD8WpC9utfVl"
+        "nonce": "6JWy4Db8C2K1uP3A",
+        "ciphertext": "UIGI0OAZwgT1Um9z2Q75CG2B9RMk+PRRHUy8yobfbH9P"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Norway",
       "hub": "Bethel",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.2289582,
+      "longitude": -70.6111732
     },
     {
       "first_name": "Ethan",
       "last_name": {
-        "nonce": "guZNB1EX7kKO/XqP",
-        "ciphertext": "g3DstoPPWzJc+ugGnoeObm6I+Hgt"
+        "nonce": "YvHoquZWHj1xoPJg",
+        "ciphertext": "CJdtkaes/WoN51bVg/tzgDzVpEUb"
       },
       "volunteer": {
-        "nonce": "8pENaC0b1fJp/vKZ",
-        "ciphertext": "WCJsAz1ISMSGWnaALP9hWXPjQoRyj+8SrS5E"
+        "nonce": "+iTnMXnROV5mI3PR",
+        "ciphertext": "lythb9SudqflY0NVzRcbCM3y2PF8hyXgd+og"
       },
       "email": {
-        "nonce": "FXqjv2llbFKU3x24",
-        "ciphertext": "RRF7EtcpyRciM7ld6EOlVyn2KHo/8I/ANG+1OqUdxWot"
+        "nonce": "DO0Uy6yaO1o2xlf7",
+        "ciphertext": "eR6rK7hojqk/Ygf1BEC4URMNtf7JaRY8SKwxZ4rGPpRp"
       },
       "title": null,
       "status": "active",
@@ -880,75 +946,81 @@
       "town": "Arundel",
       "hub": "Sanford",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.4403622,
+      "longitude": -70.5275527
     },
     {
       "first_name": "Eva",
       "last_name": {
-        "nonce": "Ee/UR0SUMKx7pv/Y",
-        "ciphertext": "drIL4oypTj/honDuNkJ5ThnvTVAC21U="
+        "nonce": "+xASBP9F1oL2WunP",
+        "ciphertext": "KI61ULyZxt4D9/FtT794DHLtsE8W4GA="
       },
       "volunteer": {
-        "nonce": "mxUw3AmOdH8nhXJR",
-        "ciphertext": "psvdR6GqD9M3V7JN5vH1oKZdDZs2GgcuGFDd"
+        "nonce": "J/1nlFYpMH1M9xm7",
+        "ciphertext": "t11TkHwof9JuNAi4qJZJIKBDMI2Bnj/jB0wC"
       },
       "email": {
-        "nonce": "PKUmG93fQHG/sOj6",
-        "ciphertext": "SIcTGYZ2mCcArJsg9GBtm5ysQS9GwFXWkGa8VwtOIAO3/MFvjsSD8UOxQFc="
+        "nonce": "GCeKoijxzJSAzPzj",
+        "ciphertext": "awSbtg4bduaIJQtVGRzOMkWRPwYXoxcjWQSBeunn2cZ4GIKH5iziGcYkoBQ="
       },
       "title": "Gardens Engagement Manager",
       "status": "active",
       "cell_phone": {
-        "nonce": "rjsCxxSa3Wbg161r",
-        "ciphertext": "rz8d6TpVVi5qTrkKSddaaI3ncyxX+yEk0wYyKA3Z"
+        "nonce": "W6JfStP1WwydHB7f",
+        "ciphertext": "DwPw9uNa8EMN3qDalgqSw+cr+HXUXyniPKl77hL2"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Eva",
       "last_name": {
-        "nonce": "RQL4OuKK6Oi3M3RU",
-        "ciphertext": "tGTX9wXFKj5jYuS4ZhdXELBUz/tKHw=="
+        "nonce": "vWLqFUWWPbrae3lQ",
+        "ciphertext": "bnFx9SpPGObisazihV26gBRjkRghPQ=="
       },
       "volunteer": {
-        "nonce": "vI/yvPPMHt31yxnW",
-        "ciphertext": "e1fN3341pz2WVjEc7X4YgJB6itky1F/wiZA="
+        "nonce": "PUqGw+MYvh2RWOk6",
+        "ciphertext": "u31sogVRDAtpR8sno1mwVK28o7s7kSv8zEY="
       },
       "email": {
-        "nonce": "kZDlbYXN8WbPZRLb",
-        "ciphertext": "WaIxyl+x5RZtVrBYao+5oqJurTIvGzJsYcfOwt2313KMU7Aqcp0="
+        "nonce": "I8qtuW43mJYBted0",
+        "ciphertext": "IHM2A+hTesydnmWPtOWo6VlJdhLJL8cJBIVCObyMuiuNqHaH2wA="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "XjsyUoYdfafYvM1b",
-        "ciphertext": "0Fd1Np5okSjJFQJtd7ftCo9rS3ow88TjC8+TDNtL"
+        "nonce": "ZWIMJcFNqqI/Npdc",
+        "ciphertext": "hUaZvw/C0F2e5Zip3nUtQlypaTHIrWEdbhLWGRkW"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "St. George",
       "hub": "Warren",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9092497,
+      "longitude": -69.2333797
     },
     {
       "first_name": "Harry",
       "last_name": {
-        "nonce": "o7JZhT8zo/TgGQRh",
-        "ciphertext": "vrjpTZZ/4NzDovertYMgJR6sHlvfihIWzy29"
+        "nonce": "da4yj4yA3LsO86yq",
+        "ciphertext": "4SGEM7xrwfG3RtVlQ/3EyEz0r2zmcflFaxLI"
       },
       "volunteer": {
-        "nonce": "7Pp8l1QBwke1QnH+",
-        "ciphertext": "HzPu2TwfAoRJWm2ofZkDiS9faMrSKgpN2eHNMf9ONv1t"
+        "nonce": "+QzV3ZZC59epZB4G",
+        "ciphertext": "ZKDA7P5SZBCtrFFRFYedfWJdK60mglsx9C/FwvEAvIOc"
       },
       "email": {
-        "nonce": "LnV54MeRlUvWoFq1",
-        "ciphertext": "z+UPcGLyPBr6AH6Mz+xnZUPjvgaoFJrWPev+EV+J"
+        "nonce": "bpyud3s06x0AGucm",
+        "ciphertext": "25QbzH+kV002b5ngUPaXvP/4lWIrQ4OfVBz0afCB"
       },
       "title": null,
       "status": "active",
@@ -958,102 +1030,110 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Heidi",
       "last_name": {
-        "nonce": "SbGAY3EVdVZxXvLJ",
-        "ciphertext": "F4CWjyGIbxYFFGyb9K+2RrUITMZeVQ=="
+        "nonce": "DOtvk96mj+9kXdhB",
+        "ciphertext": "/bL1FanUx2vHcZQXQJiB8ymoopj5kw=="
       },
       "volunteer": {
-        "nonce": "BPSvz8ZXT11cp6AF",
-        "ciphertext": "R20X2N6OqPb8DVry/JRpGbagS7aa7ChUtI1Sqw=="
+        "nonce": "CoMgNBZB1LxO8bi1",
+        "ciphertext": "SqAITBgL0CR043NN60MMedLCKL6e5BviDzkg8g=="
       },
       "email": {
-        "nonce": "szXQxYly23Wr4D/5",
-        "ciphertext": "F7WHXeOrR4hXn/zjOMD4sw19sFchYi3dmYSddtTlDmfO"
+        "nonce": "bZD4GCUsDCKNRjsZ",
+        "ciphertext": "Db9D8ueL8iU++QY526/zjLzUA4Hcmkv64CKAxKToHxRw"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "eYJoMhtr/0Tuxrlx",
-        "ciphertext": "NrP4ZkCaDd0KDdIGe6txCe4JTaM+wMRXudS9aLBZ"
+        "nonce": "63PBjFdakxnoLtmf",
+        "ciphertext": "9g8k7nQhmhgkOusAhBVc2xA4JfuM5J16Vnxn0X2T"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Lee",
       "hub": "Lincoln",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 45.3708945,
+      "longitude": -68.296408
     },
     {
       "first_name": "Jack",
       "last_name": {
-        "nonce": "fStT0tudRGjzzYUs",
-        "ciphertext": "YmbuOdn0KqFZhSudr7rJd2PmENlVhHu4"
+        "nonce": "nKG5I8gEUFzHCjZ2",
+        "ciphertext": "slg0p/ltOY0ES7ZJJlZOs+Zd9GfcdWMr"
       },
       "volunteer": {
-        "nonce": "LyXtxdk7QrwnM4uu",
-        "ciphertext": "9MFh3rUZKkhaDO+kVbKMsltFGI2shTtoUMidGLY="
+        "nonce": "hx5/rcrDa1J+UNN2",
+        "ciphertext": "LuyB+w4/tJA+sPBNdv5oXMNw0z7a1Eyc/1tP64Q="
       },
       "email": {
-        "nonce": "WP+Ow1RnZNPrbRH7",
-        "ciphertext": "mjivtgobvKYNch7XtRqHqI7Okitck2wVRlhg34ExTqgw8ZWh"
+        "nonce": "AankTbCxNHQKZnPe",
+        "ciphertext": "DbK6KvrTs5Ejd4YPyCjTmvO6YkOz/m9BGxntkV+h8O122fkH"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "zWkE1NJB6zCIoy1v",
-        "ciphertext": "9e3P75QuVJ3n6inr7egLxfu2OR2TB8N/BVxBHyv6"
+        "nonce": "oppHNM1b/MQPW94i",
+        "ciphertext": "5w/Hvt/mLLaci5s+NSMYl7RisXSQnHN5Hxah2Elj"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Jack ",
       "last_name": {
-        "nonce": "rLyjsDuZh025+HzG",
-        "ciphertext": "VbxgmlmZVtdrWAPN/UlGZUMP3Zs6zg=="
+        "nonce": "kB9fImwyFkeRGrQ6",
+        "ciphertext": "l3jaMTsGtxrV4UZ2ktj6Xk1bJwULwg=="
       },
       "volunteer": {
-        "nonce": "wCwnYkIy38k6AWKl",
-        "ciphertext": "dV5ZICsS73XMm2MELP1VanxrUY3Y4oxd4F8glKc="
+        "nonce": "WXP+Ib18gsIf6Gnk",
+        "ciphertext": "1IX/GsrSU/Q5N4aGrnfL+Z2D+hJ3eir2oIDTeIc="
       },
       "email": {
-        "nonce": "jS5rGUopq0tLH8vK",
-        "ciphertext": "EdbsiccbKPX3nGE3eOpoMwCLFWWGUwUyliLTiI/G0HPdLg=="
+        "nonce": "CLwHBiprKp0n9at3",
+        "ciphertext": "hr9+rDwMm0JcPakH7Q1pIEwBQlfJRYtwISl2kI5WGA2ToQ=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "iEFYbGJrGa2898Vt",
-        "ciphertext": "rhkgz7Ba6P9Fxzx7cZAU8F9AnMxvVNfqfRWkHF8Dxnou"
+        "nonce": "BfbdZsiN6VzUZkye",
+        "ciphertext": "ZTOff8LyL+YcROgcoHHVQxZoj9hOMZqLJjuD2+McafUY"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Falmouth",
       "hub": "Freeport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.7403578,
+      "longitude": -70.2781048
     },
     {
       "first_name": "Jacob",
       "last_name": {
-        "nonce": "dWn4ZPH9y6Jfb6NV",
-        "ciphertext": "QJSemXOxVF2pBOHUs7olSOm5mJ0k"
+        "nonce": "Ny8ZCbKGxZCTKMbd",
+        "ciphertext": "ffEmbYwyBw8l1DfCn7Ow4Aj7Ha2K"
       },
       "volunteer": {
-        "nonce": "Q/OtHu8AR3MMeOd9",
-        "ciphertext": "hxmiGqXacOrB9CMJHRqmLET8Kk3YBZ+owyLh"
+        "nonce": "lfY1rQK/v5ylGA/g",
+        "ciphertext": "EC8efjkPxO8mIkF/Y106N4ErLrIhyKWPZnG5"
       },
       "email": {
-        "nonce": "1/dzUFAHWuSurw69",
-        "ciphertext": "J8choypBDDd3IoA5Z5BBPG8iN8Bw07nTh5zKMfnWu806gKrVEQ=="
+        "nonce": "G3qprG7e5k0lTczF",
+        "ciphertext": "43jmCkV3J45kB1OTS7e/RYEeCObGsNdRw/c8zAWDNcnYWxSHnA=="
       },
       "title": null,
       "status": "active",
@@ -1063,48 +1143,52 @@
       "town": "Naples",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9725722,
+      "longitude": -70.6111704
     },
     {
       "first_name": "Jamie",
       "last_name": {
-        "nonce": "8HY0voGKWjuErSUE",
-        "ciphertext": "RfeC03biX/7XWQda3S7UEaFqCF/s6JolLg=="
+        "nonce": "j/I4z0yiqtj2S1qh",
+        "ciphertext": "1fJa7DqcUrgL9mQlXk0ILVCHUOdr+IQAKg=="
       },
       "volunteer": {
-        "nonce": "y+sCy+3XKaV9WUvs",
-        "ciphertext": "8NETmisFixcWKcaAZlgk6id4lhYCV4jczDluJp/jmQ=="
+        "nonce": "eSaWuvTLH+esQcKg",
+        "ciphertext": "6lyJofZcjlQM9foHNsluciz0D9fhKGoejZnIHVM9PQ=="
       },
       "email": {
-        "nonce": "PGpTvoK1iThbvACy",
-        "ciphertext": "nhizoizrpPoKaNnZg/q9Dm4V9dsyqlNWdX9NYJusYsP2czptgoda"
+        "nonce": "cFAm2k8oSYHEnYba",
+        "ciphertext": "x4Pj1KZ9G+YDntLSt0M9+c8kgSfeDR9OjWvLmlSGwOwC42E4tjyn"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "IcVodfoYvuNB7F+b",
-        "ciphertext": "Z/4EyX6lSW2iRZ1mT/EzL+w5/QlhdY/wds5VNECx"
+        "nonce": "7J8a3dqnOPpnnroD",
+        "ciphertext": "AB6OqQad6OWAs81OCdPifEn1OlU1aa8eujgyAalz"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Burlington",
       "hub": "Bethel",
       "state": "VT",
-      "state_name": "Vermont"
+      "state_name": "Vermont",
+      "latitude": 44.484297622717115,
+      "longitude": -73.20795091720971
     },
     {
       "first_name": "Jeff",
       "last_name": {
-        "nonce": "IAM2Y856SlTvpzdF",
-        "ciphertext": "NEQW/wKsVjujhqxFJOrFHZ8Y25tFsw=="
+        "nonce": "tU7q8UvYq5dsA3tJ",
+        "ciphertext": "RY6mInJ+3gcjfDDZgTNtCOEhzFyuzg=="
       },
       "volunteer": {
-        "nonce": "xxVvNr600xsZQiwY",
-        "ciphertext": "uhI+RwftoY++yYSdqabWPkO0upsPkBzmaqJi"
+        "nonce": "AxlRwp9iLmBHwJhQ",
+        "ciphertext": "MdgqEZbsJ4aXcoYDZhquoh9f8KDkLPSFAsRp"
       },
       "email": {
-        "nonce": "vQn23Pea8H0zwTTi",
-        "ciphertext": "2dtE47iCUZnvV7z9MHYTRLuiIVZaaYVyn2g/osDXajQ="
+        "nonce": "DBH3fuGqsWA5vGdG",
+        "ciphertext": "TeccQuW2hdV0UdjPPipvxwl1S5CXxDGtOAQmJWc9/x8="
       },
       "title": null,
       "status": "active",
@@ -1114,21 +1198,23 @@
       "town": "Windham",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.7972999,
+      "longitude": -70.404497
     },
     {
       "first_name": "Jeremy",
       "last_name": {
-        "nonce": "wnrNAqRSwv7HsddW",
-        "ciphertext": "hzL1uDs65L4XW1DlzNM5jTT4/0fR"
+        "nonce": "eEqqRznWIlyHNp8D",
+        "ciphertext": "ep3CSYcbDjJlHEAHeSDIp/EmGQxG"
       },
       "volunteer": {
-        "nonce": "v7V8dRxHMC5Nxd1p",
-        "ciphertext": "QiJIf8fYkdYnniyHM04q2Huf3N8Rt7luZWyu2g=="
+        "nonce": "r7ip1+yCs8296bwk",
+        "ciphertext": "G0AxjgqI0hlca0O57TThVdJboAo3+5xZLJyciw=="
       },
       "email": {
-        "nonce": "d/j4w1aVxA3r2CDU",
-        "ciphertext": "+5pzsv6h1kxwhWf2G60o48ltZLeyLhOEgrc5WnYP+tEdMw=="
+        "nonce": "9fLZzqqKnsvu9giI",
+        "ciphertext": "PJAm4YKyLfl3sqpdV4vHLVfWKT28VYpbkERJYN8Sld8s9Q=="
       },
       "title": null,
       "status": "active",
@@ -1138,21 +1224,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Jessie",
       "last_name": {
-        "nonce": "mbuOOApFCuLz9G57",
-        "ciphertext": "qMu01QHh8tLzBvWCt0iNcHOZNU0+QM+t8g=="
+        "nonce": "0rAz3emdDJqQUKHA",
+        "ciphertext": "jBZuDUfU4zVBQhXsX/M5jx/e/3YFYJoUmw=="
       },
       "volunteer": {
-        "nonce": "dclWEEZgQT+xpS+v",
-        "ciphertext": "iAKzJADQETIrzDUhQ7QUdA7phgLhCX995B9VtQzQoRc="
+        "nonce": "yIkXKn6ScwFEFr4x",
+        "ciphertext": "yFBl0C644Ruc4h2+YAjkwrfd/1VEN9RpExBGYajSYRY="
       },
       "email": {
-        "nonce": "xWifGjTbYU5XbBiz",
-        "ciphertext": "SCZNHLe0tjFrCgGn7t9nieVf842ej195p0FHz/b64HyvX7tHOHxkfw=="
+        "nonce": "4YxrWcfPo7Vdl8dA",
+        "ciphertext": "5771aWmugN2Izmtqml0+JbRKm5UWrJuK1n86KsDa5GQ4OBSTX0E5tg=="
       },
       "title": "Teacher, North Haven Community School",
       "status": "active",
@@ -1162,48 +1250,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Joelle",
       "last_name": {
-        "nonce": "9SzohoP9z60y7wBm",
-        "ciphertext": "8P/yzOeb0xqKIT/WeBJsFbM8YFcaGw=="
+        "nonce": "UhDCEPYsQnEDREAB",
+        "ciphertext": "c6wQW/4bqD9Ko/tdwcse5vwM8g7DZg=="
       },
       "volunteer": {
-        "nonce": "XcGqEMOK9toy8Hwh",
-        "ciphertext": "g8+ZKCaLwIZpi3IjngIYdW9WnBFtqP58bCaasZ0="
+        "nonce": "DY/Cz4lqIftHmasD",
+        "ciphertext": "9Y4LSUdOI/jXbAv7M08x9Orm7IjnKU6+9jZLIjE="
       },
       "email": {
-        "nonce": "coIReApnerCeTTpp",
-        "ciphertext": "uFI0FVsz6iQDogWibvL8NFk4WIFdBssp2ntoWC9yl74="
+        "nonce": "xshmDgvVQ++PDQED",
+        "ciphertext": "p27UwyioPuDDFguhLPeaIpbviiKoQf5uNtV7+8MsBZQ="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "c6sxN6jQvB/2+n6Y",
-        "ciphertext": "cmRY8tap34qKbqpQpVkTi0dVqK9YDx8aRWdOQ9i+"
+        "nonce": "8VCHg9uFhIVdlIuO",
+        "ciphertext": "MtVQtgypWzFWiwntwyWxXvTCzTWxLr6aP9liLfXd"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "John",
       "last_name": {
-        "nonce": "wTEwpQKTcEsQOQPI",
-        "ciphertext": "GEGoFZjk9VmPGuqmaDq1hAwbQyNFoDJy"
+        "nonce": "ZMMmxfaaBr1B9eYe",
+        "ciphertext": "kp+NAgVg3orr2x3t4Jy8VFuSxMtg9DhG"
       },
       "volunteer": {
-        "nonce": "AN1kas8WxA3+c4ph",
-        "ciphertext": "P2VSed0vfF47H1Zosu3j510GMYgXNeGPxLkfbpI="
+        "nonce": "UxzT7SiWxvW2qV+R",
+        "ciphertext": "09p8QL6hZ+YfziS1v5ZXB4c9FbGJXB71E8Xb0p4="
       },
       "email": {
-        "nonce": "myoTSAv8aBGLfg4i",
-        "ciphertext": "HY66wLb2fUwr5DrAcOTkwDaa4px5TNvX99ppWVe0yH8Ja2bi1xc="
+        "nonce": "yYpgr3vdXzR1rvvV",
+        "ciphertext": "4H2hX0SBMkmr+P8mrN3R6Vb2+vCxcgXCSftFSNzZhEwgIX60V4M="
       },
       "title": null,
       "status": "active",
@@ -1213,21 +1305,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "John",
       "last_name": {
-        "nonce": "J46PHGsYwU3Ba9ZQ",
-        "ciphertext": "v/rYOkcae2733Gc4SuclvfbHLJ9QEVo="
+        "nonce": "U5fA0kqLQOEOodCn",
+        "ciphertext": "33boDJwB0nQx40NICJx9RJIMv3HwUpc="
       },
       "volunteer": {
-        "nonce": "z6XTPTQZIMltBY3P",
-        "ciphertext": "sBZIdINSg5bKUrDBFQChKuRVAFT372SgvcYKfQ=="
+        "nonce": "pJAYTe5K9c+ox9FK",
+        "ciphertext": "clIes9AtLkF8eFXf91fsMxPvSIh6s0w1FkUykQ=="
       },
       "email": {
-        "nonce": "5E2DhzVhAuXg91Yd",
-        "ciphertext": "LfHJoVKrmNoi1OkivE9o7c97wHgxYY4v2oXAgsqY9I0fRQlXyw3b1Pr0gjjKlXk="
+        "nonce": "4GoIjbwvGGpFWzWq",
+        "ciphertext": "sRly4lKuyV7TcaZm0aB9Kht/iXdIJYeo6dC19x6B9Q2USpd6qAqhh+br1CbBjxY="
       },
       "title": "Executive Director, North Haven Conservation Partners",
       "status": "active",
@@ -1237,21 +1331,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Jon",
       "last_name": {
-        "nonce": "JWE0xX6KP93rf7iC",
-        "ciphertext": "HC9+kq6MKZII76xelLKw2e9ssRNR"
+        "nonce": "RbZ9s85R9iarpwVg",
+        "ciphertext": "F9RmdQymEXqNdnn0ypAiyaOdSSRU"
       },
       "volunteer": {
-        "nonce": "Us5e6HK9m2g4HiFl",
-        "ciphertext": "wBJvV9CuqsAAd0Kgyhg7LdXh6MjYjhkiXw=="
+        "nonce": "MMGO7bly7qeWizUN",
+        "ciphertext": "9nO/BHXN/IAXYF7XrigT8UGolfYEPNl3IA=="
       },
       "email": {
-        "nonce": "gOzTIQKkxU3OTEah",
-        "ciphertext": "erIukv62oaGE4jQrA0YvC2cF4ytrz5od/JNOYLkrcz/kgNoM"
+        "nonce": "4pEcONMLDVR+Y1R6",
+        "ciphertext": "9bVOqPNMzBT+tdH9onexBVaSNwYVHfMFf1QQBCfz659JnkJc"
       },
       "title": "Stewardship Manager, Loon Echo Land Trust",
       "status": "active",
@@ -1261,21 +1357,23 @@
       "town": "Bridgton",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.0395148,
+      "longitude": -70.7328401
     },
     {
       "first_name": "Josh",
       "last_name": {
-        "nonce": "bszPuv72/dUAnc+Q",
-        "ciphertext": "2dTSG63cu5c2Dys6GYY7EoBZHo80gQ=="
+        "nonce": "8xGcYnECsmiFlXZX",
+        "ciphertext": "LxF6gg/xHs1P8o3sua+g4S6KBZR4TQ=="
       },
       "volunteer": {
-        "nonce": "vv5ZvOD3hfk1D6im",
-        "ciphertext": "qLTf99Pqj9FK5PdMthxA/k59ZNfuwFM1uBjR"
+        "nonce": "QU2FIiWoBADKV20C",
+        "ciphertext": "jV1m1li4lCybIERXl/BOa55xWdl0q+Eel+MX"
       },
       "email": {
-        "nonce": "ryF8s19X7JuqHkTP",
-        "ciphertext": "QLbj5ZzHcANoovSKZPdzd4kWkPy3TcHAkkZWq/GEA/sco5ODL+hh"
+        "nonce": "x4lUIiLi/FCQ9jyL",
+        "ciphertext": "W9OSA6QkhQe65cMQ+87VgcJ4xqYtW8PtqH7y0W7uvcA4LF6NjVEl"
       },
       "title": null,
       "status": "active",
@@ -1285,48 +1383,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Joshua",
       "last_name": {
-        "nonce": "7CepDTdFvX6pO3gU",
-        "ciphertext": "zuw2P3xRt8GzVcQ3UdID5p+hFOU45A=="
+        "nonce": "VzcL005WQAYmMaR+",
+        "ciphertext": "9q86WqzOWvmNJmKeO3oL+euK9Bs9vQ=="
       },
       "volunteer": {
-        "nonce": "UZQIv4y1ZXorV0sk",
-        "ciphertext": "A402CtdvNmYz4QTBXvfIGY9oFdVoKX2ckDgnAPQ="
+        "nonce": "zqPwHm8vW20G90su",
+        "ciphertext": "k/S+dVWfYFbdMoIuuspNYBqNbB+vJTC3eIW5PaM="
       },
       "email": {
-        "nonce": "EkHFDr4AqJ2B9x/W",
-        "ciphertext": "I1OSpw2L8O2ZWvucXQwgu6JX1m9MuYmch9p6PHwDdTzBzzcWC0U1"
+        "nonce": "2ilG6Yo+euDDHKMm",
+        "ciphertext": "zEEaGhPo5PM0NIe0dYX+D6UYqoh+1r2VwPrgU0khThlrvtQ9KY9d"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "uolnArya6HubSTpP",
-        "ciphertext": "0kuGhl77r/4QGS409Kk2qZWkpwErpx9CivE/gYgm"
+        "nonce": "B9E0YiZcYPYoU76U",
+        "ciphertext": "YggYXVH0QeWXM1BnDCQGaeXgIIjcleujQIt8BZzw"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "St. George",
       "hub": "Warren",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9092497,
+      "longitude": -69.2333797
     },
     {
       "first_name": "Kat",
       "last_name": {
-        "nonce": "LVZHU/3KD+5Xf+c4",
-        "ciphertext": "m3R9kbJUJIScyTEgIneC6k9TrTPciDDo"
+        "nonce": "qCaGVLnEu1VsG+MZ",
+        "ciphertext": "ry+awTRBfPDdSMEVkWfTOxVdRvZOp46b"
       },
       "volunteer": {
-        "nonce": "PnunHY3rL5aoxyVf",
-        "ciphertext": "zO57r/kDHGIdatDJyKop/FRQ2I8Br1LIaypuWA=="
+        "nonce": "9PfPPuUu0uP8l7Da",
+        "ciphertext": "9qRJkSPvzpBPZhWRHZkwGeTsGTu45ruZX59uWQ=="
       },
       "email": {
-        "nonce": "mqgrZ7AHQ+EXYrLZ",
-        "ciphertext": "9ivkYWjRgdPfyQ5WO/dTQ9bl/oykqSFrVODXJ6mhnnVZ"
+        "nonce": "1LriE6L8f+n1bpFj",
+        "ciphertext": "AarMuOLfZW5hd04sLjaMqYVlsHpZ0JDT7kDxwMMHq2R3"
       },
       "title": null,
       "status": "inactive",
@@ -1336,21 +1438,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Kathy",
       "last_name": {
-        "nonce": "EeTfQmE032/KVoZm",
-        "ciphertext": "G4RcJcXsiKeTHob4v9kBDdvTkVUP"
+        "nonce": "mmZGQsnQLSFi16Vp",
+        "ciphertext": "GhRx6hP7D89NY/SVDuxoFf9ef5Km"
       },
       "volunteer": {
-        "nonce": "VQlKs1HzjDSxhZLD",
-        "ciphertext": "P7GsbEgV2nKCOIH3X5YY3bdVh4qxBCtA7SZi"
+        "nonce": "SeAhP2VDmqYCVP+w",
+        "ciphertext": "7istTJGLGyB+lRkrKaOB9DRn2MXIuRgF5Ax/"
       },
       "email": {
-        "nonce": "/Zz9Wi5otMRmjc8A",
-        "ciphertext": "3N5++Nfx2nWE1vS6ZvfYcqDKFLFBuWiFWZzIvCvSnNH80p1RFNZUwRA="
+        "nonce": "046xFclhFdvXUYYr",
+        "ciphertext": "Kh1+qVnP95wyWjJKu8O6bbvaniU5MY348EH7Tcdim7ur1V4cL+kBANw="
       },
       "title": null,
       "status": "active",
@@ -1360,132 +1464,142 @@
       "town": "Bridgton",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.0395148,
+      "longitude": -70.7328401
     },
     {
       "first_name": "Kenster",
       "last_name": {
-        "nonce": "NE7qId9o/bGCSTzB",
-        "ciphertext": "OFop+xOeK+rfBnQP60MdfXHp1fUucIwwZtw="
+        "nonce": "E2t3AAe6D4zHk3hT",
+        "ciphertext": "ocmtn4fS+9so50MAizKwaHKobO7fP7U9VqQ="
       },
       "volunteer": {
-        "nonce": "SG32tIM4OMN1UP7g",
-        "ciphertext": "UoddCd+A3p/sMMKZ3HrV6JMVVQz5DVTETpOBReiwA9ZV0Q=="
+        "nonce": "JxcWauCY/JJ747dW",
+        "ciphertext": "ZokF/3XZOzCSEI1WuatLrBt/YNNtFj0hU8zU1f1il/xIcw=="
       },
       "email": {
-        "nonce": "VcM/MtXPsTn0ORpI",
-        "ciphertext": "uoA7FVL9g5h0tzEDygVTnavtPDllCW64bGgZ/QKsn427bpwOmNEQPg=="
+        "nonce": "RmM9AlJWMndk3Noe",
+        "ciphertext": "4PLLDt4MwJBBq2w6JrjIkUWKwQ52ZXs8FuVrieimouWkC4/dn4QtrQ=="
       },
       "title": "Computer Programmer, Retired",
       "status": "inactive",
       "cell_phone": {
-        "nonce": "JWITE+99uRxxHlp6",
-        "ciphertext": "ze96HIntSMdT+BGlrsdNvhweE51PxYMmKZSTTR9D"
+        "nonce": "dNqWR4jdUs97F9g+",
+        "ciphertext": "bbOTQ5vJZgoC+pEFmrNmJtZZC8ENkCRxshNQr2FQ"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "State College",
       "hub": "Manchester NH",
       "state": "PA",
-      "state_name": "Pennsylvania"
+      "state_name": "Pennsylvania",
+      "latitude": 40.787714,
+      "longitude": -77.829347
     },
     {
       "first_name": "Kim",
       "last_name": {
-        "nonce": "NTY8iM2kXDf39N4O",
-        "ciphertext": "hMx49qn2fqZsXLMsP+aPScrzLPJlDg=="
+        "nonce": "F50RpBBfO8Z8JkMG",
+        "ciphertext": "fWFEs9XEJvxWmDT8rzI8TByvjgzgaQ=="
       },
       "volunteer": {
-        "nonce": "e8UQwhnsy80B9Vqs",
-        "ciphertext": "bvVKLxFgZOwTLMig1m/95Vt8V4LzG40DaW0="
+        "nonce": "DjOJwRR+LpSrCHaW",
+        "ciphertext": "SHYMsXB5S7vxmwtAQiI2958WxB3eHpbyR1U="
       },
       "email": {
-        "nonce": "4SGjQ/jB9zAciDV5",
-        "ciphertext": "iTQkiA7zY2wCDmvpypHamcmfeaTDS3/Qcnoc2fblWq1OQt9o/7xNayDK"
+        "nonce": "0DFCYwqWEYaqNBc/",
+        "ciphertext": "btz/D11nIINYNlWKq8+Hbl2ixfzc6peWnwbDOPVfUVt3E2u/E/eZOpo9"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "MDOaj5uJtjxhlkRM",
-        "ciphertext": "fbrPuKtok+aeY2pYoQReL7PiLCRPIRfGlrZ1QlZf"
+        "nonce": "df1F7et/TijPgoxW",
+        "ciphertext": "cgJsQvZ4Ut3+56ACuaIX27Q9DAkWHEs28+yfCULG"
       },
       "work_phone": null,
       "home_phone": {
-        "nonce": "nA5DOsTNENG/BrjY",
-        "ciphertext": "Ls96qqokS5FbQ4BGSfouOmgbTO87/1/a9xa7x9wV"
+        "nonce": "QrPjwxsgevzCzDpG",
+        "ciphertext": "7rQTrWAIgDTS5E/yr1oUe4j2DhwTZkxArTKTn/4g"
       },
       "town": "Sebago",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.8942405,
+      "longitude": -70.6689484
     },
     {
       "first_name": "K. Lea",
       "last_name": {
-        "nonce": "yNo831Gkhc5/UTFt",
-        "ciphertext": "x0y8YOgS5SdSFzYYNxVlptt8AzrkAQ=="
+        "nonce": "XmlKLK96/vQjkNDF",
+        "ciphertext": "cgAoTaq8Bnln3cs7DOV9zLgaZhvkBg=="
       },
       "volunteer": {
-        "nonce": "SDktzWnmgo1ENqpT",
-        "ciphertext": "70oYoDAJj7gwTEPyD9EW8kX34LGwuIhs4n4vAJc="
+        "nonce": "3zbkSQvlJh/eanGz",
+        "ciphertext": "y7DgAKx3iBdoVZrqEQjGQqzYGxBaCKLqDfY1+ME="
       },
       "email": {
-        "nonce": "9uApRs8Qc3JlTkwk",
-        "ciphertext": "ZiJ1X5CgQqa1C3/MYjbuLZmyfU8kQ/CbC4R8pPUWRHavZ3UrLk8="
+        "nonce": "vgjQfj5Ifkrefeuz",
+        "ciphertext": "gdZ8zwlxmRIsPWaRr99UgzqWFGonY0ytx+2cToaiq67VB1n4SCI="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "oYMbBfKZ5sG21OmJ",
-        "ciphertext": "Lb2UMmJ3SwkA6lHA+U+w30qnnQu7+u/BtnkyzLXb"
+        "nonce": "uEPiXcu1FJtTPd3P",
+        "ciphertext": "68jPrafp+t+/Lm+BcYCKfVV0JEyxD50HbY4b3++u"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Ogunquit",
       "hub": "Sanford",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.255642,
+      "longitude": -70.6103314
     },
     {
       "first_name": "Larry",
       "last_name": {
-        "nonce": "uAOD9ENumxdtHfL7",
-        "ciphertext": "mBQOcSwTQPe8PnX6UN4y1Nq2xTR4dw=="
+        "nonce": "bfLU7YpuTKWpAeYY",
+        "ciphertext": "sUFlDkQlj5D6QrY5seiCpnyxvE87Gw=="
       },
       "volunteer": {
-        "nonce": "7gOysHSq6o+KPm4A",
-        "ciphertext": "wdFfRX4dupSSErbflwvPt3IgNkKfC28HDc1JuA=="
+        "nonce": "lpXrno6fEaKM+x1G",
+        "ciphertext": "eB4mb6L88CeIkJ2BB7cySvP3TSS7/jrnvqlglA=="
       },
       "email": {
-        "nonce": "tslLgkBmQ0xbv6HR",
-        "ciphertext": "I25m9qi8mhsc+nLU1IetSfGH6X/GfthvJFN4zNuO5lyZyPvsfRs7UA=="
+        "nonce": "CF5q6WxmXhGczCA5",
+        "ciphertext": "g8CAHQhm69agolNud4Hl4AwO74J1/LQG9/X0weUrG8Qu9P0NmpDCUQ=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "NPLfeqvb/FeWXiIs",
-        "ciphertext": "soFHqjzEu4wnAi9mjk7an5eOXeXiBr7MgCU/n67J"
+        "nonce": "3nB+delxVLm7uSwN",
+        "ciphertext": "xnStLR13nYVocF2GGv5vLhWF5qhxASYubZWE6arF"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "West Bath",
       "hub": "Freeport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.8750808,
+      "longitude": -69.859214
     },
     {
       "first_name": "Linda",
       "last_name": {
-        "nonce": "662xuJHfvHEJUKuf",
-        "ciphertext": "EOJhV8WTebpljBC2dThCHUbJnv3c"
+        "nonce": "Kz4Vpm67pwg69drj",
+        "ciphertext": "lcZYVnlo901gf08k4Lz5CNt/GscC"
       },
       "volunteer": {
-        "nonce": "VsCzGOoyw8Gh/LW2",
-        "ciphertext": "8nMfzqyM3/rKawuuAiYvrDcKm3hpBa8/97aX"
+        "nonce": "OOSm90IJjxPwJR7N",
+        "ciphertext": "1TsoBAFQLwOd6Rh7l53aTMyW4wlmtTFUVOHi"
       },
       "email": {
-        "nonce": "0R6HFn48RUu26yg3",
-        "ciphertext": "3fwoAz+PTENdZCrDG9LoTv43LDjAu1LMUg5FVVx93rL3lEg3q3U="
+        "nonce": "aBhvF88G8KgJkFSL",
+        "ciphertext": "SvpntAS7d/6jAAvv/3t+aakpKW8af0dkI1Wjz8c5d9Nqob+gHO0="
       },
       "title": "Brewer City Planner",
       "status": "active",
@@ -1495,78 +1609,84 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Lorrie",
       "last_name": {
-        "nonce": "v/enWdnJoCqapUOB",
-        "ciphertext": "pCoSfZxh1U56ujvl2tC8APzA/a0qtqLR9Q8="
+        "nonce": "IH1WWU1hV7W/BVrE",
+        "ciphertext": "IF9re3KOPDwn9zkJoBI+H3mmnFSvXjCUfhU="
       },
       "volunteer": {
-        "nonce": "RR6KVlQ60QpfESmC",
-        "ciphertext": "MUY0Q8rH3ev+99lCVrzl5yhfRRxgnIxPctLZAK9etLv/"
+        "nonce": "F6JD/tcD1QvoDjbT",
+        "ciphertext": "oD8yy55cMAZGM+V8bkg9mkVqgFq8hyq2b1uhmBZ+Ao7e"
       },
       "email": {
-        "nonce": "IpN+DjTzdr1sTshZ",
-        "ciphertext": "8RcXyKweeIAXqjTblWTXBvsPM6Dm/GSse4HhcGuiZgwTUuxRNqIfi0fWgEDw"
+        "nonce": "3zH6BTweuVxVkN/u",
+        "ciphertext": "Z4hJLnAPPiWw6Ls/auekNhX1beCLsKmmYdkHoVkAkKKi3YoS5Bf2+ZyVxwib"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "f5p+qZNXKq4MiG2W",
-        "ciphertext": "MR3vFe4ED0dzrmbfJvzlyVhGUPh22kK3yWCwYFu7"
+        "nonce": "fyAhfnhJ43MI8QQK",
+        "ciphertext": "yebdB9qs/UI1JsbLHD2UD8nQjsYUx4Fyilzwj+kR"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Yarmouth",
       "hub": "Freeport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.7875804,
+      "longitude": -70.1600491
     },
     {
       "first_name": "Maggie",
       "last_name": {
-        "nonce": "C5bIqjq2XnBLRQsN",
-        "ciphertext": "/NnbikJyAFtGS4uVYaeipHuWBv4="
+        "nonce": "vMIIZ9MzfgoMegg6",
+        "ciphertext": "nG4Qe2FkWxLp7ssvzqWRzFSDKB0="
       },
       "volunteer": {
-        "nonce": "Wp9XQU5j6KQxwF3+",
-        "ciphertext": "pJ7HmnxhyXReZ+sG2UaMeryOgF73QR1jGC4V"
+        "nonce": "oPlCCvcUbXzHABgy",
+        "ciphertext": "YEaghJoWGudu/Qs0cXHvw3itajoO1X2aahOd"
       },
       "email": {
-        "nonce": "iowSFlW6qv394cyy",
-        "ciphertext": "5Cs3OsuiXaM7Bjif+FmpcsGAartSppjNucrMOnsSkoAmQjM="
+        "nonce": "wOPuIxVbhkIkvBGf",
+        "ciphertext": "WxqA/8y/sg1uo3HkmYWUAwgwweUb2TsFkqKebw2cnoq8JL0="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "5pR1k4XFhwB3TgWD",
-        "ciphertext": "vikWTnzGmGTFmlhHJyMRutW8CZ3tQXROYnx07vF5"
+        "nonce": "UPWJaHGlmHweKm2H",
+        "ciphertext": "g/wN+wau9cjuAnH4w32ayp+WPgles2jxH+3w1fOC"
       },
       "work_phone": {
-        "nonce": "gxUxnG0g9MwT8NCz",
-        "ciphertext": "nLIRILOGD7uQBM7tnyU/At8VcUL1CtrcpUhC9ZVS"
+        "nonce": "tcS9vYTTYKCXBfBI",
+        "ciphertext": "fTvQidv0Hy2JEGX03ZForXWjP01e7dn8YCyMuBXn"
       },
       "home_phone": null,
       "town": "Bridgton",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.0395148,
+      "longitude": -70.7328401
     },
     {
       "first_name": "Malcolm",
       "last_name": {
-        "nonce": "qsRsHMKdiZ1mwiPp",
-        "ciphertext": "loP0sKmcB2U6mY8RAWDMui0WCWdhaEx2YNo="
+        "nonce": "E9e9XP+a0+i7MrCw",
+        "ciphertext": "e62rsdEkuk4WAlYSfXBZXzDIVEKfZvYfKtg="
       },
       "volunteer": {
-        "nonce": "Kvha3BRa2KvC6whF",
-        "ciphertext": "3Tr1sVFzFZix7kJ6BY6Q1a4B8Q2Eqh5lS6k4MTqkZZht5Q=="
+        "nonce": "UVedEJpIaNNk9uSE",
+        "ciphertext": "LgI4uYGmTjhZPjc6E7rYLVPkroizcmoC4K9tx7/eyRr2Ig=="
       },
       "email": {
-        "nonce": "Rd1cGaycIwo9Z4nI",
-        "ciphertext": "vV+I+jNgTei9F9SNG4hBtvIVzHTHGU0G0GEpS3cQerxal3qIO++C5QX2"
+        "nonce": "haq6Rvd2Uva/krh8",
+        "ciphertext": "YPLAcBsR//oaqfKgbP2FiqlaHuxZhJaHHbp7gTmlnNFNbVg7/4r6RUXd"
       },
       "title": "Forester",
       "status": "active",
@@ -1576,132 +1696,142 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Mari",
       "last_name": {
-        "nonce": "Y+3jE9WPzSUIww4c",
-        "ciphertext": "BPFDjhC/aq84lFfnG/Xm0bc7sejFerU="
+        "nonce": "eI7FbjUeVJ6yHOz2",
+        "ciphertext": "S9b5vg3GK6gViwftihO5LRyoSRLw7vc="
       },
       "volunteer": {
-        "nonce": "Ev8JDPbrAEyGv7v+",
-        "ciphertext": "Inq3ngCSnKthTmfR4+mxx0VNB6B1IgD8kq964Q=="
+        "nonce": "X9LK5/WnRhbCQymb",
+        "ciphertext": "DepgqCy9BdNv8pNPcxbhijIKR/X2tsCo0gVuhw=="
       },
       "email": {
-        "nonce": "39pPz86LEVuoDlrs",
-        "ciphertext": "n+VrpKhAGYqrc0JbCUKTUyBWlhE2CCU6gGEFQa3JVjPFGvuGHg=="
+        "nonce": "r7/iWtm1UzifAQNQ",
+        "ciphertext": "B/YJMeL48scmKKkTdC3Zpm34tNMSTB7totr9jNBNq4jCCtgbKw=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "7VwJ/7c2A3S13P7z",
-        "ciphertext": "ZH8wto5aj9q752VATp45Dsk2t7r6xyrDrkOigNTo"
+        "nonce": "PtJXqh3C96JlDwsN",
+        "ciphertext": "5uY8UM8gldKCGsUIOaQj/gKgV6hTHHN82CLPlPHw"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Belfast",
       "hub": "Searsport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.4266347,
+      "longitude": -69.027501
     },
     {
       "first_name": "Marji",
       "last_name": {
-        "nonce": "eDlbHLJYMOJIO1h8",
-        "ciphertext": "7SnmXcoR2xqEIRegEy/nG6WO5P8kK44="
+        "nonce": "XWlz4WjQjn1VnpKC",
+        "ciphertext": "j9A/+9GegQL8F1J4a2vCRzLUzWSv60w="
       },
       "volunteer": {
-        "nonce": "32Ujv4nFojsMgexo",
-        "ciphertext": "a5PlDvSDYBbq0EJRjou2o8B/OvoFQa1oJ5SbeKY="
+        "nonce": "g+3xc/98d47/Ycjk",
+        "ciphertext": "BOUT4b+ZazCQYhyE1Wbz5+kqx/vU/NTYxkFdsFI="
       },
       "email": {
-        "nonce": "BNRUKIqd48rmW/yV",
-        "ciphertext": "xpbTSEWJed2n8pAKyeSbSu/WDRJXjhq1fj8TXDvCe3zdDDNNJr1Ssgw="
+        "nonce": "NeE+ZoFFFW5TOp7I",
+        "ciphertext": "rz0zVjPC8qfV2x6859QnYFk76tMuRc2QEifeVwLpLu20jdb+lJhPy5w="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "QG8C1XIo4KTPWxCJ",
-        "ciphertext": "Fi4bK1mpHZuzTJESd6MCL6NVlEaPphoZ8IvbwEX6"
+        "nonce": "lWF0AmHP5K5Nr9b3",
+        "ciphertext": "zgeSKNGJI4jiIOzaOH9mx8OiroUKLzecdNdiot0k"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Naples",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9725722,
+      "longitude": -70.6111704
     },
     {
       "first_name": "Mark",
       "last_name": {
-        "nonce": "aka4K4REosG/qFVO",
-        "ciphertext": "RBTA/phIjMo5Qa5sw6FfFDyXtA5Ltwt0I1Y="
+        "nonce": "wytRxJKH6xBLNxmL",
+        "ciphertext": "OO2myPMmJGSdrUjYiAPt9ZcBnfDPb7wNQ9s="
       },
       "volunteer": {
-        "nonce": "yS0dlwQgnrPcDvpg",
-        "ciphertext": "uaMiygGWWaLE+ZxVbUr3/9uRp4PJeLF4fMhN8swn5A=="
+        "nonce": "OQsnh0f/f9lTksUz",
+        "ciphertext": "30er6FHXXYBDAKYCMlhGTl7XEq4qVCCshzOgLQyZAg=="
       },
       "email": {
-        "nonce": "ifyxcTuM/O2vaZsd",
-        "ciphertext": "SxshDSO9hnA+WWeKMRxeVAdrvFdWzakvWheXlT+YOMtfTJ9XsEd8/rUn"
+        "nonce": "VPhvUs6mloihXLKG",
+        "ciphertext": "fRjELTNX3aBTd29R7h+5STqxoMao2omdfNBdO3PP5f/9oDsd8ympN6Nb"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "BFOpIoApwQuZpQP0",
-        "ciphertext": "aeMEMfPDd0cCExQbE8lCsVGsfi1RUKMMx9V5120g"
+        "nonce": "tvEKURfCYOuHrcM8",
+        "ciphertext": "kZqwxYQAG4ZtJF48VJRtaX8jRklufI6/hfQ7JUub"
       },
       "work_phone": null,
       "home_phone": {
-        "nonce": "hkvHl/rXF/u35JAW",
-        "ciphertext": "v+CaZbQAKPlndss4PsYx8CixNK22c5K3ZJSqyHVu"
+        "nonce": "vNH9aeT+L0aqyYlv",
+        "ciphertext": "He0swLNF2qlcxPWk7NCpLUOqrZj1/jQgWc5vGCsU"
       },
       "town": "Hampden",
       "hub": "Orono",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.725627,
+      "longitude": -68.8900384
     },
     {
       "first_name": "Martha",
       "last_name": {
-        "nonce": "f6FNafM0z52tiDwo",
-        "ciphertext": "/9TINMOCGiCuRv1K+qHg7vpL+HoV7w=="
+        "nonce": "GIP11Em38QqArPvg",
+        "ciphertext": "70DMPUsNSmPAeq1MqoxgIhrNUYjjHg=="
       },
       "volunteer": {
-        "nonce": "EjRb/pWhfxeXBi58",
-        "ciphertext": "oBr1qBHANDusJjuqM9y6ENiiJP1XbtbxiqbCyxo="
+        "nonce": "erFGoKdjmoCK9lHW",
+        "ciphertext": "VXWCDdJm2kNlSlDfkWRZ5qU8WDbGDS+V+WQs4YU="
       },
       "email": {
-        "nonce": "Q3nfz6R5HB+1PBcG",
-        "ciphertext": "frEXIU9du1wfHYMPtDJ3w9VL8dqjnxSHjALhrKf/TetB9VVzDDZU"
+        "nonce": "eyoQDv0qBBorvI0p",
+        "ciphertext": "ZJPa14XL+ubL97OP22nIG65dlaslIxQVq+O+dBJQuixzdzPLfR+D"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "6eyn0UU4Dx1xyp17",
-        "ciphertext": "ZP1vpVQ3VMlfskBEBw4tepnbRWKucbKwjlLE6KfV"
+        "nonce": "gLembtwZAjPq9GgU",
+        "ciphertext": "EkdBKDp5HJkOd++FE9DyVNl4V1/A9qI4AmMFo702"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Mary",
       "last_name": {
-        "nonce": "LtBJbC9fyF1jfGR3",
-        "ciphertext": "/wffvdllY/lrfWutZfcSalCU1GgC/zRSbqo="
+        "nonce": "1SAI7hJUxmNuu9ft",
+        "ciphertext": "AIpgBXBov0XfWy1SaatsoYrik7ISoe1s7Z8="
       },
       "volunteer": {
-        "nonce": "X1NtMaKxQstBkPUC",
-        "ciphertext": "jE5eRiiL2z12wk07ppOz9MvWvmnZ668m0ZhBfUpt0w=="
+        "nonce": "ElFAu6rHxzzhMeZW",
+        "ciphertext": "9pdHCcLUdy56PSt6O5oxK7vgvE1VI7a3lTcwwYnnMg=="
       },
       "email": {
-        "nonce": "XGS8EwBPwFnZN1D+",
-        "ciphertext": "3hyNqNiWKr3BzZgvnHA8Ndii8KrBQQY4SnM6yr0KynCB2Ks/FJz9yM3E"
+        "nonce": "wO3pJcLHl8wQ6hHv",
+        "ciphertext": "uI6l2kmoXYw2N7E/U02/vnfbPxZqTuNqKsWCTzPvz53zL/virXiABDoz"
       },
       "title": "Ellsworth Tree Commission",
       "status": "active",
@@ -1711,21 +1841,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Mary",
       "last_name": {
-        "nonce": "63jEd0/RAP/Qxr9s",
-        "ciphertext": "DGL0TJ9pA6uDHyjpFkgymcMoI7ovCoh2nAriL6QJmw=="
+        "nonce": "3JbTJUrdF5RFIjjM",
+        "ciphertext": "Nn3W7qaQ/V28Jf0rC4mdUUXExXXipJkpNo2wYz0Gog=="
       },
       "volunteer": {
-        "nonce": "1vskxyC2FI6AkrKG",
-        "ciphertext": "vy7lyHQ7i3rdtMYRSTYU1W4QLqs1oCUnsRl10E1gH55sOZuE"
+        "nonce": "74CbDUJsin2sypR4",
+        "ciphertext": "OR7hC8H+i1IShgRciGGVH4lPI07L81ShVt2ZOcC660U/4YtV"
       },
       "email": {
-        "nonce": "xFklW37k7ktwnXxH",
-        "ciphertext": "xmPhxI/andY1RL2ljzR7vcXA1YeiwojRqWG5FMBH/UAw"
+        "nonce": "RfS2JHEcbaanKI97",
+        "ciphertext": "0Y4OU7tKX5Dkfk6lCZtQOTTQZiAjtWnJ21Ugh9qINd1f"
       },
       "title": null,
       "status": "active",
@@ -1735,21 +1867,23 @@
       "town": "Litchfield",
       "hub": "Winthrop",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.1578509,
+      "longitude": -69.9394941
     },
     {
       "first_name": "Meg",
       "last_name": {
-        "nonce": "6PH6MI/wnUa/cvtL",
-        "ciphertext": "c/OvInRJI+T3eCEMejiKjXDMSdgHYco="
+        "nonce": "cPxdpxOOoWInoDMU",
+        "ciphertext": "wmQGJEFHNm8t/SUdk9sv28CgtSazfe8="
       },
       "volunteer": {
-        "nonce": "Yp1cw+hkk/nr/r0X",
-        "ciphertext": "4v1TgLIwpdAtIpiq9OLJfklFXiy7oI71RScN"
+        "nonce": "s/z80A3L/99vRAYY",
+        "ciphertext": "gn5Cj7wTCedYpJ0/VsW+cTut9tS34dVDSNom"
       },
       "email": {
-        "nonce": "MQ47zPTOI2AOebU0",
-        "ciphertext": "/IpvbutAaaQJgS6QE2KT3Guk6VkS/OwiM/AyXmw3h2HIb4pO4g=="
+        "nonce": "5JGSzJd50rKLSN1J",
+        "ciphertext": "pr4iJhCX4WJ7B7yoegX/2en/Rt+Rd8tFc9YDk/HPZnPY8+mKrg=="
       },
       "title": null,
       "status": "active",
@@ -1759,48 +1893,52 @@
       "town": "Bridgton",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.0395148,
+      "longitude": -70.7328401
     },
     {
       "first_name": "Megan",
       "last_name": {
-        "nonce": "YvNMpE2T7kA5goew",
-        "ciphertext": "sy5ST8xN31rpej2RBVXT4la0/IM="
+        "nonce": "r15ta1rDPZ5qWqB/",
+        "ciphertext": "TflWgsUkIZvgl1plhh5KmdJO0p4="
       },
       "volunteer": {
-        "nonce": "GNH3xqNSguZ7heH2",
-        "ciphertext": "DB8D2dxyXLU3j4G9GifSXiXWO5cq1H4fAQ8="
+        "nonce": "Xm1HhxyDDVjfYsaj",
+        "ciphertext": "/h8XMpSN1z/Wl8ZhtBHTA7cTWmWT3Dejfqw="
       },
       "email": {
-        "nonce": "BCVEk1K3/ZkLFNog",
-        "ciphertext": "X8BtqJzLPa+UPy0ujb2bKABqz14/hbnVp04PwKp62A=="
+        "nonce": "m0/rXSHhTqh8oKNF",
+        "ciphertext": "7Z/DnIHI3C/Y/sqKqvR3f1DZqJa0ixWH2LPa9am8qA=="
       },
       "title": "Tree Warden",
       "status": "active",
       "cell_phone": {
-        "nonce": "LtwieWBl1bXtuJ6N",
-        "ciphertext": "kN8RynKkWjGvLOY/j+Kr1TTOFl7gN8Lf4TL+4Rii"
+        "nonce": "D3B1XKY+Y56I4XVs",
+        "ciphertext": "7/IlWySo1pklefBU9dukyU8dSNK35rlxupj70M9d"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Melissa",
       "last_name": {
-        "nonce": "cULUJtm9vGb+L709",
-        "ciphertext": "K+71NJMY/eP07Xt2Y+CVFQFDpClgi1tglw=="
+        "nonce": "EKRqlNJiJm3vi3XD",
+        "ciphertext": "kjfIdMG1IfrtY78w7D40E93aoDbIQnZM3w=="
       },
       "volunteer": {
-        "nonce": "gTm2HVQp3ZD4SB4t",
-        "ciphertext": "QFQGHJEs9iiEcpYvfCwD1ngjn0HDXQxK/Px0GKkFNUnm"
+        "nonce": "eL+P+J1XbT02gRap",
+        "ciphertext": "ToF3yGFXIirTIDTCOqjl0euvdHmEjWf2MqFnVuPPoDMg"
       },
       "email": {
-        "nonce": "r6tfRp2bp6976h55",
-        "ciphertext": "sXOrbFpyg8O/Wpfm+lSvB1NaBTRVKY8HPyvD3vh8+8PT7Szy5yIWbfU/OA=="
+        "nonce": "rdYzRXtkFWI9gqoH",
+        "ciphertext": "WYR8+RmKIWEGUVVgX5oD9ykksnldaamr6ovQSuzrnOltAZ1GX5TGVsIDGQ=="
       },
       "title": "Environmental Educator",
       "status": "active",
@@ -1810,48 +1948,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Melody",
       "last_name": {
-        "nonce": "8ra8l78vnkMOzwbV",
-        "ciphertext": "kuYFO+sDEO3KWGjXLSMd0H65LdSRYw=="
+        "nonce": "8wj+bLvlbT38nRKW",
+        "ciphertext": "nfMuFf4Pgw3d7s93QGjqZEc9Owpyrw=="
       },
       "volunteer": {
-        "nonce": "MW+O0CoPSjuQayNP",
-        "ciphertext": "T7qEx3c+Kip5v5fAdzQnIOFKKf/IKDQ+6x1YqNI="
+        "nonce": "tBQQn0qMeZQGSOTp",
+        "ciphertext": "QTT/mDXfS5mrHBpmherx5DoYQqQM0nG1dZG7FnQ="
       },
       "email": {
-        "nonce": "mt7E05hn/+Ly9YUr",
-        "ciphertext": "CWDtdjbmMIEXYFa5oEa/JFG4kUBy/8E+VFhVUU2EM3dmNnVSwUc="
+        "nonce": "YqKPJ4gyoIX8YplQ",
+        "ciphertext": "Q/h62pF87/+ZUnjsLHlTqKyMtMmJ23XKghA7XRCfgFvGYex2bEk="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "np8Nm/ZOFpjlEBWI",
-        "ciphertext": "RSxYT2XQoplFeUVbQdQrdgaSxlrYqND2vIrV6mqnfVqx65c="
+        "nonce": "pqFIa0N4IE7WWvaA",
+        "ciphertext": "L7Q9uNshU3Ml1nRotWLk+Rvcan0qKigCCc3aSOyPFU4YC+I="
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Michael",
       "last_name": {
-        "nonce": "//6X94iqn+/Y/dLW",
-        "ciphertext": "gb+i0lJj5lZf+8EMBqR4JUYAZbYYtSCTnKAc"
+        "nonce": "iggkNbnbjXFofx/8",
+        "ciphertext": "FAPGpYYjvm8qu6iUiUIasQUeXXqhUVCbKxVk"
       },
       "volunteer": {
-        "nonce": "93UxSD1yXizD2q8Z",
-        "ciphertext": "yNgOGvia40FcsFkqoNZQ4tWJ3EazAerzB5STGWQWgedFryU="
+        "nonce": "ZubmU7zJ0kdv+/nq",
+        "ciphertext": "SS3gfxws3a5bGRw3LP0muP/Ka+gURJYCL725zxH3Ewa4FVc="
       },
       "email": {
-        "nonce": "CqpjC8fsVlfNNkO7",
-        "ciphertext": "Axgyo7KC2OUdk/YXMGe+E5Iq3gDjTkuotw0LtIMZJDQkzobUtHyW"
+        "nonce": "RmVuM9ot09cnhqoH",
+        "ciphertext": "+DyzuSrCMlmfT26b9My3ewxN9wiz1eCz4LeIlgskNlET5TkIMeER"
       },
       "title": null,
       "status": "active",
@@ -1861,21 +2003,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Morgin",
       "last_name": {
-        "nonce": "s5xrcgtD441TcHmm",
-        "ciphertext": "fJPI3qi3nynLvUYTR7vod7ZLSwy8rw=="
+        "nonce": "8y/b0A05Yio9+EvR",
+        "ciphertext": "dXJt1FwXoKZcEFHfKNyI64AL4h3jvw=="
       },
       "volunteer": {
-        "nonce": "pdOs37c8uMDZGseQ",
-        "ciphertext": "ypTOpdKGt0xfLNtlDaglfiKQwNRE9y+9H0dX1MU="
+        "nonce": "hrkPnl8rPKPnn76G",
+        "ciphertext": "Uyh0f0MGq9zUxPbTKtR4y9nN4Bx79CiWu5AyTzc="
       },
       "email": {
-        "nonce": "yyImOB7kOs5H0lz9",
-        "ciphertext": "nWJ9CCvZCi1ogkf5uIHgyrY+5S8gTVxhVGVuSsno6DcpkIjjqo9yM0k+2hHDswfULMQukM2RiA=="
+        "nonce": "+zhBJhZZYRU0pBDV",
+        "ciphertext": "9q4vNMgBosYLlfk3NnohsTRGwRmTYLitxz3dITSdfEpRp/9FZdQ7es2dqiBjivpMTWF3h1oqcA=="
       },
       "title": "Summer Camp Director",
       "status": "active",
@@ -1885,21 +2029,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Nathaniel",
       "last_name": {
-        "nonce": "Q7BvrfkajFGbAUyJ",
-        "ciphertext": "/o4jjYuMzCvk47B2qGC0Gw1/VA=="
+        "nonce": "rkxfIPPPBtEo2JFq",
+        "ciphertext": "eJ8IYowv2xMZIIooOxI5I/TbWg=="
       },
       "volunteer": {
-        "nonce": "+CJO1ggCQmoKrUvj",
-        "ciphertext": "5fQ2YXKRndnx3TNh8S/cXUj0RnHr6DteOiEbrfA="
+        "nonce": "0qk21AkxmSdX7b9R",
+        "ciphertext": "/90RyxaCtY2m9mJ0ZNgF+H1EFNtsLZIcAlXIvQU="
       },
       "email": {
-        "nonce": "tPVcH2izjvzKJvOS",
-        "ciphertext": "ghR/AWdnuvL/h29EZZcABFTrt0iIrOtF9e4hqT6BJxJsbiQ="
+        "nonce": "krs2+VgykQ9HEt8i",
+        "ciphertext": "M5gxobuVHplDWG6tlVnRBVFVWl7SVAldKkDmOvJW2cthvM8="
       },
       "title": null,
       "status": "active",
@@ -1909,102 +2055,110 @@
       "town": "Bridgton",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.0395148,
+      "longitude": -70.7328401
     },
     {
       "first_name": "Nina",
       "last_name": {
-        "nonce": "seBVRYexKYTHi47G",
-        "ciphertext": "vhQytGSnFP68Z3sTseTi4FroyN/P8zJfPB7x"
+        "nonce": "CkmByIXJM1W89mYj",
+        "ciphertext": "wbL70jYkazX30Umwn2UDC9nJ6t7ED9v9WXLT"
       },
       "volunteer": {
-        "nonce": "9vsWlnHoePjUBBst",
-        "ciphertext": "9pAM/hTmmDexMDwf4T+KlvWtohCNfxpIRSweli3iLpw="
+        "nonce": "tHqOOf8EoJtlCkFc",
+        "ciphertext": "uiN1PHElNShK1SADS2rXjCu2JPZmTSfyPp21PNEVYrQ="
       },
       "email": {
-        "nonce": "uX2Fua5h5kB09AHO",
-        "ciphertext": "uHzfC2Kspebc1rAc/LjdHrKTa28uyyiNX/RKv1XjBKh+ftI="
+        "nonce": "xkfo2/K1AUImHvrV",
+        "ciphertext": "3IyoVt8WlMwFFcqCI/gRxGLdK0t1zxpQ4lHSY1ahoTK/dZw="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "Xri4QmKgUW8AuKIW",
-        "ciphertext": "QaVG+5YtkkP66hrRHDSvk/t7u3Ug9Ul1ZuWDaZJY"
+        "nonce": "h2bhItGsaib8ktdC",
+        "ciphertext": "B0d/g+lPzDZ2AiUgE0iT+Ry3WwoDUW0DjySdXyvE"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Kennebunkport",
       "hub": "Sanford",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.398419,
+      "longitude": -70.4508842
     },
     {
       "first_name": "Noel",
       "last_name": {
-        "nonce": "GK5oVb7xILdPJdgK",
-        "ciphertext": "PeXKlL7VHTprA+P1xPADjanT8xcYyyI="
+        "nonce": "pRbR0L2IkVY1BVTj",
+        "ciphertext": "pe16bnlkbBnvU4GuGbKLIsm6ZtlhgS4="
       },
       "volunteer": {
-        "nonce": "UAtltXtAXptH8FQe",
-        "ciphertext": "hdT24xwadyqkPm2XJPEG/oGcJI5SYRD9gki+vw=="
+        "nonce": "Q4GeQXtHqsgDOltq",
+        "ciphertext": "XAdZ77FrdH6MoxxblDeP9Xwg6SbFOezzs7s1rQ=="
       },
       "email": {
-        "nonce": "9NVKNg9sMpubTCSl",
-        "ciphertext": "MgV4iH8qFc60msYvqiD0a2Usjttv3nJ6KkmO4qAEWOEuMkaorvr27A=="
+        "nonce": "ZituTpqzYY6lJFy6",
+        "ciphertext": "nyXsVg9Xj/B89wHBY1c+46AZuT2DfXyYCyb27HBVmYtdjNso9b7dsw=="
       },
       "title": "Arborist, City of Auburn",
       "status": "active",
       "cell_phone": {
-        "nonce": "H1NgaYrWiE3uJtNj",
-        "ciphertext": "oM7l6SbcxJWSh5z9b2szFozKfxB7qLnMtjii2HkJGO+OxT0t6llh"
+        "nonce": "SLCG/hr0eLGZzZKe",
+        "ciphertext": "yOWJCVIGcwRSKuC7D1t7P+LEsT4ZuLImFH6AXpF6INXY+P8WViZ7"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Paul",
       "last_name": {
-        "nonce": "JSy/2j3vu/3kWaYy",
-        "ciphertext": "z8aaZlYYeCH/S8c/AgOSAfhADro89Q=="
+        "nonce": "TuKJZm4uACewdvOx",
+        "ciphertext": "ChI/jFaJXzwt9Fwgh7BtZ/HCoazIcw=="
       },
       "volunteer": {
-        "nonce": "dqK8cc4Wxh1QecjA",
-        "ciphertext": "VxPoDPusr1PgquQtArM2ZuANJLo5SrGuOO1M"
+        "nonce": "FbtqT2TR7QFBXjnW",
+        "ciphertext": "MEVTlWBcP5nylowUQ+o5/dPPv7I4aWDJ4dmP"
       },
       "email": {
-        "nonce": "S2Dq641SdLNmHyMQ",
-        "ciphertext": "e3V3HNIOcBwjVVOj8W748LdcXJbuzCsAlhY4gJUsmjnn2w=="
+        "nonce": "z/DRBAWHGPZbEzg4",
+        "ciphertext": "ymgJ9wgZ1PzwU9TFeVa51+uNEbXM5bLkIi0LL1A5s3QrHA=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "3IqFYMuRZL61ek94",
-        "ciphertext": "mlQMTiUrnGHlT95US/t2ODVIC1Mm1SOCX/jmIW7m"
+        "nonce": "hQ3iBwjCLuxfQakO",
+        "ciphertext": "eoFro9B+eY3W33FUpw1Y/i1sRdINDdmBdlGw8NOh"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Paulo",
       "last_name": {
-        "nonce": "S72u291OCVBOtvcy",
-        "ciphertext": "a04ZSi3NRNvn2gZJMhuoFlg6xLz59HA="
+        "nonce": "ZLy2Dcic0Jh4kiYQ",
+        "ciphertext": "/IfxdqdUdhqUXS1BKWXZproX5TbG1Kk="
       },
       "volunteer": {
-        "nonce": "VvNb/AJzzLCYXAtA",
-        "ciphertext": "lOWYq4aEcP49EM1K3YXiQldKufD2po8nE73hejA="
+        "nonce": "i9NBKTv5iEakwblX",
+        "ciphertext": "ck1DcdafC8q9rlRj3rRovet57dv5kdtO9onvImE="
       },
       "email": {
-        "nonce": "FYmf4hNRdxW9p1mC",
-        "ciphertext": "tssAH9NZcLcuXQkJqqIquQN/TN67KdojN4x59vRd/DTz1xv3/SwD"
+        "nonce": "WVZ76RXCc6yvuNP2",
+        "ciphertext": "YJSVbVnaFyI0JPKyhwYH326y5MPUEVkNJ7u50lIGSKiGEYU2mXfy"
       },
       "title": null,
       "status": "active",
@@ -2014,21 +2168,23 @@
       "town": "Portland",
       "hub": "Freeport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.6637032,
+      "longitude": -70.20604
     },
     {
       "first_name": "Peter",
       "last_name": {
-        "nonce": "LGm+9agyG3SzrbXB",
-        "ciphertext": "hUSBkwMlGPChEJd79//q2YE73N6+0g=="
+        "nonce": "SrfrlXrdgTd3Jl3e",
+        "ciphertext": "rYvj4lYvnVf+1AdI7XdXSmXhpaQvoA=="
       },
       "volunteer": {
-        "nonce": "4d1yVTacKTPojX6M",
-        "ciphertext": "3+N8iXrHeh+G97adpD7e0xQf6iSHwIOO3BFKpQ=="
+        "nonce": "dLO4LyunXwTCnVMm",
+        "ciphertext": "mUc8xnBHNBzUOdMAlGqJSyL1FNG892XTBp+GOQ=="
       },
       "email": {
-        "nonce": "G6jtf3FcyKTA6NZ0",
-        "ciphertext": "6qA/5AufkMn4+g6uA3xuMat7WVFlzi4tnfmNV539zRQ2xg=="
+        "nonce": "fSYVXRWOtEBeETsZ",
+        "ciphertext": "Bqe48mMo1A2J5V1soiXBeb3ceCw0VahwVzDwfdbp2eLa0w=="
       },
       "title": null,
       "status": "active",
@@ -2038,21 +2194,23 @@
       "town": "Monroe",
       "hub": "Searsport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.5995168,
+      "longitude": -69.0453165
     },
     {
       "first_name": "Randy",
       "last_name": {
-        "nonce": "dBd3S1mcjnzy6fOx",
-        "ciphertext": "vDtU86QeUi9+Y4I3b3nc0V6z9iu47zst"
+        "nonce": "yPTgo5/0DrpDD6aQ",
+        "ciphertext": "Z3JwJyw3UV6QFPfei8vGOwQjwigH0xMV"
       },
       "volunteer": {
-        "nonce": "8gllFbtPeMhdKpKh",
-        "ciphertext": "efwN+AEpzhch5wJFMwWsFxioymcKzc8TDLJfKpLD"
+        "nonce": "q5uZtEASgJtmWAFR",
+        "ciphertext": "N5GZFvYxpLNxHWqVBX0SjXo2PpQ0s1TBF0RBcYj4"
       },
       "email": {
-        "nonce": "amzl3dFUN1QKqr0J",
-        "ciphertext": "bokkVLDAlotihQRPUI9rtgceeFByq5RCxe9vt+c3m7S73XxCW+A="
+        "nonce": "5RmiszsfArKBbOya",
+        "ciphertext": "uAcPiZrN9ejmUIgI6D1odV8eDoX7paF72mHlIVkcIp/HyWSXbck="
       },
       "title": null,
       "status": "active",
@@ -2062,48 +2220,52 @@
       "town": "Fryeburg",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.0522916,
+      "longitude": -70.9361789
     },
     {
       "first_name": "Rebecca",
       "last_name": {
-        "nonce": "yaA5xbvNdTQJosCD",
-        "ciphertext": "3mVA/sRAlOFnDse3EiWwRomZv/6W3w=="
+        "nonce": "X0EncaxGN4aqnu01",
+        "ciphertext": "q7Y8rivF5URH68C5o2uP5gt9chvf4A=="
       },
       "volunteer": {
-        "nonce": "jubuo2+eFstter98",
-        "ciphertext": "PvmOS+6ZTG5GLwKiqR+B7n9qz0sFqrHTPhh8KOHq"
+        "nonce": "Clb5RZNesVtHETcJ",
+        "ciphertext": "4qAu/93b92ip6ShLqfEbK7tZBM3BOujFV9hqiHRK"
       },
       "email": {
-        "nonce": "ZPohJN3Ur60bBqfr",
-        "ciphertext": "52q0jlyJfagjQVeXtAJRyDCn9uhvh+fiOrUEZNXV4umY7w=="
+        "nonce": "b+DbHpWWWG5LSn0d",
+        "ciphertext": "+aFK8Kn0w+QxRRpm06Dba5G5/IZJGJejkBVE+Qztk0FUSg=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "ZcTjnLlpX+OOLUZa",
-        "ciphertext": "3Ha1vXzeyxY3zIbuwPuiwbqJm8X7rMK2MGh8B9GX/gwH"
+        "nonce": "qfCnMnv8g5FIytoy",
+        "ciphertext": "ILOugsBM03C+bB73V9Ll7jev9em6cEo+vcQAhF0YHZUf"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Sweden",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.1234024,
+      "longitude": -70.815899
     },
     {
       "first_name": "Rebekah",
       "last_name": {
-        "nonce": "Jl2J0d+9gDCkTHPa",
-        "ciphertext": "QJfrsvMLt0GWnURtp/+fOvCwEM1q6KvS"
+        "nonce": "SHGPxVF5dJG0Q4Se",
+        "ciphertext": "LD1SZm3pX5XDXhkvHYI+nuarZKq/oOJw"
       },
       "volunteer": {
-        "nonce": "0FyXGXQkzJW0cOvL",
-        "ciphertext": "kuLTXnxQlWupWY0EuuoQlTN4eNiYFqMfL4BLi1VDQjQ="
+        "nonce": "1EJccx5CREG8uddm",
+        "ciphertext": "DpEvcWHjwQLd/Bq8AKyOt/xsxw5GThSwYAbFioI8k8s="
       },
       "email": {
-        "nonce": "gDYft4Zgs6JlBcT6",
-        "ciphertext": "mygS0y5AXXYfD4nydFKFUuurHy4wyRTrOOI+/66c475DRGXtFtdrd0LJXtDBaAdXs3D8En12iX0="
+        "nonce": "6Te0QTAbBbuJ9N7Y",
+        "ciphertext": "jWeuDTl3jScaQS6KQDXaaIrq6tNjH0pTabATVSFDdtbwY9OmOodA2ZMs4wypy3t+3viSbdzfc/8="
       },
       "title": null,
       "status": "active",
@@ -2113,21 +2275,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Rhyan",
       "last_name": {
-        "nonce": "4B62K5ouoWob+mA7",
-        "ciphertext": "L3dxzg2mMR0xdANyGuWN6iw9mI+eJa1V6w=="
+        "nonce": "lBrvANPP8xNxWpg9",
+        "ciphertext": "2tGysJtlWsyl/MtDqNZrW9aiTAju13J9+w=="
       },
       "volunteer": {
-        "nonce": "nkFV47JL0+J+Tt7X",
-        "ciphertext": "T4AtDSqUUCyhxeuXS3P2uloOsfJDu+96A9C34EKtUQ=="
+        "nonce": "Z4xy4S/TAM3WbLH4",
+        "ciphertext": "HcsJMIKmmirXd55bAhLz4TKjCqyFB5jreEVe0dHe7w=="
       },
       "email": {
-        "nonce": "lfrC8F/6mkbcdafD",
-        "ciphertext": "gZAB+MYhOFodMTtpdHhnRlAfRZRTHxZkfyTbBV1Y"
+        "nonce": "uOsZ5dUnJElFkwP3",
+        "ciphertext": "8HpEKpEWBvQKegpbhAPG61kx33n9rPUNmWm94ow5"
       },
       "title": null,
       "status": "active",
@@ -2137,21 +2301,23 @@
       "town": "Bridgton",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.0395148,
+      "longitude": -70.7328401
     },
     {
       "first_name": "Ron",
       "last_name": {
-        "nonce": "rE+2IUOy+AXSdQj/",
-        "ciphertext": "eqNMskTmXMAHQreqYdI/pQYyvejX"
+        "nonce": "8MMFgK2OjpDDCWZd",
+        "ciphertext": "+nh8qL5k1A4tXU8SzjxFwVF9hKWE"
       },
       "volunteer": {
-        "nonce": "xy9LL0kvyqB8+zbS",
-        "ciphertext": "RnfnZRWEGJInyHx36rTFBruEkLTDpJZPBQ=="
+        "nonce": "16jNnTgLBnx3YlE6",
+        "ciphertext": "EMlXC5HQePh7/B5P5CfHjeCgTxK1OFmaAA=="
       },
       "email": {
-        "nonce": "scBW0pWIngQgNohX",
-        "ciphertext": "canBhJqG3H7gXwNWn5+yaZU3axoRqZ50h/qyUAOdAosInXLWKHA="
+        "nonce": "Y//J6+DnqsnDd6qK",
+        "ciphertext": "gh0jD684wbg+AbwcTZdaN8B5R+bUrDaPmwdrPo+enb8dKmjbloc="
       },
       "title": null,
       "status": "active",
@@ -2161,48 +2327,52 @@
       "town": "Bangor",
       "hub": "Orono",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.8325146,
+      "longitude": -68.790406
     },
     {
       "first_name": "Ryan",
       "last_name": {
-        "nonce": "BbIdG1M9DxY/r4fG",
-        "ciphertext": "vYIscXI7yATF5PMgVmrSXDJ+eqF5nxM="
+        "nonce": "WG3ZC+CNR71mN8yd",
+        "ciphertext": "bMhmtDiSAvWfzMXd+jy//kQrhiGDWVE="
       },
       "volunteer": {
-        "nonce": "Of8KVja6KnAyya2T",
-        "ciphertext": "NWcRXzIDw5wAEjpkwqy5ci/pcmjp23r1fAbepA=="
+        "nonce": "aZ6y2tcFOZFGwNyk",
+        "ciphertext": "aiAywNPDPQ8h6KH9Mt+j3VICZzaF8zTGibWsyg=="
       },
       "email": {
-        "nonce": "PZ7S6nhSvu7h0eTq",
-        "ciphertext": "xzluYNi/SZQyagdaZmx91HYlvLHJ6fmhnWi+nJ7b0LEdjtZwgkk="
+        "nonce": "HG3xlR+SLHiEQvR9",
+        "ciphertext": "b2WbzcB3ZS+zHY9Pfb74EwMC2jZOkZHr0CN/lm3elInPPsbHLLQ="
       },
       "title": "Camp Director, Blueberry Cove",
       "status": "active",
       "cell_phone": {
-        "nonce": "6PT9QGAUFjnpPpMP",
-        "ciphertext": "8aEmkp7BXMUw/GyoQ1w7D0K8GDy/2KknOy1u7H2J"
+        "nonce": "bwStvJxjmY7YX2/G",
+        "ciphertext": "wikNrA906IKfc9mOpxG/OyDV/DQOXzkh3fi3K1Xa"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Sam",
       "last_name": {
-        "nonce": "0HacRWYJA9Ud7enK",
-        "ciphertext": "Etv0eBZzcMe3QVDeEPAqiRjTciw+"
+        "nonce": "q8oyxSsMNCoYRe+d",
+        "ciphertext": "vEkoxWD5GMd7bHIAndPXPhFgY1w9"
       },
       "volunteer": {
-        "nonce": "JzRjneECoFziOGGI",
-        "ciphertext": "00BgrtbSudUdvXXbsJEDUOayKR9a7VHZow=="
+        "nonce": "b8TtTCYPtoolgVmc",
+        "ciphertext": "SKOWuOBOVinpxzhdVFSumK5AUg5Kh8cfpA=="
       },
       "email": {
-        "nonce": "gNlIPmYWiUVw0upQ",
-        "ciphertext": "M9CKhn4yt7KsPGIBHmpgSc7g1qEr8D6WKolyYw0ULDPm49qxD2bBJXBb"
+        "nonce": "odjkwvJWPb0d7UAU",
+        "ciphertext": "6PaNaQ10Jm9eH46LjVWUG50ZMoMlJVwKhvfb0q+HygU10/78JAgTJbvW"
       },
       "title": null,
       "status": "active",
@@ -2212,21 +2382,23 @@
       "town": "Casco",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9661841,
+      "longitude": -70.5133906
     },
     {
       "first_name": "Sam",
       "last_name": {
-        "nonce": "jeo1NiswPvu003BB",
-        "ciphertext": "47U2LcfqgwuBYON6SL4/Hwjd4BKsWw=="
+        "nonce": "p8DO/ZZwqc/zdxYd",
+        "ciphertext": "8K+eOxFQD6+i4L/PwG3S+0yRt44cqw=="
       },
       "volunteer": {
-        "nonce": "VPzLiLliGdcRb9t/",
-        "ciphertext": "Y8x9wmrX4CSXbqoq7MsrBLCcwO9eBtG2PEg="
+        "nonce": "0eCTjpOUgOraXF6A",
+        "ciphertext": "sLxb0lI3p2jzibysJ+VxgBCO2p/atjVJO1s="
       },
       "email": {
-        "nonce": "5czLCDcBx6DB4mh3",
-        "ciphertext": "yNEyxhJWLLx9YssoUwnvD9+Bq+LSFhMpJmDCtBPP7UTjOzUfoA=="
+        "nonce": "k8OiiuxZyd4JsRH7",
+        "ciphertext": "rJs81eFl8bViDdu2UqKlj5xeaj7qFP5M5dx1jIBr9fUMnIvKDw=="
       },
       "title": null,
       "status": "active",
@@ -2236,21 +2408,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Sarah",
       "last_name": {
-        "nonce": "DfyO0fY4nZXJSHqc",
-        "ciphertext": "PxKK8tBIqDEeYLTmsaNUqrMOCXb5"
+        "nonce": "J2YFv15hg2e0qd1N",
+        "ciphertext": "YH6/Dzl3cMi3S0aWx/iRjVIuB6Ls"
       },
       "volunteer": {
-        "nonce": "lImKJCzd2EDF7kT6",
-        "ciphertext": "Nbuy6Nhg9+V/YC5ZqjhMhO5SkwkYyByqIX7Q"
+        "nonce": "atm6Z5JYtwcuH+uo",
+        "ciphertext": "Oap7+sFMCtHftNNVG1fb8T/dxdWrS5o4E9o5"
       },
       "email": {
-        "nonce": "q51D0w6igFCw0dc/",
-        "ciphertext": "kOvOLZCDk8ozL8WHeRfj5GFnFJz/497/SsEZf2q0mIztA8E="
+        "nonce": "tnLDbgxAFc12CF9M",
+        "ciphertext": "UVv+FCovbisLUEdMooeQk2pyiVvwI4YTORCCA+YoU51OXmA="
       },
       "title": null,
       "status": "active",
@@ -2260,21 +2434,23 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Sarah",
       "last_name": {
-        "nonce": "+cmpBnJ9zZnP26ia",
-        "ciphertext": "w3gNZgoXatBW2XTDb3nrpXMjhp/paR0K"
+        "nonce": "+9ChC9oiNkJQuuA4",
+        "ciphertext": "VB/UIVnK9jU6rYVjw/MhTfpOP2UHK5d7"
       },
       "volunteer": {
-        "nonce": "SMBfBBxQCBpGDJX6",
-        "ciphertext": "CFUtA5H7eNVWleotxk4wpD/r2UNIpl6qReMabIgQ"
+        "nonce": "Qj6bZ2zsKTWhiPhY",
+        "ciphertext": "xLQXQf226hbGziVYP6RN/PVd7VtyOxIauX4BtE4y"
       },
       "email": {
-        "nonce": "gJySJcSBK9ijTwM2",
-        "ciphertext": "jfbhJ7HXeqVlaeXKLRab0iNhfoNz+PxhquM2BrW9EoN/5fyHLg=="
+        "nonce": "pHDb6v3Ky22H0XAP",
+        "ciphertext": "QrEuvyNTFpW2eFQ0RUj3l06421tE+H8a6o1r6vzXFlqiKN53Ww=="
       },
       "title": null,
       "status": "active",
@@ -2284,21 +2460,23 @@
       "town": "Paris",
       "hub": "Bethel",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.2472919,
+      "longitude": -70.4911705
     },
     {
       "first_name": "Sean",
       "last_name": {
-        "nonce": "vX0pbZNmarKKeKR5",
-        "ciphertext": "c1kMNODEJp2qwatFpwo8Coe69pt59ol/jA=="
+        "nonce": "luxPKQfjM/nE5TSF",
+        "ciphertext": "96Cunt8DE2W63IeSjj/sUaCmmcdSqP6tzA=="
       },
       "volunteer": {
-        "nonce": "acLpoCzJRRonHSB1",
-        "ciphertext": "njN9aUtZXI2DubiqjB4YlAuaAEsAeKoDjbQV3/2m"
+        "nonce": "LtRFH4pQpZP6rTsB",
+        "ciphertext": "fqnreVqzUpfqjf9NjAgJbNkF8AlLmaPFBWbMq9IC"
       },
       "email": {
-        "nonce": "5myzlsmQle/N+4kG",
-        "ciphertext": "v3pQlUBpc/C9nRuh5zP6lMWH5Ec1TwBAmFYqW4bTxLvj"
+        "nonce": "C6Tutr6RypgsuUrr",
+        "ciphertext": "nvE3VGikJiqCHGayP0YDpEfLS1TnQCR/9le/FtnYC9rV"
       },
       "title": null,
       "status": "active",
@@ -2308,21 +2486,23 @@
       "town": "Auburn",
       "hub": "Freeport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.0844775,
+      "longitude": -70.249177
     },
     {
       "first_name": "Shaun",
       "last_name": {
-        "nonce": "pbeR95uC4hPAiK9h",
-        "ciphertext": "puRy7O2lkKt/IJDHjj0Bp/2+EpP43g=="
+        "nonce": "LDw4Cq2f0vhoQ4WL",
+        "ciphertext": "MHNbo5AbH1ErSFhms51QCle7MzpZxQ=="
       },
       "volunteer": {
-        "nonce": "WX3ZaghdviEi7r+C",
-        "ciphertext": "zt0pD0PGmdT+BwtmqDANsp7ethuCwnhPeuzVNA=="
+        "nonce": "5Sk9tlOJCJ5lKZPI",
+        "ciphertext": "rk1xu+2VERFqiZbklPilYAxOJro59GNKO/57HQ=="
       },
       "email": {
-        "nonce": "do3buBIA1L7A5/GR",
-        "ciphertext": "pela5ppolYJAxeG77y/5mOXnqcK24t+WwH8UTxbQkmZi"
+        "nonce": "nhD7YIJ9xzU7Bkkp",
+        "ciphertext": "vnpNsox9rOTfY3HApWXAgImRYrQcG45fCe0jSBi5BppG"
       },
       "title": null,
       "status": "active",
@@ -2332,48 +2512,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Silvan",
       "last_name": {
-        "nonce": "4vEdXhCPJsq3FSBd",
-        "ciphertext": "O/LRG8ey8IAApGQLBZwNn3rddllN"
+        "nonce": "F1lj1Ic9B6p1eUbt",
+        "ciphertext": "BQtuSFJ6Fs0uR8LHDule85crsmp4"
       },
       "volunteer": {
-        "nonce": "LBTovq8F2fcU0592",
-        "ciphertext": "do5x3zIFUSkB8FKILRqF0VAbgzmbXs9yT0hLxA=="
+        "nonce": "KFHFa0dUUtk/thWr",
+        "ciphertext": "RxbIxsP4qR4GXGcX81OMxaylVRDDL+JqJRlMBg=="
       },
       "email": {
-        "nonce": "+Au5kFn+wT4dXoCZ",
-        "ciphertext": "cGLIjkidrn0cvZsCC62frTMlRG3ttixvwqarmG8a+WMM2qZ/hDDQMBoqOjAgzCY="
+        "nonce": "uqqRL3sunci9N4La",
+        "ciphertext": "KkGkKnIJMaxMG9EKaImUtyhvURkSua+ghkfB/BrTbHZJ0WjZX6UuNsiJfCeX2pw="
       },
       "title": "Executive Director, Cultivating Community",
       "status": "active",
       "cell_phone": {
-        "nonce": "eHIEOfmCANTz/v6s",
-        "ciphertext": "tZ1fcxARyU+L2cz8MtjpCxKvbaZ6PDtg5cXA82lQ"
+        "nonce": "bWpEHWZKjaHvlZWF",
+        "ciphertext": "wUxmRiep87zlgrLbJxLq09RheiSNBMGSCWz3Kch2"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Steve",
       "last_name": {
-        "nonce": "+6ctNSalAS6TTVY2",
-        "ciphertext": "6VI0vFjgydLDD3G0gVoIfgmbiIpM"
+        "nonce": "wHxZiErjan/NZqSg",
+        "ciphertext": "aL0AhpGmvc8yJvdR5YsFBCvwkP3O"
       },
       "volunteer": {
-        "nonce": "u/5rIWI0GodPabtx",
-        "ciphertext": "1daROCpKEQDnhFOeya54nHsR3PiQdXI5qS9B"
+        "nonce": "uReKbOcBjLZoHmMw",
+        "ciphertext": "hLmyEfh0Vb9fGICdBU36QGD6+hK/tg6ib0em"
       },
       "email": {
-        "nonce": "aXfZW+WS1KWD1w0H",
-        "ciphertext": "3jHm+Z9IA8//u3gLQiNzH1jhrlab36nRLZjsJ723q6BW9jooSYDNJQ=="
+        "nonce": "qtSlMI0pCUDYX+5Y",
+        "ciphertext": "eOtZgZkTpubCLGuhJ5hntzcoyL3RqhApOnT11FVzmn8HeSG7Sr6GKg=="
       },
       "title": "Arborist, City of Lewiston",
       "status": "active",
@@ -2383,21 +2567,23 @@
       "town": "Lewiston",
       "hub": "Freeport",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.0921023,
+      "longitude": -70.168415
     },
     {
       "first_name": "Steve",
       "last_name": {
-        "nonce": "XYCouCMywDX3sv5o",
-        "ciphertext": "p1xh+hkA87dpaF3Mh1cIsev86FDoDKw="
+        "nonce": "p+pFWThI54dbN1cK",
+        "ciphertext": "ZObwqIB7q94YYtb7eoPYJ+zCf5T36ZY="
       },
       "volunteer": {
-        "nonce": "9sl/5h9qRuYxh8G6",
-        "ciphertext": "VBHQmiW/WIMNuKGSya+o9ri6zUhnukFnGympXts="
+        "nonce": "A/D/DSMR4HygkiLL",
+        "ciphertext": "FYU9qsYYl5XkEKK+0AT07NEoKjR0tGGpBoN2k98="
       },
       "email": {
-        "nonce": "f94SyhlmEykZ9ZA1",
-        "ciphertext": "K0OCK7HpQyV/hWF2DGW2Bi/t9DfEfb/cls6DzgmUvdXQtMPt"
+        "nonce": "CNbcpIegqXcYXZia",
+        "ciphertext": "f/J7ON735It8OxKzahGTgE/FvdeCT1HTpdyXO3/nCGL8VlN5"
       },
       "title": null,
       "status": "active",
@@ -2407,48 +2593,52 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Susan",
       "last_name": {
-        "nonce": "xEt8EE+JCSyJanKt",
-        "ciphertext": "owPOu27z27w1p5/9L3M6W0ytqBKrXw=="
+        "nonce": "2fM0XRAvhCqq/u0c",
+        "ciphertext": "t303766ujKvBmx+OyKJ5HXlpLiU6mw=="
       },
       "volunteer": {
-        "nonce": "1nriWgsyGLfDewB6",
-        "ciphertext": "Jfao9KStbV/m+DSkMR7w+VQAsW4VQFpAG7dLrg=="
+        "nonce": "AEA9pwoJOpV8L0d6",
+        "ciphertext": "PwqUlldSnhgH4kQ2o9as6ufhOXig3aB6W/oymw=="
       },
       "email": {
-        "nonce": "H7uCEvUfpnuMCYfx",
-        "ciphertext": "4WGBGgeEhMEWEJ+ywX/EyJp1KV81AMXi0gntfW/WylBgT5tXPOE5rYoLIA2rT0aqTz5J+w=="
+        "nonce": "/aW91wQuLwYHTkY6",
+        "ciphertext": "Q62gMdx4zR5UHymsVjTW0x8NPYR4Ge9SZeNp0ZiDEyb1dVufw7m1Q4DB5ug59l+jlwBcjQ=="
       },
       "title": "Director, Cornerspring Montessori School",
       "status": "active",
       "cell_phone": {
-        "nonce": "kimAVeE93ZuvcFz1",
-        "ciphertext": "QYgeIB9dCpw7RSl9td6Kx0W6jgePQfn0WNZJQRkU"
+        "nonce": "jc+qKRV12+rP1siA",
+        "ciphertext": "p+SEr1DrUixywWb0Biyv+RVdE4K9YNqgsGkl1IeI"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Susan",
       "last_name": {
-        "nonce": "A0aeS/6HV40p8Hja",
-        "ciphertext": "ApeUWQMCf+g6fW223zxxtHlr+2sj"
+        "nonce": "AiMINQU3H8wLN+kr",
+        "ciphertext": "2j7OtotcRZ6Y7uGbjcqYvj7Cblfo"
       },
       "volunteer": {
-        "nonce": "hIepvyjESG/qM8iU",
-        "ciphertext": "R/KgpwN/2pwcIeXEXopaufLiHcmXCIjWzNhe"
+        "nonce": "nrf7ZfRVdYHwRyv+",
+        "ciphertext": "sUyGBr07Ly+S+GnLmejalDMHGW1DBdX5RMiJ"
       },
       "email": {
-        "nonce": "S0c0GpBsfJt9fBT9",
-        "ciphertext": "J9ql4n7TYAxrBjN1qM7bWG2hrVq6y5HjDX4DiIFT"
+        "nonce": "TL9MguAhLJR08erP",
+        "ciphertext": "WoZLncA+O6kR3+zjQBT0Tp8I9PusqPF6ZHg9NRNS"
       },
       "title": null,
       "status": "active",
@@ -2458,75 +2648,81 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Susan",
       "last_name": {
-        "nonce": "iWKSv+yCBHRpkJIV",
-        "ciphertext": "6T0M8hoyrbvbF8fdvsMCWJiDra9rCA=="
+        "nonce": "XEYypnT9FNpYXjVf",
+        "ciphertext": "j/tTaO1IWI6OK1biuLv5/qZabIow5Q=="
       },
       "volunteer": {
-        "nonce": "Ykba9CBxq9q4edc8",
-        "ciphertext": "/4IyHUzy32o6sHDbhdVPtlNR/uv6Kux/tjM21Q=="
+        "nonce": "3+WQENe7Zh62CJ1t",
+        "ciphertext": "2WZr3VEe38l85YqQEPmM5PWpQFa8scv2YnRV2g=="
       },
       "email": {
-        "nonce": "Tw30YP4PPgjvZW2B",
-        "ciphertext": "rrdbAWGMuuFBwF+4bru34269NzrPH76cLqAXjt032duJU1Mwwq5ljJItXI/kgRoD/nBWdhpa"
+        "nonce": "8lUh92rcVGx8pOwZ",
+        "ciphertext": "KRBYezkBvcwnn5AMYUn1ZoWMTFKgBLxuruyNolMsK4yUuXGIva9f/D4dK5vcUIZ9aE0kKf2v"
       },
       "title": "Teacher, Cornerspring Montessori School",
       "status": "active",
       "cell_phone": {
-        "nonce": "SqB4f96gWiSn9hjV",
-        "ciphertext": "u3k6pf/dHKowWCmqh4KYCFfM5g5iJOwX47JNzxQw"
+        "nonce": "sPtU6qHcmR+kuhT/",
+        "ciphertext": "Rnk2P69U60ICkdOOHbwYTS8rOqY7itoTiHRmiAmx"
       },
       "work_phone": null,
       "home_phone": null,
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     },
     {
       "first_name": "Suz",
       "last_name": {
-        "nonce": "zvnYuKkN0VYpG+vO",
-        "ciphertext": "imjFEpDb8YV9aakUdswKnEw+uTE3pQ=="
+        "nonce": "jKr+ZhdotsTFE5wD",
+        "ciphertext": "2z0FD9D5vK8guC1xRsHVnwlMfZQ2+w=="
       },
       "volunteer": {
-        "nonce": "ilx2/JvEkJrf4TZL",
-        "ciphertext": "QVgvP5SdrTZmjls7iqadselTRuK+QogilNs="
+        "nonce": "qeLAOh+l/VR3P2RS",
+        "ciphertext": "MQH1ncN01THESXCt+emGL45dVkYH6GB2ZsI="
       },
       "email": {
-        "nonce": "Q6VXqdX/bvQTFnAU",
-        "ciphertext": "b0H5XJXSa0WPtVIcFIoMRx3BbNaiDviou+cC2DZ/ZCq7PrOr1FuOV7aunk+L"
+        "nonce": "fz2Pm1wpcBoSzMnQ",
+        "ciphertext": "FLcssBZHk/A8QYHdT4j8Ol1fA9vQsyTiw8J9xudaJLcBwDdIskfi2/xezINI"
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "zJOlc5w01X8wZl5D",
-        "ciphertext": "FHa8M5iYnR4XCiHijghIsW7GBxya3jwfA2UOowye"
+        "nonce": "15DuG21hUninJAVk",
+        "ciphertext": "BYgqYJt82by1k7xWlDZ9Wynkhlw3XssLNFSVFLQm"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Naples",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9725722,
+      "longitude": -70.6111704
     },
     {
       "first_name": "Talin",
       "last_name": {
-        "nonce": "pnTmxb/OaN8DbHjF",
-        "ciphertext": "mK0oP9Y7IteNcEQnS4zD8ze7HUA="
+        "nonce": "l6Dn52ekmypDygVe",
+        "ciphertext": "IsVrIDl6E105RvLXx7bXNF8hpL0="
       },
       "volunteer": {
-        "nonce": "XTuB4scTcoTgkEoM",
-        "ciphertext": "V5rmb9MzwNDK4Vg3pUxolDxdGJTIgtHlT1o="
+        "nonce": "2BPKnM8AGJbcp2PF",
+        "ciphertext": "rWJlQNsObicDzcVXrDFxRWKRRReS2mbVHck="
       },
       "email": {
-        "nonce": "QgNulzZbMw8zDLPu",
-        "ciphertext": "Btng7pg4xXvGOddikpIV560iRabtZoKpeOBDuRrmLVtsHllACw=="
+        "nonce": "gRwQbY4EYSKrkKje",
+        "ciphertext": "clk5daITIWjJ/fOCbkPEwcy7j5Dkm/4Ux2mM0c7GVAqtr2qp8w=="
       },
       "title": null,
       "status": "active",
@@ -2536,105 +2732,113 @@
       "town": "Mount Vernon",
       "hub": "Winthrop",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 44.4658992,
+      "longitude": -69.9606089
     },
     {
       "first_name": "Theodore",
       "last_name": {
-        "nonce": "xy/NP8MERdDBKjwh",
-        "ciphertext": "dhQKNZO78kTs/I07VY25W+ANKAak+KmV"
+        "nonce": "w7YT8if6t4+fdlP2",
+        "ciphertext": "jxv/hkRzn7v9fq/Veqvrq2uW/TyuyKxr"
       },
       "volunteer": {
-        "nonce": "O4akzZA1yZWHMKK/",
-        "ciphertext": "su7PzUbMCnJUFpIwKv1yKKKvLY2OZBaj7zCxORe/PoGb"
+        "nonce": "VxKb5LJ05can2oel",
+        "ciphertext": "jWDPolVvAZi7MywA6acpkdp9r8dBxYJPVHuHMoH9QaxS"
       },
       "email": {
-        "nonce": "VxM244SavzlIfzAk",
-        "ciphertext": "fy7zt5hcJSiAL9LjRPWU+KpVBW3tQXlBbuOhUZVG0tGLe91tnCfVLWqdHQ=="
+        "nonce": "7MsyzhXiqwpruMmm",
+        "ciphertext": "YtH5IMOE/3BsMi/5S32q6Iuh+SIORFugV9GQUXtXuTa9w2e8EfFulfyrMQ=="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "aT997A/cB24Kaowz",
-        "ciphertext": "MS03dVz4+7z3S3htdJ54tmCPFL0jmZxNsP+w9JQV"
+        "nonce": "VcZrEVRW4RpnF/vy",
+        "ciphertext": "5ib0NXunZVqcmpUDYvJbq6GgZfyuUq4qk+QJZSVR"
       },
       "work_phone": {
-        "nonce": "tKsXcobWJBKbVWWO",
-        "ciphertext": "KFDQnwgSDEDQYAJ3xNjdfrJoLIlJFCoqcPa1eTQe"
+        "nonce": "DvWr40S5IC3Yz9zT",
+        "ciphertext": "MN+9VTRM16DGB+iUhMHIXx5Pv8uguPeEO30B6cZj"
       },
       "home_phone": null,
       "town": "Casco",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9661841,
+      "longitude": -70.5133906
     },
     {
       "first_name": "Thomas",
       "last_name": {
-        "nonce": "RHtYMUYd4azT/Cqj",
-        "ciphertext": "FaU8CAguJ8y2TmeQqDNnNbKNRhg="
+        "nonce": "m7GpoXzaibR1pfAB",
+        "ciphertext": "NjyP0aJ9C63R+LtNZePc6fxszHY="
       },
       "volunteer": {
-        "nonce": "fuz9YHq7o6y1ncy2",
-        "ciphertext": "ve7t+Gzh4G99laqxZ0j9Ha1n4YShu8L604NX"
+        "nonce": "hxOHUvPcZeY1A536",
+        "ciphertext": "bVtiOh00PxNT2XoXyO10sJbYBeQfwNSPt6uP"
       },
       "email": {
-        "nonce": "6uTQsaio7IKnp8A2",
-        "ciphertext": "ODUvcPdfPytSg8xx+vPSVZ9m9V4CS73fiKfhKBY="
+        "nonce": "V11vMTeOUigXXpm8",
+        "ciphertext": "w1WdPSz07aUSVSE6HoBYYn3hcQr/VNsWuQzKBPY="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "qTaiDZyiCG6Vg08f",
-        "ciphertext": "outKkgQB84jLfPgTk8z9Jo6fO0y5KGLezdBMuWZO"
+        "nonce": "4gGpDOjpDLZtPjtn",
+        "ciphertext": "1pIUMiCRYoo+/q96YfEStzyDelz3L1jZ9qvK0LbE"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Saco",
       "hub": "Sanford",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.5389838,
+      "longitude": -70.462313
     },
     {
       "first_name": "Tiffany",
       "last_name": {
-        "nonce": "wpFbLzlvY/cif+lh",
-        "ciphertext": "Vj+DzCtLU5zP/Pg8Cg3fzIpj7qJQoA=="
+        "nonce": "A1f4xwGUYP663eRw",
+        "ciphertext": "6dvlcIqk3z7KpguQm8C/TdtVhxNVtA=="
       },
       "volunteer": {
-        "nonce": "vj6ZMCfUBaGdh1bq",
-        "ciphertext": "YDRYvVGMbQxcyzFslOgxnrr0d7I3aNg3lyHGSJKC"
+        "nonce": "5IZ73gQhHRnYBx/6",
+        "ciphertext": "YT2+z09sHw+1PQ4FVykP7kmCd98wkNVjwru3l4n6"
       },
       "email": {
-        "nonce": "mZYk51A6k9GH4ZkS",
-        "ciphertext": "dU9GZiYj4CGaTNuEinfCD6VN4N8Nwnrw/e42LOgHeDyhg+1gLMQuERyt65k="
+        "nonce": "+xhNetoCvHAB0VQl",
+        "ciphertext": "SKUOgVYXyxm4ffv5zqXB1yNBaDEm0ucacc4NfBIzTQzlvY4PGNeELG1Ib8s="
       },
       "title": null,
       "status": "active",
       "cell_phone": {
-        "nonce": "8/4HPISqvGVNv9Xv",
-        "ciphertext": "AUS/MsZ/fz4yZ7xxLxzmaTFyFa/meAjnSnDg2F//"
+        "nonce": "P8NJiGMy5TJzUOqf",
+        "ciphertext": "97WjzzZJmhFhe6E9lZQkhQlBSFWN7u+/eVzoc8tR"
       },
       "work_phone": null,
       "home_phone": null,
       "town": "Casco",
       "hub": "Bridgton",
       "state": "ME",
-      "state_name": "Maine"
+      "state_name": "Maine",
+      "latitude": 43.9661841,
+      "longitude": -70.5133906
     },
     {
       "first_name": "Tina",
       "last_name": {
-        "nonce": "Lgp6SuKSTDmhWIVV",
-        "ciphertext": "GyBn5Gupw2ynNrdwrjwaqnk5wkB90O4="
+        "nonce": "C4HLC/e7k6MTQ1kr",
+        "ciphertext": "249WQtFtp6izQ+Q2+9K2/k3HUcxPRA0="
       },
       "volunteer": {
-        "nonce": "Y/qeUS9UUvB4lWLU",
-        "ciphertext": "RJVUiJGshCDMTUA5SQsn31U7icxvXS+0UQgsmQ=="
+        "nonce": "vdhrd120ewdVXPpV",
+        "ciphertext": "dLsXqBUPRqopElenskPJ8NEItxnRYQRihE8atg=="
       },
       "email": {
-        "nonce": "3vgtc3ujCBE/ppda",
-        "ciphertext": "pPL9nVrCAQk4QnfjSxe/XuCXLCdtGV1J+8+M9gjzNgBZavwYMxwmfw=="
+        "nonce": "HkdLbJFwHW6/Qh5x",
+        "ciphertext": "EW1fC7quaBAufZMnTNfZ+nvsuAlv9yux4EVpsk7IvodiGLbn2FpQBA=="
       },
       "title": null,
       "status": "active",
@@ -2644,7 +2848,9 @@
       "town": null,
       "hub": null,
       "state": null,
-      "state_name": null
+      "state_name": null,
+      "latitude": null,
+      "longitude": null
     }
   ],
   "encryption": {
@@ -2652,7 +2858,7 @@
     "algorithm": "AES-256-GCM",
     "kdf": "PBKDF2-SHA-256",
     "iterations": 310000,
-    "salt": "uHmBj5BWp3SDO3njG0VvmQ==",
+    "salt": "Fkhaj/6LdOMevRe2S4URuw==",
     "columns": [
       "last_name",
       "volunteer",
@@ -2663,8 +2869,8 @@
     ],
     "context": "cam_volunteers",
     "check": {
-      "nonce": "9XFljb3kM0M1vPhh",
-      "ciphertext": "++afzGvoWO89NDQOwg5+Qp67PnRS+jvr4GaZgEFpjVtMww=="
+      "nonce": "HqQ8zyjf3GgWs/Us",
+      "ciphertext": "8h9U8Qy6ntgWTPwZsphA4EKIV3fPkplk8+swF4uUaWfiqw=="
     }
   }
 }
