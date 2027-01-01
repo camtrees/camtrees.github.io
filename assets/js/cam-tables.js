@@ -252,7 +252,12 @@
         });
       });
       choices.replaceChildren();
-      [...uniqueValues].sort((left, right) => left[1].localeCompare(right[1], undefined, { sensitivity: 'base' })).forEach(([value, labelText]) => {
+      // Put a configured missing-value choice first, then sort named values alphabetically.
+      [...uniqueValues].sort((left, right) => {
+        if (left[0] === '') return -1;
+        if (right[0] === '') return 1;
+        return left[1].localeCompare(right[1], undefined, { sensitivity: 'base' });
+      }).forEach(([value, labelText]) => {
         const label = document.createElement('label');
         const checkbox = document.createElement('input');
         checkbox.type = 'checkbox'; checkbox.value = value;
