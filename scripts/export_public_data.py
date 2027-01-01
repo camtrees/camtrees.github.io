@@ -206,6 +206,7 @@ CAM_VOLUNTEER_COLUMNS = (
     "town",
     "state",
     "state_name",
+    "hub",
 )
 
 CAM_VOLUNTEER_ENCRYPTED_COLUMNS = (

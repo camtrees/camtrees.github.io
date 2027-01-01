@@ -32,7 +32,7 @@
   <nav class="cam-table__pagination" aria-label="CAM Volunteers table pages" data-cam-table-pagination></nav>
 
   <!-- encrypted:true must match encrypted_columns in export_public_data.py.
-       Status choices are populated from the complete downloaded dataset. -->
+       Status and Hub choices are populated from the complete downloaded dataset. -->
   <script type="application/json" data-cam-table-config>
     {
       "pageSize": 1000,
@@ -49,7 +49,8 @@
         {"key":"home_phone","label":"Home Phone","type":"text","encrypted":true},
         {"key":"town","label":"Town","type":"text"},
         {"key":"state","label":"State","type":"text"},
-        {"key":"state_name","label":"State Name","type":"text"}
+        {"key":"state_name","label":"State Name","type":"text"},
+        {"key":"hub","label":"Hub","type":"text","filter":"multi"}
       ]
     }
   </script>

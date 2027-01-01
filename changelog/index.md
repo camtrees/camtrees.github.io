@@ -7,7 +7,7 @@ nav_order: 98
 <img src="../assets/images/website/changelog.png" alt="CAMTREE Volunteer consulting a day planner showing the ChangeLog" height="512" width="828">
 
 # {{ page.title }}
-_Version: December 31 edit # 1_
+_Version: January 1 edit # 1_
 
 <!-- This content will not appear in the rendered Markdown 
 <details markdown="1">
@@ -45,6 +45,20 @@ Each entry is grouped by month. Within each month, changes are organized by area
 ---
 
 ## Changelog Entries
+
+---
+
+<details markdown="1">
+<summary markdown="span"><strong>2027 January</strong></summary>
+
+### SQL
+- Added 'within_hub' or 'closest_hub' to the town table
+- Added latitude and longitude to the town table (from ExpertGPS website)
+
+### Website Content
+- Updated CAM Volunteers to include a HUB column (based upon the volunteer's hometown)
+
+</details>
 
 ---
 
