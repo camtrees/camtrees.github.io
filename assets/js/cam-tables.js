@@ -246,7 +246,9 @@
       const uniqueValues = new Map();
       records.forEach((record) => {
         multiFilterValues(displayValue(record, column), column).forEach((value) => {
-          if (value && !uniqueValues.has(normalise(value))) uniqueValues.set(normalise(value), value);
+          // An optional label makes missing values selectable without changing their stored value.
+          const label = value || column.filterBlankLabel;
+          if (label && !uniqueValues.has(normalise(value))) uniqueValues.set(normalise(value), label);
         });
       });
       choices.replaceChildren();
