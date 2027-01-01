@@ -213,7 +213,8 @@
   .cam-table--site-tag .cam-table__scroll tbody td:nth-child(3) { white-space: nowrap; }
   .cam-table--site-tag .cam-table__scroll thead th:nth-child(3) input,
   .cam-table--site-tag .cam-table__scroll thead th:nth-child(2) .cam-table__dialog-filter,
-  .cam-table--sites .cam-table__scroll thead th:nth-child(2) input {
+  .cam-table--sites .cam-table__scroll thead th:nth-child(2) input,
+  .cam-table--sites .cam-table__scroll thead th:nth-child(2) .cam-table__dialog-filter {
     min-width: 0;
   }
 }

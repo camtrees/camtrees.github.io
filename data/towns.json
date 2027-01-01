@@ -1,0 +1,4244 @@
+{
+  "records": [
+    {
+      "town": "Abbot",
+      "state_code": "ME",
+      "latitude": 45.1800523,
+      "longitude": -69.4675491,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Acton",
+      "state_code": "ME",
+      "latitude": 43.5336912,
+      "longitude": -70.9153404,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Addison",
+      "state_code": "ME",
+      "latitude": 44.5136895,
+      "longitude": -67.7074961,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Albion",
+      "state_code": "ME",
+      "latitude": 44.5134018,
+      "longitude": -69.4350419,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Alexander",
+      "state_code": "ME",
+      "latitude": 45.0872973,
+      "longitude": -67.476939,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Alfred",
+      "state_code": "ME",
+      "latitude": 43.4820263,
+      "longitude": -70.7378351,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Allagash",
+      "state_code": "ME",
+      "latitude": 47.0839241,
+      "longitude": -69.1008736,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "Alna",
+      "state_code": "ME",
+      "latitude": 44.0897979,
+      "longitude": -69.6428232,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Alton",
+      "state_code": "ME",
+      "latitude": 45.0464538,
+      "longitude": -68.7703126,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Amherst",
+      "state_code": "ME",
+      "latitude": 44.8606256,
+      "longitude": -68.4041895,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Amity",
+      "state_code": "ME",
+      "latitude": 45.9142234,
+      "longitude": -67.8589046,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Andover",
+      "state_code": "ME",
+      "latitude": 44.6211725,
+      "longitude": -70.7531257,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Anson",
+      "state_code": "ME",
+      "latitude": 44.8106147,
+      "longitude": -69.9386706,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Appleton",
+      "state_code": "ME",
+      "latitude": 44.3009091,
+      "longitude": -69.2628211,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Argyle",
+      "state_code": "ME",
+      "latitude": 45.0806187,
+      "longitude": -68.70531,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Aroostook Band of Micmac Trust Land",
+      "state_code": "ME",
+      "latitude": 46.6965628,
+      "longitude": -68.0315091,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Arrowsic",
+      "state_code": "ME",
+      "latitude": 43.8648033,
+      "longitude": -69.7881015,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Arundel",
+      "state_code": "ME",
+      "latitude": 43.4403622,
+      "longitude": -70.5275527,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Ashland",
+      "state_code": "ME",
+      "latitude": 46.6561528,
+      "longitude": -68.3622622,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Athens",
+      "state_code": "ME",
+      "latitude": 44.9583912,
+      "longitude": -69.6869969,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Atkinson",
+      "state_code": "ME",
+      "latitude": 45.156724,
+      "longitude": -69.0603177,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Auburn",
+      "state_code": "ME",
+      "latitude": 44.0844775,
+      "longitude": -70.249177,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Augusta",
+      "state_code": "ME",
+      "latitude": 44.3341443,
+      "longitude": -69.732149,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Aurora",
+      "state_code": "ME",
+      "latitude": 44.8695152,
+      "longitude": -68.2619623,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Avon",
+      "state_code": "ME",
+      "latitude": 44.7689465,
+      "longitude": -70.3133987,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Baileyville",
+      "state_code": "ME",
+      "latitude": 45.1828515,
+      "longitude": -67.4427733,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Bald Mountain",
+      "state_code": "ME",
+      "latitude": 45.7917098,
+      "longitude": -70.2078461,
+      "within_hub": null,
+      "closest_hub": "Monson"
+    },
+    {
+      "town": "Baldwin",
+      "state_code": "ME",
+      "latitude": 43.8414638,
+      "longitude": -70.7122823,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Bancroft",
+      "state_code": "ME",
+      "latitude": 45.686172,
+      "longitude": -67.975848,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Bangor",
+      "state_code": "ME",
+      "latitude": 44.8325146,
+      "longitude": -68.790406,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Bar Harbor",
+      "state_code": "ME",
+      "latitude": 44.3748015,
+      "longitude": -68.2594596,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Baring Plantation",
+      "state_code": "ME",
+      "latitude": 45.0917424,
+      "longitude": -67.3074915,
+      "within_hub": null,
+      "closest_hub": "Princeton"
+    },
+    {
+      "town": "Bath",
+      "state_code": "ME",
+      "latitude": 43.9345413,
+      "longitude": -69.834654,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Beals",
+      "state_code": "ME",
+      "latitude": 44.4564686,
+      "longitude": -67.6074926,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Beaver Cove",
+      "state_code": "ME",
+      "latitude": 45.5497668,
+      "longitude": -69.4744978,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Beddington",
+      "state_code": "ME",
+      "latitude": 44.8172958,
+      "longitude": -68.0102859,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Belfast",
+      "state_code": "ME",
+      "latitude": 44.4266347,
+      "longitude": -69.027501,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Belgrade",
+      "state_code": "ME",
+      "latitude": 44.4881216,
+      "longitude": -69.8483835,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Belmont",
+      "state_code": "ME",
+      "latitude": 44.3772978,
+      "longitude": -69.1172605,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Benton",
+      "state_code": "ME",
+      "latitude": 44.5908993,
+      "longitude": -69.5178217,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Berwick",
+      "state_code": "ME",
+      "latitude": 43.3056389,
+      "longitude": -70.8456147,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Bethel",
+      "state_code": "ME",
+      "latitude": 44.4186767,
+      "longitude": -70.7656244,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Biddeford",
+      "state_code": "ME",
+      "latitude": 43.4667379,
+      "longitude": -70.444666,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Bingham",
+      "state_code": "ME",
+      "latitude": 45.0378341,
+      "longitude": -69.8167235,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Blaine",
+      "state_code": "ME",
+      "latitude": 46.4847645,
+      "longitude": -67.8480797,
+      "within_hub": null,
+      "closest_hub": "Smyrna Mills"
+    },
+    {
+      "town": "Blanchard",
+      "state_code": "ME",
+      "latitude": 45.249496,
+      "longitude": -69.6400535,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Blue Hill",
+      "state_code": "ME",
+      "latitude": 44.4042442,
+      "longitude": -68.5680787,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Boothbay",
+      "state_code": "ME",
+      "latitude": 43.8420272,
+      "longitude": -69.606157,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Boothbay Harbor",
+      "state_code": "ME",
+      "latitude": 43.8498046,
+      "longitude": -69.6339346,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Bowdoin",
+      "state_code": "ME",
+      "latitude": 44.0609096,
+      "longitude": -69.9672734,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Bowdoinham",
+      "state_code": "ME",
+      "latitude": 44.0314653,
+      "longitude": -69.8661596,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Bowerbank",
+      "state_code": "ME",
+      "latitude": 45.3139399,
+      "longitude": -69.2567132,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Bradford",
+      "state_code": "ME",
+      "latitude": 45.0883955,
+      "longitude": -68.9100366,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Bradley",
+      "state_code": "ME",
+      "latitude": 44.890069,
+      "longitude": -68.6041966,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Bremen",
+      "state_code": "ME",
+      "latitude": 43.9686928,
+      "longitude": -69.4242142,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Brewer",
+      "state_code": "ME",
+      "latitude": 44.7837742,
+      "longitude": -68.734658,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Bridgewater",
+      "state_code": "ME",
+      "latitude": 46.4181001,
+      "longitude": -67.8503007,
+      "within_hub": null,
+      "closest_hub": "Smyrna Mills"
+    },
+    {
+      "town": "Bridgton",
+      "state_code": "ME",
+      "latitude": 44.0395148,
+      "longitude": -70.7328401,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Brighton Plantation",
+      "state_code": "ME",
+      "latitude": 45.0625557,
+      "longitude": -69.6869977,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Bristol",
+      "state_code": "ME",
+      "latitude": 43.9217488,
+      "longitude": -69.492825,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Brooklin",
+      "state_code": "ME",
+      "latitude": 44.2575797,
+      "longitude": -68.5441892,
+      "within_hub": null,
+      "closest_hub": "Ellsworth"
+    },
+    {
+      "town": "Brooks",
+      "state_code": "ME",
+      "latitude": 44.5381281,
+      "longitude": -69.1239282,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Brooksville",
+      "state_code": "ME",
+      "latitude": 44.3542442,
+      "longitude": -68.7605844,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Brookton",
+      "state_code": "ME",
+      "latitude": 45.5417329,
+      "longitude": -67.8772321,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Brownfield",
+      "state_code": "ME",
+      "latitude": 43.9350719,
+      "longitude": -70.9195103,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Brownville",
+      "state_code": "ME",
+      "latitude": 45.3628284,
+      "longitude": -69.0003182,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Brunswick",
+      "state_code": "ME",
+      "latitude": 43.8961915,
+      "longitude": -69.9767166,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Buckfield",
+      "state_code": "ME",
+      "latitude": 44.2861802,
+      "longitude": -70.3681137,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Bucksport",
+      "state_code": "ME",
+      "latitude": 44.6422956,
+      "longitude": -68.7483663,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Burlington",
+      "state_code": "ME",
+      "latitude": 45.2689487,
+      "longitude": -68.3716863,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Burlington",
+      "state_code": "VT",
+      "latitude": 44.484297622717115,
+      "longitude": -73.20795091720971,
+      "within_hub": null,
+      "closest_hub": "Bethel"
+    },
+    {
+      "town": "Burnham",
+      "state_code": "ME",
+      "latitude": 44.6850663,
+      "longitude": -69.374491,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Buxton",
+      "state_code": "ME",
+      "latitude": 43.6481358,
+      "longitude": -70.5350539,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Byron",
+      "state_code": "ME",
+      "latitude": 44.7339475,
+      "longitude": -70.6589578,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Calais",
+      "state_code": "ME",
+      "latitude": 45.1341137,
+      "longitude": -67.223841,
+      "within_hub": null,
+      "closest_hub": "Machias"
+    },
+    {
+      "town": "Cambridge",
+      "state_code": "ME",
+      "latitude": 45.0314455,
+      "longitude": -69.4494922,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Camden",
+      "state_code": "ME",
+      "latitude": 44.2261896,
+      "longitude": -69.0792039,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Canaan",
+      "state_code": "ME",
+      "latitude": 44.7783957,
+      "longitude": -69.544493,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Canton",
+      "state_code": "ME",
+      "latitude": 44.4714537,
+      "longitude": -70.3003381,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Cape Elizabeth",
+      "state_code": "ME",
+      "latitude": 43.5603627,
+      "longitude": -70.2100468,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Caratunk",
+      "state_code": "ME",
+      "latitude": 45.214498,
+      "longitude": -69.8825596,
+      "within_hub": null,
+      "closest_hub": "Monson"
+    },
+    {
+      "town": "Caribou",
+      "state_code": "ME",
+      "latitude": 46.8661248,
+      "longitude": -67.991958,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Carmel",
+      "state_code": "ME",
+      "latitude": 44.8020134,
+      "longitude": -69.0369865,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Carrabassett Valley",
+      "state_code": "ME",
+      "latitude": 45.0661665,
+      "longitude": -70.2734008,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Carroll Plantation",
+      "state_code": "ME",
+      "latitude": 45.4145098,
+      "longitude": -68.0380677,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Carthage",
+      "state_code": "ME",
+      "latitude": 44.6217282,
+      "longitude": -70.4200645,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Casco",
+      "state_code": "ME",
+      "latitude": 43.9661841,
+      "longitude": -70.5133906,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Castine",
+      "state_code": "ME",
+      "latitude": 44.4089654,
+      "longitude": -68.8150305,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Castle Hill",
+      "state_code": "ME",
+      "latitude": 46.6994861,
+      "longitude": -68.2267028,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Caswell",
+      "state_code": "ME",
+      "latitude": 47.0153221,
+      "longitude": -67.8652969,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Centerville",
+      "state_code": "ME",
+      "latitude": 44.7647981,
+      "longitude": -67.6194403,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Chapman",
+      "state_code": "ME",
+      "latitude": 46.6314307,
+      "longitude": -68.1100317,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Charleston",
+      "state_code": "ME",
+      "latitude": 45.0722844,
+      "longitude": -69.0383726,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Charlotte",
+      "state_code": "ME",
+      "latitude": 45.012577,
+      "longitude": -67.2686002,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Chebeague Island",
+      "state_code": "ME",
+      "latitude": 43.735558,
+      "longitude": -70.1078142,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Chelsea",
+      "state_code": "ME",
+      "latitude": 44.2614583,
+      "longitude": -69.7189325,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Cherryfield",
+      "state_code": "ME",
+      "latitude": 44.6328543,
+      "longitude": -67.947782,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Chester",
+      "state_code": "ME",
+      "latitude": 45.4370009,
+      "longitude": -68.486692,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Chesterville",
+      "state_code": "ME",
+      "latitude": 44.5533966,
+      "longitude": -70.088947,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "China",
+      "state_code": "ME",
+      "latitude": 44.4134026,
+      "longitude": -69.5353204,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Clifton",
+      "state_code": "ME",
+      "latitude": 44.8153483,
+      "longitude": -68.5150269,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Clinton",
+      "state_code": "ME",
+      "latitude": 44.6592315,
+      "longitude": -69.5306015,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Columbia",
+      "state_code": "ME",
+      "latitude": 44.671465,
+      "longitude": -67.8102781,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Columbia Falls",
+      "state_code": "ME",
+      "latitude": 44.673132,
+      "longitude": -67.713053,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Connor",
+      "state_code": "ME",
+      "latitude": 47.0105989,
+      "longitude": -67.989469,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Cooper",
+      "state_code": "ME",
+      "latitude": 45.0039654,
+      "longitude": -67.4324923,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Coplin Plantation",
+      "state_code": "ME",
+      "latitude": 45.0836658,
+      "longitude": -70.4681232,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Corinna",
+      "state_code": "ME",
+      "latitude": 44.9456181,
+      "longitude": -69.256435,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Corinth",
+      "state_code": "ME",
+      "latitude": 44.9800673,
+      "longitude": -69.0075386,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Cornish",
+      "state_code": "ME",
+      "latitude": 43.7686874,
+      "longitude": -70.8197843,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Cornville",
+      "state_code": "ME",
+      "latitude": 44.8542268,
+      "longitude": -69.686996,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Cranberry Isles",
+      "state_code": "ME",
+      "latitude": 44.2214705,
+      "longitude": -68.2047343,
+      "within_hub": null,
+      "closest_hub": "Ellsworth"
+    },
+    {
+      "town": "Crawford",
+      "state_code": "ME",
+      "latitude": 45.0336861,
+      "longitude": -67.5797182,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Criehaven",
+      "state_code": "ME",
+      "latitude": 43.8028617,
+      "longitude": -68.8928124,
+      "within_hub": null,
+      "closest_hub": "Warren"
+    },
+    {
+      "town": "Crystal",
+      "state_code": "ME",
+      "latitude": 46.0006069,
+      "longitude": -68.3650289,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Cumberland",
+      "state_code": "ME",
+      "latitude": 43.7561918,
+      "longitude": -70.1889374,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Cushing",
+      "state_code": "ME",
+      "latitude": 44.0103599,
+      "longitude": -69.2583805,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Cutler",
+      "state_code": "ME",
+      "latitude": 44.6359126,
+      "longitude": -67.2294298,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Cyr Plantation",
+      "state_code": "ME",
+      "latitude": 47.0864318,
+      "longitude": -67.986692,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Dallas Plantation",
+      "state_code": "ME",
+      "latitude": 45.0033884,
+      "longitude": -70.5767346,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Damariscotta",
+      "state_code": "ME",
+      "latitude": 44.0314688,
+      "longitude": -69.4958809,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Danforth",
+      "state_code": "ME",
+      "latitude": 45.6236751,
+      "longitude": -67.8458438,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Dayton",
+      "state_code": "ME",
+      "latitude": 43.5498042,
+      "longitude": -70.5750542,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Deblois",
+      "state_code": "ME",
+      "latitude": 44.7259083,
+      "longitude": -67.9894514,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Dedham",
+      "state_code": "ME",
+      "latitude": 44.6872953,
+      "longitude": -68.5869726,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Deer Isle",
+      "state_code": "ME",
+      "latitude": 44.2286908,
+      "longitude": -68.7122493,
+      "within_hub": null,
+      "closest_hub": "Warren"
+    },
+    {
+      "town": "Denmark",
+      "state_code": "ME",
+      "latitude": 43.97896,
+      "longitude": -70.8064522,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Dennistown Plantation",
+      "state_code": "ME",
+      "latitude": 45.6850462,
+      "longitude": -70.3506263,
+      "within_hub": null,
+      "closest_hub": "Monson"
+    },
+    {
+      "town": "Dennysville",
+      "state_code": "ME",
+      "latitude": 44.9472996,
+      "longitude": -67.2458214,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Detroit",
+      "state_code": "ME",
+      "latitude": 44.7706212,
+      "longitude": -69.3019928,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Dexter",
+      "state_code": "ME",
+      "latitude": 45.0397817,
+      "longitude": -69.2792124,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Dixfield",
+      "state_code": "ME",
+      "latitude": 44.5400634,
+      "longitude": -70.3831183,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Dixmont",
+      "state_code": "ME",
+      "latitude": 44.6859029,
+      "longitude": -69.1305992,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Dover-Foxcroft",
+      "state_code": "ME",
+      "latitude": 45.1842218,
+      "longitude": -69.2033775,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Dresden",
+      "state_code": "ME",
+      "latitude": 44.0792411,
+      "longitude": -69.7389337,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Durham",
+      "state_code": "ME",
+      "latitude": 43.964244,
+      "longitude": -70.1211636,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Dyer Brook",
+      "state_code": "ME",
+      "latitude": 46.0744963,
+      "longitude": -68.2194704,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "E",
+      "state_code": "ME",
+      "latitude": 46.4778196,
+      "longitude": -67.9880824,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Eagle Lake",
+      "state_code": "ME",
+      "latitude": 47.0619838,
+      "longitude": -68.6233785,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Eastbrook",
+      "state_code": "ME",
+      "latitude": 44.6914634,
+      "longitude": -68.2308496,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "East Machias",
+      "state_code": "ME",
+      "latitude": 44.7720214,
+      "longitude": -67.4369361,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "East Millinocket",
+      "state_code": "ME",
+      "latitude": 45.6506079,
+      "longitude": -68.5839201,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Easton",
+      "state_code": "ME",
+      "latitude": 46.6489315,
+      "longitude": -67.8572451,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Eastport",
+      "state_code": "ME",
+      "latitude": 44.915948,
+      "longitude": -67.012107,
+      "within_hub": null,
+      "closest_hub": "Machias"
+    },
+    {
+      "town": "Eddington",
+      "state_code": "ME",
+      "latitude": 44.8300704,
+      "longitude": -68.618364,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Edgecomb",
+      "state_code": "ME",
+      "latitude": 43.9725795,
+      "longitude": -69.6178244,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Edinburg",
+      "state_code": "ME",
+      "latitude": 45.1764474,
+      "longitude": -68.6903078,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Edmunds",
+      "state_code": "ME",
+      "latitude": 44.8834108,
+      "longitude": -67.2577659,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Eliot",
+      "state_code": "ME",
+      "latitude": 43.1470312,
+      "longitude": -70.7889441,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Ellsworth",
+      "state_code": "ME",
+      "latitude": 44.5843526,
+      "longitude": -68.487422,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Embden",
+      "state_code": "ME",
+      "latitude": 44.9200577,
+      "longitude": -69.93256,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Enfield",
+      "state_code": "ME",
+      "latitude": 45.2656113,
+      "longitude": -68.5936367,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Etna",
+      "state_code": "ME",
+      "latitude": 44.7872899,
+      "longitude": -69.1331005,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Eustis",
+      "state_code": "ME",
+      "latitude": 45.1725537,
+      "longitude": -70.4889565,
+      "within_hub": null,
+      "closest_hub": "Farmington"
+    },
+    {
+      "town": "Exeter",
+      "state_code": "ME",
+      "latitude": 44.9664534,
+      "longitude": -69.140876,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Fairfield",
+      "state_code": "ME",
+      "latitude": 44.6372866,
+      "longitude": -69.6694925,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Falmouth",
+      "state_code": "ME",
+      "latitude": 43.7403578,
+      "longitude": -70.2781048,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Farmingdale",
+      "state_code": "ME",
+      "latitude": 44.2575695,
+      "longitude": -69.8272681,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Farmington",
+      "state_code": "ME",
+      "latitude": 44.6770044,
+      "longitude": -70.140895,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Fayette",
+      "state_code": "ME",
+      "latitude": 44.4397883,
+      "longitude": -70.0625554,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Fort Fairfield",
+      "state_code": "ME",
+      "latitude": 46.7747656,
+      "longitude": -67.8500211,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Fort Kent",
+      "state_code": "ME",
+      "latitude": 47.2397616,
+      "longitude": -68.5603238,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "Frankfort",
+      "state_code": "ME",
+      "latitude": 44.5934067,
+      "longitude": -68.91948,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Franklin",
+      "state_code": "ME",
+      "latitude": 44.6028538,
+      "longitude": -68.233071,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Freedom",
+      "state_code": "ME",
+      "latitude": 44.5056257,
+      "longitude": -69.3411531,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Freeport",
+      "state_code": "ME",
+      "latitude": 43.8445245,
+      "longitude": -70.1000499,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Frenchboro",
+      "state_code": "ME",
+      "latitude": 44.1284162,
+      "longitude": -68.2625137,
+      "within_hub": null,
+      "closest_hub": "Ellsworth"
+    },
+    {
+      "town": "Frenchville",
+      "state_code": "ME",
+      "latitude": 47.2767068,
+      "longitude": -68.3942096,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "Friendship",
+      "state_code": "ME",
+      "latitude": 43.9695265,
+      "longitude": -69.344214,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Fryeburg",
+      "state_code": "ME",
+      "latitude": 44.0522916,
+      "longitude": -70.9361789,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Frye Island",
+      "state_code": "ME",
+      "latitude": 43.8373765,
+      "longitude": -70.524547,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Gardiner",
+      "state_code": "ME",
+      "latitude": 44.1910578,
+      "longitude": -69.792104,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Garfield Plantation",
+      "state_code": "ME",
+      "latitude": 46.606986,
+      "longitude": -68.5067105,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Garland",
+      "state_code": "ME",
+      "latitude": 45.0486724,
+      "longitude": -69.1600428,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Georgetown",
+      "state_code": "ME",
+      "latitude": 43.8131384,
+      "longitude": -69.7461564,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Gilead",
+      "state_code": "ME",
+      "latitude": 44.3989513,
+      "longitude": -70.9492401,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Glenburn",
+      "state_code": "ME",
+      "latitude": 44.9156243,
+      "longitude": -68.8550371,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Glenwood Plantation",
+      "state_code": "ME",
+      "latitude": 45.8078349,
+      "longitude": -68.1000193,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Gorham",
+      "state_code": "ME",
+      "latitude": 43.6989684,
+      "longitude": -70.4592191,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Gouldsboro",
+      "state_code": "ME",
+      "latitude": 44.427024,
+      "longitude": -68.0416719,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Grand Isle",
+      "state_code": "ME",
+      "latitude": 47.2561523,
+      "longitude": -68.1289225,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "Grand Lake Stream",
+      "state_code": "ME",
+      "latitude": 45.2295157,
+      "longitude": -67.7277784,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Gray",
+      "state_code": "ME",
+      "latitude": 43.8820207,
+      "longitude": -70.355331,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Great Pond",
+      "state_code": "ME",
+      "latitude": 44.9642351,
+      "longitude": -68.3114083,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Greenbush",
+      "state_code": "ME",
+      "latitude": 45.0817296,
+      "longitude": -68.592528,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Greene",
+      "state_code": "ME",
+      "latitude": 44.189794,
+      "longitude": -70.1439423,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Greenfield",
+      "state_code": "ME",
+      "latitude": 45.0231212,
+      "longitude": -68.4461348,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Greenville",
+      "state_code": "ME",
+      "latitude": 45.4636572,
+      "longitude": -69.5533872,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Greenwood",
+      "state_code": "ME",
+      "latitude": 44.3309008,
+      "longitude": -70.6783986,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Guilford",
+      "state_code": "ME",
+      "latitude": 45.208664,
+      "longitude": -69.3408804,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Hallowell",
+      "state_code": "ME",
+      "latitude": 44.2903151,
+      "longitude": -69.813787,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Hamlin",
+      "state_code": "ME",
+      "latitude": 47.091155,
+      "longitude": -67.8775208,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Hammond",
+      "state_code": "ME",
+      "latitude": 46.2364393,
+      "longitude": -67.9572436,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Hampden",
+      "state_code": "ME",
+      "latitude": 44.725627,
+      "longitude": -68.8900384,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Hancock",
+      "state_code": "ME",
+      "latitude": 44.5245216,
+      "longitude": -68.2830718,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Hanover",
+      "state_code": "ME",
+      "latitude": 44.4928426,
+      "longitude": -70.7356249,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Harmony",
+      "state_code": "ME",
+      "latitude": 44.9667242,
+      "longitude": -69.561994,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Harpswell",
+      "state_code": "ME",
+      "latitude": 43.7734163,
+      "longitude": -69.9711586,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Harrington",
+      "state_code": "ME",
+      "latitude": 44.5211892,
+      "longitude": -67.7952763,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Harrison",
+      "state_code": "ME",
+      "latitude": 44.1022926,
+      "longitude": -70.6347834,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Hartford",
+      "state_code": "ME",
+      "latitude": 44.3734004,
+      "longitude": -70.3320036,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Hartland",
+      "state_code": "ME",
+      "latitude": 44.9000592,
+      "longitude": -69.5619937,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Haynesville",
+      "state_code": "ME",
+      "latitude": 45.8178358,
+      "longitude": -67.9783501,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Hebron",
+      "state_code": "ME",
+      "latitude": 44.2086815,
+      "longitude": -70.3867241,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Hermon",
+      "state_code": "ME",
+      "latitude": 44.8192365,
+      "longitude": -68.9153167,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Hersey",
+      "state_code": "ME",
+      "latitude": 46.083383,
+      "longitude": -68.3994762,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Hibberts Gore",
+      "state_code": "ME",
+      "latitude": 44.3250727,
+      "longitude": -69.4267097,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Highland Plantation",
+      "state_code": "ME",
+      "latitude": 45.0950553,
+      "longitude": -70.0745086,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Hiram",
+      "state_code": "ME",
+      "latitude": 43.8717404,
+      "longitude": -70.8339521,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Hodgdon",
+      "state_code": "ME",
+      "latitude": 46.0522763,
+      "longitude": -67.8475176,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Holden",
+      "state_code": "ME",
+      "latitude": 44.7609052,
+      "longitude": -68.6730883,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Hollis",
+      "state_code": "ME",
+      "latitude": 43.6273022,
+      "longitude": -70.6292227,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Hollis",
+      "state_code": "NH",
+      "latitude": 42.7431438,
+      "longitude": -71.59174,
+      "within_hub": "Manchester NH",
+      "closest_hub": null
+    },
+    {
+      "town": "Hope",
+      "state_code": "ME",
+      "latitude": 44.255633,
+      "longitude": -69.1880968,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Hopkins Academy Grant - East",
+      "state_code": "ME",
+      "latitude": 45.5867186,
+      "longitude": -68.6583664,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Hopkins Academy Grant - West",
+      "state_code": "ME",
+      "latitude": 45.5753287,
+      "longitude": -68.7258686,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Houlton",
+      "state_code": "ME",
+      "latitude": 46.1403301,
+      "longitude": -67.8436297,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Houlton Maliseet Reservation and Off-Reservation Trust Land",
+      "state_code": "ME",
+      "latitude": 46.182362,
+      "longitude": -67.807554,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Howland",
+      "state_code": "ME",
+      "latitude": 45.2617214,
+      "longitude": -68.7041961,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Hudson",
+      "state_code": "ME",
+      "latitude": 44.9995117,
+      "longitude": -68.8842035,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Indian Township Reservation",
+      "state_code": "ME",
+      "latitude": 45.2657,
+      "longitude": -67.612051,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Industry",
+      "state_code": "ME",
+      "latitude": 44.7611698,
+      "longitude": -70.0553399,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Island Falls",
+      "state_code": "ME",
+      "latitude": 45.9947752,
+      "longitude": -68.2328025,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Isle au Haut",
+      "state_code": "ME",
+      "latitude": 44.0089727,
+      "longitude": -68.573634,
+      "within_hub": null,
+      "closest_hub": "Warren"
+    },
+    {
+      "town": "Islesboro",
+      "state_code": "ME",
+      "latitude": 44.2873004,
+      "longitude": -68.9228098,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Jackman",
+      "state_code": "ME",
+      "latitude": 45.6125467,
+      "longitude": -70.2083998,
+      "within_hub": null,
+      "closest_hub": "Monson"
+    },
+    {
+      "town": "Jackson",
+      "state_code": "ME",
+      "latitude": 44.6095152,
+      "longitude": -69.1492088,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Jay",
+      "state_code": "ME",
+      "latitude": 44.5350632,
+      "longitude": -70.2172824,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Jefferson",
+      "state_code": "ME",
+      "latitude": 44.1881306,
+      "longitude": -69.5069892,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Jonesboro",
+      "state_code": "ME",
+      "latitude": 44.6661883,
+      "longitude": -67.5822163,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Jonesport",
+      "state_code": "ME",
+      "latitude": 44.5548011,
+      "longitude": -67.5144355,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Kenduskeag",
+      "state_code": "ME",
+      "latitude": 44.9200684,
+      "longitude": -68.9305937,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Kennebunk",
+      "state_code": "ME",
+      "latitude": 43.4003624,
+      "longitude": -70.5728312,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Kennebunkport",
+      "state_code": "ME",
+      "latitude": 43.398419,
+      "longitude": -70.4508842,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Kingfield",
+      "state_code": "ME",
+      "latitude": 45.0014449,
+      "longitude": -70.1811774,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Kingman",
+      "state_code": "ME",
+      "latitude": 45.5870048,
+      "longitude": -68.2050189,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Kingsbury Plantation",
+      "state_code": "ME",
+      "latitude": 45.1500534,
+      "longitude": -69.5975518,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Kittery",
+      "state_code": "ME",
+      "latitude": 43.1011996,
+      "longitude": -70.7139416,
+      "within_hub": null,
+      "closest_hub": "Sanford"
+    },
+    {
+      "town": "Knox",
+      "state_code": "ME",
+      "latitude": 44.517294,
+      "longitude": -69.2133749,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "LaGrange",
+      "state_code": "ME",
+      "latitude": 45.1664473,
+      "longitude": -68.8089226,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Lake View Plantation",
+      "state_code": "ME",
+      "latitude": 45.3625517,
+      "longitude": -68.8889258,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Lakeville",
+      "state_code": "ME",
+      "latitude": 45.3089539,
+      "longitude": -68.1097353,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Lamoine",
+      "state_code": "ME",
+      "latitude": 44.489522,
+      "longitude": -68.3091831,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Lebanon",
+      "state_code": "ME",
+      "latitude": 43.404526,
+      "longitude": -70.9092283,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Lee",
+      "state_code": "ME",
+      "latitude": 45.3708945,
+      "longitude": -68.296408,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Leeds",
+      "state_code": "ME",
+      "latitude": 44.2917361,
+      "longitude": -70.1331096,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Levant",
+      "state_code": "ME",
+      "latitude": 44.8881242,
+      "longitude": -68.9861506,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Lewiston",
+      "state_code": "ME",
+      "latitude": 44.0921023,
+      "longitude": -70.168415,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Liberty",
+      "state_code": "ME",
+      "latitude": 44.360629,
+      "longitude": -69.3375429,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Limerick",
+      "state_code": "ME",
+      "latitude": 43.6870224,
+      "longitude": -70.7897829,
+      "within_hub": null,
+      "closest_hub": "Bridgton"
+    },
+    {
+      "town": "Limestone",
+      "state_code": "ME",
+      "latitude": 46.9069883,
+      "longitude": -67.8627977,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Limington",
+      "state_code": "ME",
+      "latitude": 43.7336886,
+      "longitude": -70.7025589,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Lincoln",
+      "state_code": "ME",
+      "latitude": 45.3472795,
+      "longitude": -68.4633564,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Lincoln Plantation",
+      "state_code": "ME",
+      "latitude": 44.9450509,
+      "longitude": -70.9961835,
+      "within_hub": null,
+      "closest_hub": "Farmington"
+    },
+    {
+      "town": "Lincolnville",
+      "state_code": "ME",
+      "latitude": 44.2928553,
+      "longitude": -69.0678142,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Linneus",
+      "state_code": "ME",
+      "latitude": 46.0494981,
+      "longitude": -67.9700197,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Lisbon",
+      "state_code": "ME",
+      "latitude": 44.0281319,
+      "longitude": -70.0936642,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Litchfield",
+      "state_code": "ME",
+      "latitude": 44.1578509,
+      "longitude": -69.9394941,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Littleton",
+      "state_code": "ME",
+      "latitude": 46.2314394,
+      "longitude": -67.843353,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Livermore",
+      "state_code": "ME",
+      "latitude": 44.4089552,
+      "longitude": -70.2111689,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Livermore Falls",
+      "state_code": "ME",
+      "latitude": 44.4347881,
+      "longitude": -70.1511682,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Long Island",
+      "state_code": "ME",
+      "latitude": 43.6889715,
+      "longitude": -70.149492,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Lovell",
+      "state_code": "ME",
+      "latitude": 44.193401,
+      "longitude": -70.8853463,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Lowell",
+      "state_code": "ME",
+      "latitude": 45.2195022,
+      "longitude": -68.4955779,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Lubec",
+      "state_code": "ME",
+      "latitude": 44.8298023,
+      "longitude": -67.021092,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Ludlow",
+      "state_code": "ME",
+      "latitude": 46.1594962,
+      "longitude": -67.9769653,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Lyman",
+      "state_code": "ME",
+      "latitude": 43.4998047,
+      "longitude": -70.6414441,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Lynchtown",
+      "state_code": "ME",
+      "latitude": 45.10005,
+      "longitude": -70.9745153,
+      "within_hub": null,
+      "closest_hub": "Farmington"
+    },
+    {
+      "town": "Machias",
+      "state_code": "ME",
+      "latitude": 44.684522,
+      "longitude": -67.4627691,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Machiasport",
+      "state_code": "ME",
+      "latitude": 44.620912,
+      "longitude": -67.3841554,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Macwahoc Plantation",
+      "state_code": "ME",
+      "latitude": 45.6411699,
+      "longitude": -68.2439093,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Madawaska",
+      "state_code": "ME",
+      "latitude": 47.2947625,
+      "longitude": -68.2497616,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "Madison",
+      "state_code": "ME",
+      "latitude": 44.8125602,
+      "longitude": -69.8119991,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Madrid",
+      "state_code": "ME",
+      "latitude": 44.8975567,
+      "longitude": -70.4325672,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Manchester",
+      "state_code": "ME",
+      "latitude": 44.3256242,
+      "longitude": -69.8575478,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Mapleton",
+      "state_code": "ME",
+      "latitude": 46.7008751,
+      "longitude": -68.1158654,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Mariaville",
+      "state_code": "ME",
+      "latitude": 44.766739,
+      "longitude": -68.3828,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Marion",
+      "state_code": "ME",
+      "latitude": 44.8834105,
+      "longitude": -67.3327675,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Marshfield",
+      "state_code": "ME",
+      "latitude": 44.7753545,
+      "longitude": -67.5069376,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Mars Hill",
+      "state_code": "ME",
+      "latitude": 46.5597643,
+      "longitude": -67.8514126,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "Masardis",
+      "state_code": "ME",
+      "latitude": 46.5155978,
+      "longitude": -68.3642063,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "Matinicus Isle",
+      "state_code": "ME",
+      "latitude": 43.8884165,
+      "longitude": -68.9028127,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Mattawamkeag",
+      "state_code": "ME",
+      "latitude": 45.5506148,
+      "longitude": -68.3122438,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Maxfield",
+      "state_code": "ME",
+      "latitude": 45.3025536,
+      "longitude": -68.7641988,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Mayfield",
+      "state_code": "ME",
+      "latitude": 45.1333877,
+      "longitude": -69.6994985,
+      "within_hub": null,
+      "closest_hub": "Hartland"
+    },
+    {
+      "town": "Mechanic Falls",
+      "state_code": "ME",
+      "latitude": 44.0978497,
+      "longitude": -70.4064457,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Meddybemps",
+      "state_code": "ME",
+      "latitude": 45.0464651,
+      "longitude": -67.3547137,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Medford",
+      "state_code": "ME",
+      "latitude": 45.2831087,
+      "longitude": -68.8517011,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Medway",
+      "state_code": "ME",
+      "latitude": 45.6217209,
+      "longitude": -68.4991946,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Mercer",
+      "state_code": "ME",
+      "latitude": 44.6695063,
+      "longitude": -69.9061671,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Merrill",
+      "state_code": "ME",
+      "latitude": 46.164217,
+      "longitude": -68.2322503,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Mexico",
+      "state_code": "ME",
+      "latitude": 44.5861738,
+      "longitude": -70.512843,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Milbridge",
+      "state_code": "ME",
+      "latitude": 44.4820231,
+      "longitude": -67.8597222,
+      "within_hub": null,
+      "closest_hub": "Ellsworth"
+    },
+    {
+      "town": "Milford",
+      "state_code": "ME",
+      "latitude": 44.9947886,
+      "longitude": -68.5714173,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Millinocket",
+      "state_code": "ME",
+      "latitude": 45.6478282,
+      "longitude": -68.7033688,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Milo",
+      "state_code": "ME",
+      "latitude": 45.2575521,
+      "longitude": -68.9833713,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Milton",
+      "state_code": "ME",
+      "latitude": 44.4575655,
+      "longitude": -70.6014545,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Minot",
+      "state_code": "ME",
+      "latitude": 44.1547936,
+      "longitude": -70.3331118,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Monhegan",
+      "state_code": "ME",
+      "latitude": 43.7786953,
+      "longitude": -69.3108795,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Monmouth",
+      "state_code": "ME",
+      "latitude": 44.2392377,
+      "longitude": -70.0119953,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Monroe",
+      "state_code": "ME",
+      "latitude": 44.5995168,
+      "longitude": -69.0453165,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Monson",
+      "state_code": "ME",
+      "latitude": 45.2864383,
+      "longitude": -69.5058842,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Monticello",
+      "state_code": "ME",
+      "latitude": 46.3286586,
+      "longitude": -67.8469658,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Montville",
+      "state_code": "ME",
+      "latitude": 44.4372948,
+      "longitude": -69.2803202,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Moose River",
+      "state_code": "ME",
+      "latitude": 45.6989342,
+      "longitude": -70.2203451,
+      "within_hub": null,
+      "closest_hub": "Monson"
+    },
+    {
+      "town": "Moro Plantation",
+      "state_code": "ME",
+      "latitude": 46.1650489,
+      "longitude": -68.3728104,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Morrill",
+      "state_code": "ME",
+      "latitude": 44.4281297,
+      "longitude": -69.1714288,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Moscow",
+      "state_code": "ME",
+      "latitude": 45.116444,
+      "longitude": -69.8739478,
+      "within_hub": null,
+      "closest_hub": "Hartland"
+    },
+    {
+      "town": "Mount Chase",
+      "state_code": "ME",
+      "latitude": 46.0836596,
+      "longitude": -68.5064241,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Mount Desert",
+      "state_code": "ME",
+      "latitude": 44.3331351,
+      "longitude": -68.3277946,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Mount Vernon",
+      "state_code": "ME",
+      "latitude": 44.4658992,
+      "longitude": -69.9606089,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Naples",
+      "state_code": "ME",
+      "latitude": 43.9725722,
+      "longitude": -70.6111704,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Nashville Plantation",
+      "state_code": "ME",
+      "latitude": 46.699208,
+      "longitude": -68.4967104,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Newburgh",
+      "state_code": "ME",
+      "latitude": 44.7070152,
+      "longitude": -69.0164299,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "New Canada",
+      "state_code": "ME",
+      "latitude": 47.1017065,
+      "longitude": -68.504211,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Newcastle",
+      "state_code": "ME",
+      "latitude": 44.0467449,
+      "longitude": -69.5714355,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Newfield",
+      "state_code": "ME",
+      "latitude": 43.6425784,
+      "longitude": -70.9097855,
+      "within_hub": null,
+      "closest_hub": "Sanford"
+    },
+    {
+      "town": "New Gloucester",
+      "state_code": "ME",
+      "latitude": 43.9572974,
+      "longitude": -70.2947759,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "New Limerick",
+      "state_code": "ME",
+      "latitude": 46.1181081,
+      "longitude": -67.9655758,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Newport",
+      "state_code": "ME",
+      "latitude": 44.8589537,
+      "longitude": -69.2286578,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "New Portland",
+      "state_code": "ME",
+      "latitude": 44.9042239,
+      "longitude": -70.0647856,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Newry",
+      "state_code": "ME",
+      "latitude": 44.5195068,
+      "longitude": -70.8239606,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "New Sharon",
+      "state_code": "ME",
+      "latitude": 44.640895,
+      "longitude": -70.0064477,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "New Sweden",
+      "state_code": "ME",
+      "latitude": 46.9753201,
+      "longitude": -68.116141,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "New Vineyard",
+      "state_code": "ME",
+      "latitude": 44.8078357,
+      "longitude": -70.1178412,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Nobleboro",
+      "state_code": "ME",
+      "latitude": 44.1017447,
+      "longitude": -69.4750463,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Norridgewock",
+      "state_code": "ME",
+      "latitude": 44.7097842,
+      "longitude": -69.8119977,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "North Berwick",
+      "state_code": "ME",
+      "latitude": 43.3439726,
+      "longitude": -70.7722794,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Northfield",
+      "state_code": "ME",
+      "latitude": 44.8184091,
+      "longitude": -67.6127736,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "North Haven",
+      "state_code": "ME",
+      "latitude": 44.1592468,
+      "longitude": -68.8911435,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Northport",
+      "state_code": "ME",
+      "latitude": 44.3556326,
+      "longitude": -68.9903116,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "North Yarmouth",
+      "state_code": "ME",
+      "latitude": 43.8528559,
+      "longitude": -70.2350508,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "North Yarmouth Academy Grant",
+      "state_code": "ME",
+      "latitude": 45.695058,
+      "longitude": -68.2277984,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Norway",
+      "state_code": "ME",
+      "latitude": 44.2289582,
+      "longitude": -70.6111732,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Oakfield",
+      "state_code": "ME",
+      "latitude": 46.0831081,
+      "longitude": -68.0841893,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Oakland",
+      "state_code": "ME",
+      "latitude": 44.5603432,
+      "longitude": -69.72977,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Ogunquit",
+      "state_code": "ME",
+      "latitude": 43.255642,
+      "longitude": -70.6103314,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Old Orchard Beach",
+      "state_code": "ME",
+      "latitude": 43.5270285,
+      "longitude": -70.3939388,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Old Town",
+      "state_code": "ME",
+      "latitude": 44.9492612,
+      "longitude": -68.724582,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Orient",
+      "state_code": "ME",
+      "latitude": 45.8236696,
+      "longitude": -67.8561253,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Orland",
+      "state_code": "ME",
+      "latitude": 44.5761857,
+      "longitude": -68.6672507,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Orono",
+      "state_code": "ME",
+      "latitude": 44.8828472,
+      "longitude": -68.7030892,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Orrington",
+      "state_code": "ME",
+      "latitude": 44.7250722,
+      "longitude": -68.7794801,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Osborn",
+      "state_code": "ME",
+      "latitude": 44.7672952,
+      "longitude": -68.2461285,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Otis",
+      "state_code": "ME",
+      "latitude": 44.7072953,
+      "longitude": -68.4672467,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Otisfield",
+      "state_code": "ME",
+      "latitude": 44.0903488,
+      "longitude": -70.5492259,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Owls Head",
+      "state_code": "ME",
+      "latitude": 44.0692477,
+      "longitude": -69.0717065,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Oxford",
+      "state_code": "ME",
+      "latitude": 44.1453487,
+      "longitude": -70.472836,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Palermo",
+      "state_code": "ME",
+      "latitude": 44.3970156,
+      "longitude": -69.4253202,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Palmyra",
+      "state_code": "ME",
+      "latitude": 44.8458962,
+      "longitude": -69.3678254,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Paris",
+      "state_code": "ME",
+      "latitude": 44.2472919,
+      "longitude": -70.4911705,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Parkertown",
+      "state_code": "ME",
+      "latitude": 45.0333837,
+      "longitude": -70.9745155,
+      "within_hub": null,
+      "closest_hub": "Farmington"
+    },
+    {
+      "town": "Parkman",
+      "state_code": "ME",
+      "latitude": 45.062556,
+      "longitude": -69.4369923,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Parmachenee",
+      "state_code": "ME",
+      "latitude": 45.2083827,
+      "longitude": -70.9578482,
+      "within_hub": null,
+      "closest_hub": "Farmington"
+    },
+    {
+      "town": "Parsonsfield",
+      "state_code": "ME",
+      "latitude": 43.7347991,
+      "longitude": -70.9183975,
+      "within_hub": null,
+      "closest_hub": "Bridgton"
+    },
+    {
+      "town": "Passadumkeag",
+      "state_code": "ME",
+      "latitude": 45.1836697,
+      "longitude": -68.5897485,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Passamaquoddy Indian Township Reservation",
+      "state_code": "ME",
+      "latitude": 45.2589605,
+      "longitude": -67.6074993,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Passamaquoddy Pleasant Point Reservation",
+      "state_code": "ME",
+      "latitude": 44.9636897,
+      "longitude": -67.0549805,
+      "within_hub": null,
+      "closest_hub": "Machias"
+    },
+    {
+      "town": "Passamaquoddy Trust Land",
+      "state_code": "ME",
+      "latitude": 45.557128,
+      "longitude": -70.468306,
+      "within_hub": null,
+      "closest_hub": "Farmington"
+    },
+    {
+      "town": "Patten",
+      "state_code": "ME",
+      "latitude": 45.9864388,
+      "longitude": -68.4844768,
+      "within_hub": null,
+      "closest_hub": "Smyrna Mills"
+    },
+    {
+      "town": "Pembroke",
+      "state_code": "ME",
+      "latitude": 44.9425779,
+      "longitude": -67.1713741,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Penobscot",
+      "state_code": "ME",
+      "latitude": 44.4795201,
+      "longitude": -68.7205841,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Penobscot Indian Reservation",
+      "state_code": "ME",
+      "latitude": 44.951975,
+      "longitude": -68.651825,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Perham",
+      "state_code": "ME",
+      "latitude": 46.8833746,
+      "longitude": -68.255314,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Perry",
+      "state_code": "ME",
+      "latitude": 44.9167458,
+      "longitude": -67.0494252,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Peru",
+      "state_code": "ME",
+      "latitude": 44.4750652,
+      "longitude": -70.4608963,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Phillips",
+      "state_code": "ME",
+      "latitude": 44.840335,
+      "longitude": -70.3722887,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Phippsburg",
+      "state_code": "ME",
+      "latitude": 43.7786947,
+      "longitude": -69.8275461,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Pittsfield",
+      "state_code": "ME",
+      "latitude": 44.7700638,
+      "longitude": -69.4342146,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Pittston",
+      "state_code": "ME",
+      "latitude": 44.1814608,
+      "longitude": -69.701433,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Plantation of Barnard",
+      "state_code": "ME",
+      "latitude": 45.325051,
+      "longitude": -69.1328212,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Plantation of Cary",
+      "state_code": "ME",
+      "latitude": 46.0022774,
+      "longitude": -67.8327944,
+      "within_hub": null,
+      "closest_hub": "Danforth"
+    },
+    {
+      "town": "Plantation of Codyville",
+      "state_code": "ME",
+      "latitude": 45.4689581,
+      "longitude": -67.6641702,
+      "within_hub": null,
+      "closest_hub": "Danforth"
+    },
+    {
+      "town": "Plantation of Drew",
+      "state_code": "ME",
+      "latitude": 45.6261717,
+      "longitude": -68.1255729,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Plantation of Elliottsville",
+      "state_code": "ME",
+      "latitude": 45.4167144,
+      "longitude": -69.382828,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Plantation of Magalloway",
+      "state_code": "ME",
+      "latitude": 44.8583858,
+      "longitude": -70.9578509,
+      "within_hub": null,
+      "closest_hub": "Farmington"
+    },
+    {
+      "town": "Plantation of Oxbow",
+      "state_code": "ME",
+      "latitude": 46.4230989,
+      "longitude": -68.5119868,
+      "within_hub": null,
+      "closest_hub": "Smyrna Mills"
+    },
+    {
+      "town": "Plantation of Prentiss",
+      "state_code": "ME",
+      "latitude": 45.5003421,
+      "longitude": -68.0736253,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Pleasant Point Reservation",
+      "state_code": "ME",
+      "latitude": 44.953539,
+      "longitude": -67.045435,
+      "within_hub": null,
+      "closest_hub": "Machias"
+    },
+    {
+      "town": "Pleasant Ridge Plantation",
+      "state_code": "ME",
+      "latitude": 45.1106107,
+      "longitude": -69.9872847,
+      "within_hub": null,
+      "closest_hub": "Farmington"
+    },
+    {
+      "town": "Plymouth",
+      "state_code": "ME",
+      "latitude": 44.7814554,
+      "longitude": -69.2214364,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Poland",
+      "state_code": "ME",
+      "latitude": 44.0492394,
+      "longitude": -70.3908896,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Portage Lake",
+      "state_code": "ME",
+      "latitude": 46.7878187,
+      "longitude": -68.4939325,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Porter",
+      "state_code": "ME",
+      "latitude": 43.8303524,
+      "longitude": -70.9356209,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Portland",
+      "state_code": "ME",
+      "latitude": 43.6637032,
+      "longitude": -70.20604,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Pownal",
+      "state_code": "ME",
+      "latitude": 43.898689,
+      "longitude": -70.1789402,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Prentiss",
+      "state_code": "ME",
+      "latitude": 45.8583755,
+      "longitude": -70.2828495,
+      "within_hub": null,
+      "closest_hub": "Monson"
+    },
+    {
+      "town": "Presque Isle",
+      "state_code": "ME",
+      "latitude": 46.6865627,
+      "longitude": -67.986935,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Princeton",
+      "state_code": "ME",
+      "latitude": 45.1895174,
+      "longitude": -67.5516641,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Prospect",
+      "state_code": "ME",
+      "latitude": 44.5581297,
+      "longitude": -68.8642001,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Randolph",
+      "state_code": "ME",
+      "latitude": 44.2361806,
+      "longitude": -69.7517104,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Rangeley",
+      "state_code": "ME",
+      "latitude": 44.9781102,
+      "longitude": -70.7272907,
+      "within_hub": null,
+      "closest_hub": "Farmington"
+    },
+    {
+      "town": "Rangeley Plantation",
+      "state_code": "ME",
+      "latitude": 44.8950558,
+      "longitude": -70.7253468,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Raymond",
+      "state_code": "ME",
+      "latitude": 43.9195188,
+      "longitude": -70.4667223,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Readfield",
+      "state_code": "ME",
+      "latitude": 44.3822898,
+      "longitude": -69.9511627,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Reed Plantation",
+      "state_code": "ME",
+      "latitude": 45.695337,
+      "longitude": -68.1177959,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Richmond",
+      "state_code": "ME",
+      "latitude": 44.1245178,
+      "longitude": -69.8261578,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Riley",
+      "state_code": "ME",
+      "latitude": 44.458393,
+      "longitude": -71.0078535,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Ripley",
+      "state_code": "ME",
+      "latitude": 45.0095029,
+      "longitude": -69.383658,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Robbinston",
+      "state_code": "ME",
+      "latitude": 45.07341,
+      "longitude": -67.1497078,
+      "within_hub": null,
+      "closest_hub": "Machias"
+    },
+    {
+      "town": "Rockland",
+      "state_code": "ME",
+      "latitude": 44.1250207,
+      "longitude": -69.131533,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Rockport",
+      "state_code": "ME",
+      "latitude": 44.1695238,
+      "longitude": -69.0928166,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Rome",
+      "state_code": "ME",
+      "latitude": 44.5717308,
+      "longitude": -69.8842197,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Roque Bluffs",
+      "state_code": "ME",
+      "latitude": 44.6234116,
+      "longitude": -67.4713797,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Roxbury",
+      "state_code": "ME",
+      "latitude": 44.6428389,
+      "longitude": -70.596734,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Rumford",
+      "state_code": "ME",
+      "latitude": 44.5220086,
+      "longitude": -70.6286783,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Sabattus",
+      "state_code": "ME",
+      "latitude": 44.0897971,
+      "longitude": -70.0697749,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Saco",
+      "state_code": "ME",
+      "latitude": 43.5389838,
+      "longitude": -70.462313,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Sandy River Plantation",
+      "state_code": "ME",
+      "latitude": 44.8961677,
+      "longitude": -70.5567344,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Sanford",
+      "state_code": "ME",
+      "latitude": 43.4242493,
+      "longitude": -70.7583907,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Sangerville",
+      "state_code": "ME",
+      "latitude": 45.123945,
+      "longitude": -69.3103241,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Scarborough",
+      "state_code": "ME",
+      "latitude": 43.5817498,
+      "longitude": -70.3606052,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Searsmont",
+      "state_code": "ME",
+      "latitude": 44.3609085,
+      "longitude": -69.1936522,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Searsport",
+      "state_code": "ME",
+      "latitude": 44.474242,
+      "longitude": -68.9286442,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Sebago",
+      "state_code": "ME",
+      "latitude": 43.8942405,
+      "longitude": -70.6689484,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Sebec",
+      "state_code": "ME",
+      "latitude": 45.2419971,
+      "longitude": -69.1067081,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Seboeis Plantation",
+      "state_code": "ME",
+      "latitude": 45.382275,
+      "longitude": -68.7494774,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Sedgwick",
+      "state_code": "ME",
+      "latitude": 44.3286894,
+      "longitude": -68.653359,
+      "within_hub": null,
+      "closest_hub": "Ellsworth"
+    },
+    {
+      "town": "Shapleigh",
+      "state_code": "ME",
+      "latitude": 43.5525801,
+      "longitude": -70.8386718,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Sherman",
+      "state_code": "ME",
+      "latitude": 45.8944972,
+      "longitude": -68.3589159,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Shirley",
+      "state_code": "ME",
+      "latitude": 45.3475492,
+      "longitude": -69.6308875,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Sidney",
+      "state_code": "ME",
+      "latitude": 44.4414559,
+      "longitude": -69.7550464,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Skowhegan",
+      "state_code": "ME",
+      "latitude": 44.7750617,
+      "longitude": -69.6869953,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Smithfield",
+      "state_code": "ME",
+      "latitude": 44.6445077,
+      "longitude": -69.8142187,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Smyrna",
+      "state_code": "ME",
+      "latitude": 46.1656067,
+      "longitude": -68.0936352,
+      "within_hub": "Smyrna Mills",
+      "closest_hub": null
+    },
+    {
+      "town": "Soldiertown",
+      "state_code": "ME",
+      "latitude": 45.8125401,
+      "longitude": -69.9370078,
+      "within_hub": null,
+      "closest_hub": "Monson"
+    },
+    {
+      "town": "Solon",
+      "state_code": "ME",
+      "latitude": 44.9406136,
+      "longitude": -69.8075558,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Somerville",
+      "state_code": "ME",
+      "latitude": 44.2886837,
+      "longitude": -69.485321,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Sorrento",
+      "state_code": "ME",
+      "latitude": 44.473134,
+      "longitude": -68.1805676,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "South Berwick",
+      "state_code": "ME",
+      "latitude": 43.2423078,
+      "longitude": -70.7453333,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "South Bristol",
+      "state_code": "ME",
+      "latitude": 43.8992486,
+      "longitude": -69.5592132,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Southport",
+      "state_code": "ME",
+      "latitude": 43.8231385,
+      "longitude": -69.6667122,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "South Portland",
+      "state_code": "ME",
+      "latitude": 43.6320237,
+      "longitude": -70.285308,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "South Thomaston",
+      "state_code": "ME",
+      "latitude": 44.0381371,
+      "longitude": -69.1344871,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Southwest Harbor",
+      "state_code": "ME",
+      "latitude": 44.2611915,
+      "longitude": -68.3175166,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Springfield",
+      "state_code": "ME",
+      "latitude": 45.3931192,
+      "longitude": -68.1583487,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Stacyville",
+      "state_code": "ME",
+      "latitude": 45.9072728,
+      "longitude": -68.4930869,
+      "within_hub": null,
+      "closest_hub": "Danforth"
+    },
+    {
+      "town": "St. Agatha",
+      "state_code": "ME",
+      "latitude": 47.2353181,
+      "longitude": -68.319485,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "St. Albans",
+      "state_code": "ME",
+      "latitude": 44.9272827,
+      "longitude": -69.3875473,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Standish",
+      "state_code": "ME",
+      "latitude": 43.7917434,
+      "longitude": -70.5745005,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Starks",
+      "state_code": "ME",
+      "latitude": 44.7372822,
+      "longitude": -69.954226,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "State College",
+      "state_code": "PA",
+      "latitude": 40.787714,
+      "longitude": -77.829347,
+      "within_hub": null,
+      "closest_hub": "Manchester NH"
+    },
+    {
+      "town": "State of Maine",
+      "state_code": "ME",
+      "latitude": 45.5003249,
+      "longitude": -69.2497714,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Stetson",
+      "state_code": "ME",
+      "latitude": 44.8831221,
+      "longitude": -69.1114318,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Steuben",
+      "state_code": "ME",
+      "latitude": 44.4628569,
+      "longitude": -67.9300017,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "St. Francis",
+      "state_code": "ME",
+      "latitude": 47.1475366,
+      "longitude": -68.8855978,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "St. George",
+      "state_code": "ME",
+      "latitude": 43.9092497,
+      "longitude": -69.2333797,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "St. John Plantation",
+      "state_code": "ME",
+      "latitude": 47.1508714,
+      "longitude": -68.76588,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "Stockholm",
+      "state_code": "ME",
+      "latitude": 47.0689309,
+      "longitude": -68.123642,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Stockton Springs",
+      "state_code": "ME",
+      "latitude": 44.490353,
+      "longitude": -68.8436426,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Stoneham",
+      "state_code": "ME",
+      "latitude": 44.2661775,
+      "longitude": -70.8986812,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Stonington",
+      "state_code": "ME",
+      "latitude": 44.1592477,
+      "longitude": -68.6425252,
+      "within_hub": null,
+      "closest_hub": "Warren"
+    },
+    {
+      "town": "Stow",
+      "state_code": "ME",
+      "latitude": 44.1984001,
+      "longitude": -70.9750711,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Strong",
+      "state_code": "ME",
+      "latitude": 44.7883908,
+      "longitude": -70.2003421,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Sullivan",
+      "state_code": "ME",
+      "latitude": 44.3645118,
+      "longitude": -70.4531164,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Sumner",
+      "state_code": "ME",
+      "latitude": 44.3645118,
+      "longitude": -70.4531164,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Surry",
+      "state_code": "ME",
+      "latitude": 44.4942432,
+      "longitude": -68.5133545,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Swan's Island",
+      "state_code": "ME",
+      "latitude": 44.1092493,
+      "longitude": -68.4669641,
+      "within_hub": null,
+      "closest_hub": "Ellsworth"
+    },
+    {
+      "town": "Swanville",
+      "state_code": "ME",
+      "latitude": 44.51563,
+      "longitude": -69.0100354,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Sweden",
+      "state_code": "ME",
+      "latitude": 44.1234024,
+      "longitude": -70.815899,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Talmadge",
+      "state_code": "ME",
+      "latitude": 45.3420145,
+      "longitude": -67.7752814,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Temple",
+      "state_code": "ME",
+      "latitude": 44.6975589,
+      "longitude": -70.2875641,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "The Forks",
+      "state_code": "ME",
+      "latitude": 45.2658861,
+      "longitude": -69.9150606,
+      "within_hub": null,
+      "closest_hub": "Monson"
+    },
+    {
+      "town": "Thomaston",
+      "state_code": "ME",
+      "latitude": 44.0928583,
+      "longitude": -69.1728209,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Thorndike",
+      "state_code": "ME",
+      "latitude": 44.5961811,
+      "longitude": -69.2336554,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Topsfield",
+      "state_code": "ME",
+      "latitude": 45.4536802,
+      "longitude": -67.7991729,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Topsham",
+      "state_code": "ME",
+      "latitude": 43.9634122,
+      "longitude": -69.9589396,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Tremont",
+      "state_code": "ME",
+      "latitude": 44.2667467,
+      "longitude": -68.4155746,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Trenton",
+      "state_code": "ME",
+      "latitude": 44.4339668,
+      "longitude": -68.395574,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Trescott",
+      "state_code": "ME",
+      "latitude": 44.8834119,
+      "longitude": -67.1327617,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Troy",
+      "state_code": "ME",
+      "latitude": 44.6750682,
+      "longitude": -69.2544912,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Turner",
+      "state_code": "ME",
+      "latitude": 44.2667364,
+      "longitude": -70.2456115,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Union",
+      "state_code": "ME",
+      "latitude": 44.2175772,
+      "longitude": -69.2911553,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Unity",
+      "state_code": "ME",
+      "latitude": 44.5936797,
+      "longitude": -69.331711,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Upton",
+      "state_code": "ME",
+      "latitude": 44.7292203,
+      "longitude": -70.9878532,
+      "within_hub": null,
+      "closest_hub": "Bethel"
+    },
+    {
+      "town": "Van Buren",
+      "state_code": "ME",
+      "latitude": 47.1811534,
+      "longitude": -68.0058606,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Vanceboro",
+      "state_code": "ME",
+      "latitude": 45.5658999,
+      "longitude": -67.4708331,
+      "within_hub": null,
+      "closest_hub": "Danforth"
+    },
+    {
+      "town": "Vassalboro",
+      "state_code": "ME",
+      "latitude": 44.4272902,
+      "longitude": -69.6497666,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Veazie",
+      "state_code": "ME",
+      "latitude": 44.835626,
+      "longitude": -68.7155897,
+      "within_hub": "Orono",
+      "closest_hub": null
+    },
+    {
+      "town": "Verona Island",
+      "state_code": "ME",
+      "latitude": 44.5270192,
+      "longitude": -68.7775309,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Vienna",
+      "state_code": "ME",
+      "latitude": 44.5547859,
+      "longitude": -70.0017233,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Vinalhaven",
+      "state_code": "ME",
+      "latitude": 44.0750814,
+      "longitude": -68.8355872,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Wade",
+      "state_code": "ME",
+      "latitude": 46.7939303,
+      "longitude": -68.2489256,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Waite",
+      "state_code": "ME",
+      "latitude": 45.3834033,
+      "longitude": -67.6327794,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "Waldo",
+      "state_code": "ME",
+      "latitude": 44.4631299,
+      "longitude": -69.0936486,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Waldoboro",
+      "state_code": "ME",
+      "latitude": 44.1064678,
+      "longitude": -69.3717126,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Wales",
+      "state_code": "ME",
+      "latitude": 44.1622953,
+      "longitude": -70.0483854,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Wallagrass",
+      "state_code": "ME",
+      "latitude": 47.1467058,
+      "longitude": -68.6272682,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "Waltham",
+      "state_code": "ME",
+      "latitude": 44.6909073,
+      "longitude": -68.334742,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Warren",
+      "state_code": "ME",
+      "latitude": 44.1292464,
+      "longitude": -69.2464341,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Washburn",
+      "state_code": "ME",
+      "latitude": 46.7947641,
+      "longitude": -68.110587,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Washington",
+      "state_code": "ME",
+      "latitude": 44.2753522,
+      "longitude": -69.3917101,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Waterboro",
+      "state_code": "ME",
+      "latitude": 43.5853578,
+      "longitude": -70.7356138,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Waterford",
+      "state_code": "ME",
+      "latitude": 44.1950691,
+      "longitude": -70.7236755,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Waterville",
+      "state_code": "ME",
+      "latitude": 44.5439636,
+      "longitude": -69.662648,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Wayne",
+      "state_code": "ME",
+      "latitude": 44.3436794,
+      "longitude": -70.0683871,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Webster Plantation",
+      "state_code": "ME",
+      "latitude": 45.4758958,
+      "longitude": -68.1972396,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "Weld",
+      "state_code": "ME",
+      "latitude": 44.698393,
+      "longitude": -70.4492324,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Wellington",
+      "state_code": "ME",
+      "latitude": 45.0625551,
+      "longitude": -69.5453275,
+      "within_hub": "Hartland",
+      "closest_hub": null
+    },
+    {
+      "town": "Wells",
+      "state_code": "ME",
+      "latitude": 43.3275852,
+      "longitude": -70.6256097,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    },
+    {
+      "town": "Wesley",
+      "state_code": "ME",
+      "latitude": 44.9284083,
+      "longitude": -67.647497,
+      "within_hub": "Princeton",
+      "closest_hub": null
+    },
+    {
+      "town": "West Bath",
+      "state_code": "ME",
+      "latitude": 43.8750808,
+      "longitude": -69.859214,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Westbrook",
+      "state_code": "ME",
+      "latitude": 43.6950266,
+      "longitude": -70.353613,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Westfield",
+      "state_code": "ME",
+      "latitude": 46.5483747,
+      "longitude": -67.9666934,
+      "within_hub": null,
+      "closest_hub": "New Sweden"
+    },
+    {
+      "town": "West Forks",
+      "state_code": "ME",
+      "latitude": 45.401439,
+      "longitude": -70.0156187,
+      "within_hub": null,
+      "closest_hub": "Monson"
+    },
+    {
+      "town": "West Gardiner",
+      "state_code": "ME",
+      "latitude": 44.2236819,
+      "longitude": -69.8911589,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Westmanland",
+      "state_code": "ME",
+      "latitude": 46.9664303,
+      "longitude": -68.2394794,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Weston",
+      "state_code": "ME",
+      "latitude": 45.7231163,
+      "longitude": -67.8644571,
+      "within_hub": "Danforth",
+      "closest_hub": null
+    },
+    {
+      "town": "West Paris",
+      "state_code": "ME",
+      "latitude": 44.3253459,
+      "longitude": -70.5245059,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Westport Island",
+      "state_code": "ME",
+      "latitude": 43.9059135,
+      "longitude": -69.6994901,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Whitefield",
+      "state_code": "ME",
+      "latitude": 44.2120168,
+      "longitude": -69.6158774,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Whiting",
+      "state_code": "ME",
+      "latitude": 44.7528556,
+      "longitude": -67.2458207,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Whitneyville",
+      "state_code": "ME",
+      "latitude": 44.7250769,
+      "longitude": -67.5208265,
+      "within_hub": "Machias",
+      "closest_hub": null
+    },
+    {
+      "town": "Willimantic",
+      "state_code": "ME",
+      "latitude": 45.3072723,
+      "longitude": -69.3772709,
+      "within_hub": "Monson",
+      "closest_hub": null
+    },
+    {
+      "town": "Wilton",
+      "state_code": "ME",
+      "latitude": 44.6164498,
+      "longitude": -70.2431176,
+      "within_hub": "Farmington",
+      "closest_hub": null
+    },
+    {
+      "town": "Windham",
+      "state_code": "ME",
+      "latitude": 43.7972999,
+      "longitude": -70.404497,
+      "within_hub": "Bridgton",
+      "closest_hub": null
+    },
+    {
+      "town": "Windsor",
+      "state_code": "ME",
+      "latitude": 44.3170152,
+      "longitude": -69.5722657,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Winn",
+      "state_code": "ME",
+      "latitude": 45.4539488,
+      "longitude": -68.3344656,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Winslow",
+      "state_code": "ME",
+      "latitude": 44.5231225,
+      "longitude": -69.5786548,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Winter Harbor",
+      "state_code": "ME",
+      "latitude": 44.3428585,
+      "longitude": -68.0697282,
+      "within_hub": "Ellsworth",
+      "closest_hub": null
+    },
+    {
+      "town": "Winterport",
+      "state_code": "ME",
+      "latitude": 44.6672944,
+      "longitude": -68.9114262,
+      "within_hub": "Searsport",
+      "closest_hub": null
+    },
+    {
+      "town": "Winterville Plantation",
+      "state_code": "ME",
+      "latitude": 46.9692065,
+      "longitude": -68.6300448,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Winthrop",
+      "state_code": "ME",
+      "latitude": 44.3178468,
+      "longitude": -69.9633841,
+      "within_hub": "Winthrop",
+      "closest_hub": null
+    },
+    {
+      "town": "Wiscasset",
+      "state_code": "ME",
+      "latitude": 44.0150771,
+      "longitude": -69.6883792,
+      "within_hub": "Warren",
+      "closest_hub": null
+    },
+    {
+      "town": "Woodland",
+      "state_code": "ME",
+      "latitude": 46.8778199,
+      "longitude": -68.1116973,
+      "within_hub": "New Sweden",
+      "closest_hub": null
+    },
+    {
+      "town": "Woodstock",
+      "state_code": "ME",
+      "latitude": 44.3875668,
+      "longitude": -70.5864529,
+      "within_hub": "Bethel",
+      "closest_hub": null
+    },
+    {
+      "town": "Woodville",
+      "state_code": "ME",
+      "latitude": 45.5247793,
+      "longitude": -68.4344696,
+      "within_hub": "Lincoln",
+      "closest_hub": null
+    },
+    {
+      "town": "Woolwich",
+      "state_code": "ME",
+      "latitude": 43.9661889,
+      "longitude": -69.7656012,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "Yarmouth",
+      "state_code": "ME",
+      "latitude": 43.7875804,
+      "longitude": -70.1600491,
+      "within_hub": "Freeport",
+      "closest_hub": null
+    },
+    {
+      "town": "York",
+      "state_code": "ME",
+      "latitude": 43.1861984,
+      "longitude": -70.6672757,
+      "within_hub": "Sanford",
+      "closest_hub": null
+    }
+  ]
+}

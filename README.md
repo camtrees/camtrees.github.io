@@ -11,8 +11,8 @@ The public table pages fetch only static JSON files in `data/`. Those files are
 refreshed nightly by GitHub Actions from the PostgreSQL views
 `public_cam_trees`, `public_cam_tree_photos`, `public_cam_tree_tags`, `public_cam_sites`, `public_cam_orgs`,
 `public_cam_hubs`, `public_cam_volunteers`, `public_site_visit`, and `public_sites_hubs`; browsers
-never connect to Neon and never receive the database URL. `public_parent_trees`
-is exported through the same pipeline.
+never connect to Neon and never receive the database URL. `public_parent_trees` and `public_towns`
+are exported through the same pipeline.
 
 ## Setup
 
@@ -33,7 +33,7 @@ is exported through the same pipeline.
    `cam-tree-photos.md`, `tree-tags.md`, `cam-volunteers.md`, or `site-visit.md` page. Each include loads data with
    Jekyll’s `relative_url` filter, so it supports a project-site base path.
    `parent-trees.md` is available for the Parent Trees table, and
-   `sites-in-hubs.md` is available for Sites in Hubs.
+   `sites-in-hubs.md` is available for Sites in Hubs, and `towns.md` for Towns.
 
 The exporter has a small allow-list in `scripts/export_public_data.py`. Add a
 new entry there for each future public view so additional datasets follow the

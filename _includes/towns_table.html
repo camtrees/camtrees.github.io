@@ -1,0 +1,72 @@
+<!-- The shared public table displays town locations and resolved Hub names. -->
+<section class="cam-table cam-table--sites" data-cam-table data-source="{{ '/data/towns.json' | relative_url }}">
+  <div class="cam-table__controls">
+    <label>
+      Search all towns
+      <input type="search" autocomplete="off" data-cam-table-search>
+    </label>
+    <button type="button" data-cam-table-print>Print filtered towns</button>
+    <button type="button" data-cam-table-csv>Export as CSV</button>
+    <button type="button" data-cam-table-columns>Choose columns</button>
+    <button type="button" data-cam-table-map>Map filtered towns</button>
+    <p aria-live="polite" data-cam-table-summary></p>
+  </div>
+
+  <!-- Preserve town and state identification during horizontal scrolling. -->
+  <div class="cam-table__scroll" tabindex="0">
+    <table data-cam-table-table>
+      <caption class="sr-only">Towns</caption>
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <nav class="cam-table__pagination" aria-label="Towns table pages" data-cam-table-pagination></nav>
+
+  <!-- The map colors records according to their populated Hub assignment field.
+       Missing assignments can be selected in either Hub filter. -->
+  <script type="application/json" data-cam-table-config>
+    {
+      "pageSize": 1000,
+      "csvFilename": "towns.csv",
+      "map": {
+        "singular": "town",
+        "plural": "towns",
+        "popupTitleKey": "town",
+        "popupFields": [
+          {"key":"state_code","label":"State"},
+          {"key":"within_hub","label":"Within Hub"},
+          {"key":"closest_hub","label":"Closest Hub"}
+        ],
+        "overlays": [
+          {"label":"Hub Areas","url":"{{ '/data/hub-areas.geojson' | relative_url }}?v=20260912-qgis-hubs-1","showByDefault":true}
+        ],
+        "themes": {
+          "assignment": {
+            "label": "Hub Assignment",
+            "legendTitle": "Hub Assignment",
+            "markerStylePresenceKeys": ["within_hub", "closest_hub"],
+            "defaultMarkerStyle": {"label":"Hub Unknown","legendOrder":2,"order":-1,"color":"#555555","fillColor":"#8E8E8E"},
+            "markerStyles": {
+              "within_hub": {"label":"Within Hub","legendOrder":0,"order":0,"color":"#2f6b3a","fillColor":"#5eaa6c"},
+              "closest_hub": {"label":"Closest Hub","legendOrder":1,"order":1,"color":"#8a5700","fillColor":"#e69f00"}
+            }
+          }
+        }
+      },
+      "columns": [
+        {"key":"town","label":"Town","type":"text","filter":"dialog-multi","hideable":false},
+        {"key":"state_code","label":"State","type":"text","filter":"multi","hideable":false},
+        {"key":"latitude","label":"Latitude","type":"number"},
+        {"key":"longitude","label":"Longitude","type":"number"},
+        {"key":"within_hub","label":"Within Hub","type":"text","filter":"multi","filterBlankLabel":"Hub Unknown"},
+        {"key":"closest_hub","label":"Closest Hub","type":"text","filter":"multi","filterBlankLabel":"Hub Unknown"}
+      ]
+    }
+  </script>
+</section>
+
+<!-- Use the same Leaflet release and shared table assets as the CAM Sites map. -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="{{ '/assets/css/cam-tables.css' | relative_url }}?v=20270101-towns-1">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script defer src="{{ '/assets/js/cam-tables.js' | relative_url }}?v=20270101-towns-1"></script>

@@ -676,7 +676,10 @@
       const points = records.map((record, sourceIndex) => {
         const latitudeValue = rawValue(record, 'latitude');
         const longitudeValue = rawValue(record, 'longitude');
-        const styleName = markerStyleKey ? normalise(rawValue(record, markerStyleKey)) : '';
+        // A map can color points by the first populated assignment field.
+        const styleName = theme.markerStylePresenceKeys
+          ? theme.markerStylePresenceKeys.find((key) => rawValue(record, key)) || ''
+          : markerStyleKey ? normalise(rawValue(record, markerStyleKey)) : '';
         const markerStyle = markerStyles[styleName] || defaultMarkerStyle;
         return { record, sourceIndex, styleName, markerStyle, latitudeValue, longitudeValue, latitude: Number(latitudeValue), longitude: Number(longitudeValue) };
       }).filter((point) => (!includeValues.length || includeValues.includes(point.styleName)) && point.latitudeValue && point.longitudeValue && Number.isFinite(point.latitude) && Number.isFinite(point.longitude) && Math.abs(point.latitude) <= 90 && Math.abs(point.longitude) <= 180)
